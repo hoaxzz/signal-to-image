@@ -1,0 +1,114 @@
+[{"stream_name":"stderr","time":7.219128274,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.219180124,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.219187717,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.219191919,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.802826291,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.802862396,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.802867752,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.80287167,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.516697079,"data":"Mapping Aktif: Vogel / Golden Spiral RGBA PNG (64x64x4)\n"}
+,{"stream_name":"stdout","time":15.516735535,"data":"Device Aktif : cuda (Tesla T4)\n"}
+,{"stream_name":"stdout","time":15.516740766,"data":"Total Epoch  : 100 Epoch per jenis kontaminasi (EOG \u0026 EMG)\n"}
+,{"stream_name":"stdout","time":15.516745186,"data":"EOG Data Dir : /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/eog\n"}
+,{"stream_name":"stdout","time":15.516748968,"data":"EMG Data Dir : /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/emg\n"}
+,{"stream_name":"stdout","time":15.516753192,"data":"Output Dir   : /kaggle/working/mini_dncnn_vogel_spiral_outputs\n"}
+,{"stream_name":"stdout","time":16.170597957,"data":"[EOG - Vogel / Golden Spiral RGBA PNG] Shape Sinyal: (512,) | PNG: (64, 64, 4) (3,074 B) | Grid CNN: (2, 64, 64) | Construction RMSE: 0.000000 | Bit-Exact: True\n"}
+,{"stream_name":"stdout","time":16.339667843,"data":"[EMG - Vogel / Golden Spiral RGBA PNG] Shape Sinyal: (512,) | PNG: (64, 64, 4) (3,060 B) | Grid CNN: (2, 64, 64) | Construction RMSE: 0.000000 | Bit-Exact: True\n"}
+,{"stream_name":"stdout","time":16.617826329,"data":"Arsitektur MiniDnCNN berhasil dibuat!\n"}
+,{"stream_name":"stdout","time":16.617862018,"data":"Total Parameter : 38,049 parameter (~148.6 KB)\n"}
+,{"stream_name":"stdout","time":16.617866768,"data":"MiniDnCNN(\n"}
+,{"stream_name":"stdout","time":16.617870727,"data":"  (net): Sequential(\n"}
+,{"stream_name":"stdout","time":16.617874456,"data":"    (0): Conv2d(2, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":16.617878589,"data":"    (1): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":16.617882635,"data":"    (2): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":16.617886413,"data":"    (3): GroupNorm(8, 64, eps=1e-05, affine=True)\n"}
+,{"stream_name":"stdout","time":16.617890207,"data":"    (4): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":16.617894902,"data":"    (5): Conv2d(64, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":16.617898512,"data":"    (6): GroupNorm(8, 32, eps=1e-05, affine=True)\n"}
+,{"stream_name":"stdout","time":16.617901768,"data":"    (7): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":16.617905052,"data":"    (8): Conv2d(32, 1, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":16.617908658,"data":"  )\n"}
+,{"stream_name":"stdout","time":16.617912356,"data":")\n"}
+,{"stream_name":"stdout","time":17.116899462,"data":"Dataset [EOG] dimuat dari: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/eog\n"}
+,{"stream_name":"stdout","time":17.116938807,"data":"  Train : (27200, 512) | Val : (3400, 512) | Test : (3400, 512)\n"}
+,{"stream_name":"stdout","time":17.206338119,"data":"Dataset [EMG] dimuat dari: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/emg\n"}
+,{"stream_name":"stdout","time":17.206379635,"data":"  Train : (36110, 512) | Val : (4510, 512) | Test : (4520, 512)\n"}
+,{"stream_name":"stdout","time":22.621360089,"data":"=== Melatih MiniDnCNN [Vogel / Golden Spiral RGBA PNG] pada Kontaminasi [EOG] (100 Epoch, Params=38,049) ===\n"}
+,{"stream_name":"stdout","time":22.621391566,"data":"    Sumber Data: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/eog\n"}
+,{"stream_name":"stdout","time":40.940177479,"data":"  Epoch   1/100 ( 18.3s) | Train Loss: 0.5741 | Val Loss: 0.4789 | Val RMSE: 0.6151 | RRMSE_t: 0.6045 | CC: 0.7927 | Val SNR: 4.53 dB\n"}
+,{"stream_name":"stdout","time":173.056014832,"data":"  Epoch  10/100 (150.4s) | Train Loss: 0.4000 | Val Loss: 0.3933 | Val RMSE: 0.5477 | RRMSE_t: 0.5360 | CC: 0.8395 | Val SNR: 5.60 dB\n"}
+,{"stream_name":"stdout","time":321.326181857,"data":"  Epoch  20/100 (298.7s) | Train Loss: 0.3751 | Val Loss: 0.3777 | Val RMSE: 0.5319 | RRMSE_t: 0.5214 | CC: 0.8483 | Val SNR: 5.83 dB\n"}
+,{"stream_name":"stdout","time":469.247118828,"data":"  Epoch  30/100 (446.6s) | Train Loss: 0.3627 | Val Loss: 0.3765 | Val RMSE: 0.5308 | RRMSE_t: 0.5201 | CC: 0.8526 | Val SNR: 5.85 dB\n"}
+,{"stream_name":"stdout","time":617.0427077,"data":"  Epoch  40/100 (594.4s) | Train Loss: 0.3525 | Val Loss: 0.3629 | Val RMSE: 0.5193 | RRMSE_t: 0.5085 | CC: 0.8558 | Val SNR: 6.05 dB\n"}
+,{"stream_name":"stdout","time":764.686753959,"data":"  Epoch  50/100 (742.1s) | Train Loss: 0.3465 | Val Loss: 0.3582 | Val RMSE: 0.5158 | RRMSE_t: 0.5048 | CC: 0.8578 | Val SNR: 6.12 dB\n"}
+,{"stream_name":"stdout","time":912.345153413,"data":"  Epoch  60/100 (889.7s) | Train Loss: 0.3409 | Val Loss: 0.3585 | Val RMSE: 0.5134 | RRMSE_t: 0.5037 | CC: 0.8592 | Val SNR: 6.12 dB\n"}
+,{"stream_name":"stdout","time":1060.442720724,"data":"  Epoch  70/100 (1037.8s) | Train Loss: 0.3368 | Val Loss: 0.3550 | Val RMSE: 0.5119 | RRMSE_t: 0.5015 | CC: 0.8599 | Val SNR: 6.17 dB\n"}
+,{"stream_name":"stdout","time":1208.95341178,"data":"  Epoch  80/100 (1186.3s) | Train Loss: 0.3341 | Val Loss: 0.3502 | Val RMSE: 0.5101 | RRMSE_t: 0.4987 | CC: 0.8611 | Val SNR: 6.24 dB\n"}
+,{"stream_name":"stdout","time":1357.046550932,"data":"  Epoch  90/100 (1334.4s) | Train Loss: 0.3327 | Val Loss: 0.3494 | Val RMSE: 0.5088 | RRMSE_t: 0.4976 | CC: 0.8618 | Val SNR: 6.25 dB\n"}
+,{"stream_name":"stdout","time":1504.978760822,"data":"  Epoch 100/100 (1482.4s) | Train Loss: 0.3322 | Val Loss: 0.3490 | Val RMSE: 0.5086 | RRMSE_t: 0.4974 | CC: 0.8619 | Val SNR: 6.26 dB\n"}
+,{"stream_name":"stdout","time":1504.978809466,"data":"--\u003e Pelatihan [EOG - Vogel / Golden Spiral RGBA PNG] selesai dalam 1482.4s | Best Epoch: 97 (Val RMSE=0.5082)\n"}
+,{"stream_name":"stdout","time":1504.978816698,"data":"--\u003e Checkpoint disimpan di: /kaggle/working/mini_dncnn_vogel_spiral_outputs/eog_mini_dncnn_vogel_spiral_100ep.pt\n"}
+,{"stream_name":"stdout","time":1512.276954439,"data":"\n"}
+,{"stream_name":"stdout","time":1512.276983388,"data":"=== TABEL HASIL UJI END-TO-END MINI-DnCNN (100 EPOCH) PADA VOGEL / GOLDEN SPIRAL RGBA PNG — KONTAMINASI [EOG] ===\n"}
+,{"stream_name":"stdout","time":1512.276991153,"data":"                       Mapping Artifact  SNR_Input_dB  RMSE_Noisy  RMSE_Denoised  RRMSE_t_Denoised  RRMSE_s_Denoised  CC_Noisy  CC_Denoised  SNR_Out_dB  Delta_SNR_dB\n"}
+,{"stream_name":"stdout","time":1512.276996384,"data":"Vogel / Golden Spiral RGBA PNG      EOG            -7    2.238721       0.576547          0.563771          0.386972  0.397711     0.818103    5.168103     12.168103\n"}
+,{"stream_name":"stdout","time":1512.277011271,"data":"Vogel / Golden Spiral RGBA PNG      EOG            -6    1.995262       0.555577          0.542934          0.375632  0.438320     0.832249    5.500384     11.500384\n"}
+,{"stream_name":"stdout","time":1512.277015398,"data":"Vogel / Golden Spiral RGBA PNG      EOG            -5    1.778279       0.539931          0.527750          0.365774  0.480988     0.842521    5.745386     10.745386\n"}
+,{"stream_name":"stdout","time":1512.277019365,"data":"Vogel / Golden Spiral RGBA PNG      EOG            -4    1.584893       0.526910          0.515353          0.357090  0.525209     0.850774    5.947237      9.947237\n"}
+,{"stream_name":"stdout","time":1512.277023195,"data":"Vogel / Golden Spiral RGBA PNG      EOG            -3    1.412538       0.515414          0.504576          0.349649  0.570331     0.857783    6.123979      9.123979\n"}
+,{"stream_name":"stdout","time":1512.277026944,"data":"Vogel / Golden Spiral RGBA PNG      EOG            -2    1.258925       0.504876          0.494802          0.343466  0.615574     0.863967    6.285374      8.285374\n"}
+,{"stream_name":"stdout","time":1512.277030853,"data":"Vogel / Golden Spiral RGBA PNG      EOG            -1    1.122018       0.494832          0.485531          0.338223  0.660083     0.869663    6.439995      7.439995\n"}
+,{"stream_name":"stdout","time":1512.277034993,"data":"Vogel / Golden Spiral RGBA PNG      EOG             0    1.000000       0.484792          0.476255          0.333455  0.702993     0.875203    6.597176      6.597176\n"}
+,{"stream_name":"stdout","time":1512.277038923,"data":"Vogel / Golden Spiral RGBA PNG      EOG             1    0.891251       0.474322          0.466543          0.328841  0.743506     0.880864    6.765415      5.765415\n"}
+,{"stream_name":"stdout","time":1512.277042895,"data":"Vogel / Golden Spiral RGBA PNG      EOG             2    0.794328       0.463138          0.456115          0.324041  0.780967     0.886818    6.950889      4.950889\n"}
+,{"stream_name":"stdout","time":1512.27704727,"data":"Rata-rata Peningkatan SNR EOG (Delta SNR) : +8.65 dB\n"}
+,{"stream_name":"stdout","time":1512.277051119,"data":"Rata-rata Korelasi EOG (CC Denoised)      : 0.8578\n"}
+,{"stream_name":"stdout","time":1512.277065258,"data":"Rata-rata RRMSE_t / RRMSE_s EOG           : 0.5034 / 0.3503\n"}
+,{"stream_name":"stdout","time":1512.763855864,"data":"=== Melatih MiniDnCNN [Vogel / Golden Spiral RGBA PNG] pada Kontaminasi [EMG] (100 Epoch, Params=38,049) ===\n"}
+,{"stream_name":"stdout","time":1512.763888841,"data":"    Sumber Data: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/emg\n"}
+,{"stream_name":"stdout","time":1531.947271986,"data":"  Epoch   1/100 ( 19.2s) | Train Loss: 0.8553 | Val Loss: 0.7964 | Val RMSE: 0.7720 | RRMSE_t: 0.7656 | CC: 0.6316 | Val SNR: 2.40 dB\n"}
+,{"stream_name":"stdout","time":1709.607585717,"data":"  Epoch  10/100 (196.8s) | Train Loss: 0.7676 | Val Loss: 0.7767 | Val RMSE: 0.7610 | RRMSE_t: 0.7536 | CC: 0.6389 | Val SNR: 2.55 dB\n"}
+,{"stream_name":"stdout","time":1905.816457817,"data":"  Epoch  20/100 (393.0s) | Train Loss: 0.7531 | Val Loss: 0.7796 | Val RMSE: 0.7633 | RRMSE_t: 0.7565 | CC: 0.6389 | Val SNR: 2.50 dB\n"}
+,{"stream_name":"stdout","time":2101.58094655,"data":"  Epoch  30/100 (588.8s) | Train Loss: 0.7458 | Val Loss: 0.7819 | Val RMSE: 0.7655 | RRMSE_t: 0.7589 | CC: 0.6363 | Val SNR: 2.47 dB\n"}
+,{"stream_name":"stdout","time":2297.4884599,"data":"  Epoch  40/100 (784.7s) | Train Loss: 0.7424 | Val Loss: 0.7761 | Val RMSE: 0.7612 | RRMSE_t: 0.7540 | CC: 0.6390 | Val SNR: 2.54 dB\n"}
+,{"stream_name":"stdout","time":2493.652547511,"data":"  Epoch  50/100 (980.9s) | Train Loss: 0.7393 | Val Loss: 0.7784 | Val RMSE: 0.7622 | RRMSE_t: 0.7551 | CC: 0.6382 | Val SNR: 2.53 dB\n"}
+,{"stream_name":"stdout","time":2690.101429298,"data":"  Epoch  60/100 (1177.3s) | Train Loss: 0.7372 | Val Loss: 0.7776 | Val RMSE: 0.7603 | RRMSE_t: 0.7529 | CC: 0.6409 | Val SNR: 2.55 dB\n"}
+,{"stream_name":"stdout","time":2886.299403907,"data":"  Epoch  70/100 (1373.5s) | Train Loss: 0.7358 | Val Loss: 0.7780 | Val RMSE: 0.7621 | RRMSE_t: 0.7548 | CC: 0.6378 | Val SNR: 2.53 dB\n"}
+,{"stream_name":"stdout","time":3082.50668088,"data":"  Epoch  80/100 (1569.7s) | Train Loss: 0.7342 | Val Loss: 0.7773 | Val RMSE: 0.7612 | RRMSE_t: 0.7539 | CC: 0.6387 | Val SNR: 2.54 dB\n"}
+,{"stream_name":"stdout","time":3278.63873766,"data":"  Epoch  90/100 (1765.9s) | Train Loss: 0.7332 | Val Loss: 0.7775 | Val RMSE: 0.7615 | RRMSE_t: 0.7542 | CC: 0.6383 | Val SNR: 2.54 dB\n"}
+,{"stream_name":"stdout","time":3474.538151295,"data":"  Epoch 100/100 (1961.8s) | Train Loss: 0.7323 | Val Loss: 0.7774 | Val RMSE: 0.7617 | RRMSE_t: 0.7543 | CC: 0.6381 | Val SNR: 2.54 dB\n"}
+,{"stream_name":"stdout","time":3474.538190043,"data":"--\u003e Pelatihan [EMG - Vogel / Golden Spiral RGBA PNG] selesai dalam 1961.8s | Best Epoch: 28 (Val RMSE=0.7584)\n"}
+,{"stream_name":"stdout","time":3474.538196847,"data":"--\u003e Checkpoint disimpan di: /kaggle/working/mini_dncnn_vogel_spiral_outputs/emg_mini_dncnn_vogel_spiral_100ep.pt\n"}
+,{"stream_name":"stdout","time":3484.450293336,"data":"\n"}
+,{"stream_name":"stdout","time":3484.450340093,"data":"=== TABEL HASIL UJI END-TO-END MINI-DnCNN (100 EPOCH) PADA VOGEL / GOLDEN SPIRAL RGBA PNG — KONTAMINASI [EMG] ===\n"}
+,{"stream_name":"stdout","time":3484.450349735,"data":"                       Mapping Artifact  SNR_Input_dB  RMSE_Noisy  RMSE_Denoised  RRMSE_t_Denoised  RRMSE_s_Denoised  CC_Noisy  CC_Denoised  SNR_Out_dB  Delta_SNR_dB\n"}
+,{"stream_name":"stdout","time":3484.450355559,"data":"Vogel / Golden Spiral RGBA PNG      EMG            -7    2.238721       0.885137          0.882186          0.724117  0.404078     0.466093    1.121282      8.121282\n"}
+,{"stream_name":"stdout","time":3484.45036173,"data":"Vogel / Golden Spiral RGBA PNG      EMG            -6    1.995262       0.862071          0.859003          0.707687  0.444474     0.503787    1.354949      7.354949\n"}
+,{"stream_name":"stdout","time":3484.450366888,"data":"Vogel / Golden Spiral RGBA PNG      EMG            -5    1.778279       0.838048          0.834986          0.686812  0.486799     0.542812    1.602171      6.602171\n"}
+,{"stream_name":"stdout","time":3484.450372135,"data":"Vogel / Golden Spiral RGBA PNG      EMG            -4    1.584893       0.811730          0.808790          0.662270  0.530544     0.582380    1.878580      5.878580\n"}
+,{"stream_name":"stdout","time":3484.450377224,"data":"Vogel / Golden Spiral RGBA PNG      EMG            -3    1.412538       0.782933          0.780216          0.635372  0.575065     0.621493    2.189320      5.189320\n"}
+,{"stream_name":"stdout","time":3484.450382716,"data":"Vogel / Golden Spiral RGBA PNG      EMG            -2    1.258925       0.751691          0.749269          0.607187  0.619609     0.659546    2.538215      4.538215\n"}
+,{"stream_name":"stdout","time":3484.450388749,"data":"Vogel / Golden Spiral RGBA PNG      EMG            -1    1.122018       0.718145          0.716057          0.578294  0.663359     0.696192    2.928749      3.928749\n"}
+,{"stream_name":"stdout","time":3484.450394727,"data":"Vogel / Golden Spiral RGBA PNG      EMG             0    1.000000       0.682701          0.680951          0.548922  0.705501     0.731108    3.361855      3.361855\n"}
+,{"stream_name":"stdout","time":3484.450400431,"data":"Vogel / Golden Spiral RGBA PNG      EMG             1    0.891251       0.646028          0.644593          0.519342  0.745290     0.763932    3.834983      2.834983\n"}
+,{"stream_name":"stdout","time":3484.450420261,"data":"Vogel / Golden Spiral RGBA PNG      EMG             2    0.794328       0.608922          0.607765          0.489921  0.782112     0.794301    4.342784      2.342784\n"}
+,{"stream_name":"stdout","time":3484.45042507,"data":"Rata-rata Peningkatan SNR EMG (Delta SNR) : +5.02 dB\n"}
+,{"stream_name":"stdout","time":3484.450429595,"data":"Rata-rata Korelasi EMG (CC Denoised)      : 0.6362\n"}
+,{"stream_name":"stdout","time":3484.450435085,"data":"Rata-rata RRMSE_t / RRMSE_s EMG           : 0.7564 / 0.6160\n"}
+,{"stream_name":"stdout","time":3484.676211776,"data":"=== RINGKASAN RATA-RATA LINTAS 10 LEVEL SNR (-7 dB s.d. +2 dB) — MINI-DnCNN [Vogel / Golden Spiral RGBA PNG] ===\n"}
+,{"stream_name":"stdout","time":3484.67625844,"data":"                       Mapping     Kontaminasi  Mean_RMSE_Noisy  Mean_RMSE_Denoised  Mean_RRMSE_t  Mean_RRMSE_s  Mean_CC_Noisy  Mean_CC_Denoised  Mean_SNR_Out_dB  Mean_Delta_SNR_dB\n"}
+,{"stream_name":"stdout","time":3484.676265496,"data":"Vogel / Golden Spiral RGBA PNG EOG (100 Epoch)         1.407622            0.513634      0.503363      0.350314       0.591568          0.857794         6.152394           8.652394\n"}
+,{"stream_name":"stdout","time":3484.676270532,"data":"Vogel / Golden Spiral RGBA PNG EMG (100 Epoch)         1.407622            0.758741      0.756382      0.615992       0.595683          0.636164         2.515289           5.015289\n"}
+,{"stream_name":"stderr","time":3494.077534893,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3494.077614417,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3494.225615541,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3494.225651768,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3495.010879927,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3495.113311655,"data":"[NbConvertApp] Writing 1057838 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3497.773635216,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3498.463139612,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":3498.463201393,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":3498.46375037,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":3498.464078676,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":3498.464441414,"data":"[NbConvertApp] Writing 472655 bytes to __results__.html\n"}
+]

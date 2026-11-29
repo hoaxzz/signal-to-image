@@ -1,0 +1,114 @@
+[{"stream_name":"stderr","time":7.171110538,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.171149186,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.171153025,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.171155549,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.7071742279999995,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.707202019,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.707211564,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.707214824,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.831255809,"data":"Mapping Aktif: Fermat Spiral RGBA PNG (64x64x4)\n"}
+,{"stream_name":"stdout","time":14.831295302000001,"data":"Device Aktif : cuda (Tesla T4)\n"}
+,{"stream_name":"stdout","time":14.831298929999999,"data":"Total Epoch  : 100 Epoch per jenis kontaminasi (EOG \u0026 EMG)\n"}
+,{"stream_name":"stdout","time":14.831301731,"data":"EOG Data Dir : /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/eog\n"}
+,{"stream_name":"stdout","time":14.831304443,"data":"EMG Data Dir : /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/emg\n"}
+,{"stream_name":"stdout","time":14.831306861,"data":"Output Dir   : /kaggle/working/mini_dncnn_fermat_spiral_outputs\n"}
+,{"stream_name":"stdout","time":15.489387965,"data":"[EOG - Fermat Spiral RGBA PNG] Shape Sinyal: (512,) | PNG: (64, 64, 4) (2,909 B) | Grid CNN: (2, 64, 64) | Construction RMSE: 0.000000 | Bit-Exact: True\n"}
+,{"stream_name":"stdout","time":15.62942256,"data":"[EMG - Fermat Spiral RGBA PNG] Shape Sinyal: (512,) | PNG: (64, 64, 4) (2,919 B) | Grid CNN: (2, 64, 64) | Construction RMSE: 0.000000 | Bit-Exact: True\n"}
+,{"stream_name":"stdout","time":15.896520412,"data":"Arsitektur MiniDnCNN berhasil dibuat!\n"}
+,{"stream_name":"stdout","time":15.896583077,"data":"Total Parameter : 38,049 parameter (~148.6 KB)\n"}
+,{"stream_name":"stdout","time":15.896589116,"data":"MiniDnCNN(\n"}
+,{"stream_name":"stdout","time":15.89659289,"data":"  (net): Sequential(\n"}
+,{"stream_name":"stdout","time":15.896596731,"data":"    (0): Conv2d(2, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":15.896600742,"data":"    (1): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":15.896604347,"data":"    (2): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":15.896607856,"data":"    (3): GroupNorm(8, 64, eps=1e-05, affine=True)\n"}
+,{"stream_name":"stdout","time":15.896611237,"data":"    (4): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":15.896614467,"data":"    (5): Conv2d(64, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":15.896618056,"data":"    (6): GroupNorm(8, 32, eps=1e-05, affine=True)\n"}
+,{"stream_name":"stdout","time":15.896621401,"data":"    (7): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":15.896625089,"data":"    (8): Conv2d(32, 1, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":15.896633136,"data":"  )\n"}
+,{"stream_name":"stdout","time":15.896650158,"data":")\n"}
+,{"stream_name":"stdout","time":16.397831977,"data":"Dataset [EOG] dimuat dari: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/eog\n"}
+,{"stream_name":"stdout","time":16.397896833,"data":"  Train : (27200, 512) | Val : (3400, 512) | Test : (3400, 512)\n"}
+,{"stream_name":"stdout","time":16.481655161,"data":"Dataset [EMG] dimuat dari: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/emg\n"}
+,{"stream_name":"stdout","time":16.481714371,"data":"  Train : (36110, 512) | Val : (4510, 512) | Test : (4520, 512)\n"}
+,{"stream_name":"stdout","time":21.698742382,"data":"=== Melatih MiniDnCNN [Fermat Spiral RGBA PNG] pada Kontaminasi [EOG] (100 Epoch, Params=38,049) ===\n"}
+,{"stream_name":"stdout","time":21.698778432,"data":"    Sumber Data: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/eog\n"}
+,{"stream_name":"stdout","time":40.533484153,"data":"  Epoch   1/100 ( 18.8s) | Train Loss: 0.6884 | Val Loss: 0.6077 | Val RMSE: 0.7188 | RRMSE_t: 0.7081 | CC: 0.7100 | Val SNR: 3.13 dB\n"}
+,{"stream_name":"stdout","time":169.014022789,"data":"  Epoch  10/100 (147.3s) | Train Loss: 0.5004 | Val Loss: 0.4996 | Val RMSE: 0.6343 | RRMSE_t: 0.6266 | CC: 0.7736 | Val SNR: 4.17 dB\n"}
+,{"stream_name":"stdout","time":311.470575996,"data":"  Epoch  20/100 (289.8s) | Train Loss: 0.4764 | Val Loss: 0.4949 | Val RMSE: 0.6278 | RRMSE_t: 0.6214 | CC: 0.7793 | Val SNR: 4.22 dB\n"}
+,{"stream_name":"stdout","time":453.749279693,"data":"  Epoch  30/100 (432.0s) | Train Loss: 0.4620 | Val Loss: 0.4798 | Val RMSE: 0.6182 | RRMSE_t: 0.6109 | CC: 0.7867 | Val SNR: 4.39 dB\n"}
+,{"stream_name":"stdout","time":596.245276258,"data":"  Epoch  40/100 (574.5s) | Train Loss: 0.4512 | Val Loss: 0.4694 | Val RMSE: 0.6125 | RRMSE_t: 0.6043 | CC: 0.7913 | Val SNR: 4.49 dB\n"}
+,{"stream_name":"stdout","time":738.675739824,"data":"  Epoch  50/100 (717.0s) | Train Loss: 0.4402 | Val Loss: 0.4608 | Val RMSE: 0.6052 | RRMSE_t: 0.5973 | CC: 0.7964 | Val SNR: 4.59 dB\n"}
+,{"stream_name":"stdout","time":881.251315653,"data":"  Epoch  60/100 (859.5s) | Train Loss: 0.4318 | Val Loss: 0.4561 | Val RMSE: 0.6011 | RRMSE_t: 0.5934 | CC: 0.7997 | Val SNR: 4.65 dB\n"}
+,{"stream_name":"stdout","time":1023.58666872,"data":"  Epoch  70/100 (1001.9s) | Train Loss: 0.4260 | Val Loss: 0.4484 | Val RMSE: 0.5964 | RRMSE_t: 0.5880 | CC: 0.8030 | Val SNR: 4.74 dB\n"}
+,{"stream_name":"stdout","time":1166.115634538,"data":"  Epoch  80/100 (1144.4s) | Train Loss: 0.4218 | Val Loss: 0.4454 | Val RMSE: 0.5951 | RRMSE_t: 0.5862 | CC: 0.8041 | Val SNR: 4.77 dB\n"}
+,{"stream_name":"stdout","time":1308.704357988,"data":"  Epoch  90/100 (1287.0s) | Train Loss: 0.4193 | Val Loss: 0.4432 | Val RMSE: 0.5930 | RRMSE_t: 0.5842 | CC: 0.8055 | Val SNR: 4.80 dB\n"}
+,{"stream_name":"stdout","time":1451.297364141,"data":"  Epoch 100/100 (1429.6s) | Train Loss: 0.4184 | Val Loss: 0.4426 | Val RMSE: 0.5925 | RRMSE_t: 0.5837 | CC: 0.8059 | Val SNR: 4.81 dB\n"}
+,{"stream_name":"stdout","time":1451.297407012,"data":"--\u003e Pelatihan [EOG - Fermat Spiral RGBA PNG] selesai dalam 1429.6s | Best Epoch: 97 (Val RMSE=0.5920)\n"}
+,{"stream_name":"stdout","time":1451.297414524,"data":"--\u003e Checkpoint disimpan di: /kaggle/working/mini_dncnn_fermat_spiral_outputs/eog_mini_dncnn_fermat_spiral_100ep.pt\n"}
+,{"stream_name":"stdout","time":1457.592787002,"data":"\n"}
+,{"stream_name":"stdout","time":1457.592838754,"data":"=== TABEL HASIL UJI END-TO-END MINI-DnCNN (100 EPOCH) PADA FERMAT SPIRAL RGBA PNG — KONTAMINASI [EOG] ===\n"}
+,{"stream_name":"stdout","time":1457.592846527,"data":"               Mapping Artifact  SNR_Input_dB  RMSE_Noisy  RMSE_Denoised  RRMSE_t_Denoised  RRMSE_s_Denoised  CC_Noisy  CC_Denoised  SNR_Out_dB  Delta_SNR_dB\n"}
+,{"stream_name":"stdout","time":1457.592852168,"data":"Fermat Spiral RGBA PNG      EOG            -7    2.238721       0.642766          0.633309          0.459200  0.397711     0.766637    4.099027     11.099027\n"}
+,{"stream_name":"stdout","time":1457.592868065,"data":"Fermat Spiral RGBA PNG      EOG            -6    1.995262       0.624480          0.614955          0.448329  0.438320     0.781388    4.359576     10.359576\n"}
+,{"stream_name":"stdout","time":1457.592871899,"data":"Fermat Spiral RGBA PNG      EOG            -5    1.778279       0.611415          0.601939          0.437825  0.480988     0.791689    4.547561      9.547561\n"}
+,{"stream_name":"stdout","time":1457.592875625,"data":"Fermat Spiral RGBA PNG      EOG            -4    1.584893       0.600281          0.590940          0.427493  0.525209     0.800274    4.708141      8.708141\n"}
+,{"stream_name":"stdout","time":1457.59288486,"data":"Fermat Spiral RGBA PNG      EOG            -3    1.412538       0.589393          0.580312          0.417251  0.570331     0.808461    4.864325      7.864325\n"}
+,{"stream_name":"stdout","time":1457.592892322,"data":"Fermat Spiral RGBA PNG      EOG            -2    1.258925       0.577631          0.568966          0.406941  0.615574     0.817021    5.032269      7.032269\n"}
+,{"stream_name":"stdout","time":1457.59289483,"data":"Fermat Spiral RGBA PNG      EOG            -1    1.122018       0.564239          0.556145          0.396406  0.660083     0.826395    5.224499      6.224499\n"}
+,{"stream_name":"stdout","time":1457.592897269,"data":"Fermat Spiral RGBA PNG      EOG             0    1.000000       0.548772          0.541377          0.385528  0.702993     0.836776    5.450558      5.450558\n"}
+,{"stream_name":"stdout","time":1457.592899767,"data":"Fermat Spiral RGBA PNG      EOG             1    0.891251       0.531130          0.524511          0.374170  0.743506     0.848099    5.716399      4.716399\n"}
+,{"stream_name":"stdout","time":1457.592902442,"data":"Fermat Spiral RGBA PNG      EOG             2    0.794328       0.511536          0.505708          0.362263  0.780967     0.860110    6.023914      4.023914\n"}
+,{"stream_name":"stdout","time":1457.592904924,"data":"Rata-rata Peningkatan SNR EOG (Delta SNR) : +7.50 dB\n"}
+,{"stream_name":"stdout","time":1457.592907218,"data":"Rata-rata Korelasi EOG (CC Denoised)      : 0.8137\n"}
+,{"stream_name":"stdout","time":1457.592909609,"data":"Rata-rata RRMSE_t / RRMSE_s EOG           : 0.5718 / 0.4115\n"}
+,{"stream_name":"stdout","time":1458.08084641,"data":"=== Melatih MiniDnCNN [Fermat Spiral RGBA PNG] pada Kontaminasi [EMG] (100 Epoch, Params=38,049) ===\n"}
+,{"stream_name":"stdout","time":1458.080892794,"data":"    Sumber Data: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/emg\n"}
+,{"stream_name":"stdout","time":1477.037955133,"data":"  Epoch   1/100 ( 19.0s) | Train Loss: 0.5915 | Val Loss: 0.5241 | Val RMSE: 0.6365 | RRMSE_t: 0.6228 | CC: 0.7743 | Val SNR: 4.31 dB\n"}
+,{"stream_name":"stdout","time":1647.211760717,"data":"  Epoch  10/100 (189.1s) | Train Loss: 0.4922 | Val Loss: 0.4947 | Val RMSE: 0.6196 | RRMSE_t: 0.6043 | CC: 0.7831 | Val SNR: 4.60 dB\n"}
+,{"stream_name":"stdout","time":1836.019221819,"data":"  Epoch  20/100 (377.9s) | Train Loss: 0.4813 | Val Loss: 0.4884 | Val RMSE: 0.6157 | RRMSE_t: 0.6004 | CC: 0.7848 | Val SNR: 4.67 dB\n"}
+,{"stream_name":"stdout","time":2024.812768377,"data":"  Epoch  30/100 (566.7s) | Train Loss: 0.4774 | Val Loss: 0.4953 | Val RMSE: 0.6174 | RRMSE_t: 0.6028 | CC: 0.7826 | Val SNR: 4.62 dB\n"}
+,{"stream_name":"stdout","time":2213.851272669,"data":"  Epoch  40/100 (755.8s) | Train Loss: 0.4729 | Val Loss: 0.4973 | Val RMSE: 0.6206 | RRMSE_t: 0.6058 | CC: 0.7838 | Val SNR: 4.58 dB\n"}
+,{"stream_name":"stdout","time":2402.696803697,"data":"  Epoch  50/100 (944.6s) | Train Loss: 0.4695 | Val Loss: 0.4859 | Val RMSE: 0.6150 | RRMSE_t: 0.5990 | CC: 0.7869 | Val SNR: 4.70 dB\n"}
+,{"stream_name":"stdout","time":2591.632022218,"data":"  Epoch  60/100 (1133.5s) | Train Loss: 0.4683 | Val Loss: 0.4855 | Val RMSE: 0.6137 | RRMSE_t: 0.5986 | CC: 0.7850 | Val SNR: 4.69 dB\n"}
+,{"stream_name":"stdout","time":2780.694103784,"data":"  Epoch  70/100 (1322.6s) | Train Loss: 0.4666 | Val Loss: 0.4847 | Val RMSE: 0.6125 | RRMSE_t: 0.5972 | CC: 0.7859 | Val SNR: 4.71 dB\n"}
+,{"stream_name":"stdout","time":2969.84781571,"data":"  Epoch  80/100 (1511.8s) | Train Loss: 0.4650 | Val Loss: 0.4837 | Val RMSE: 0.6131 | RRMSE_t: 0.5974 | CC: 0.7862 | Val SNR: 4.71 dB\n"}
+,{"stream_name":"stdout","time":3158.869261641,"data":"  Epoch  90/100 (1700.8s) | Train Loss: 0.4641 | Val Loss: 0.4837 | Val RMSE: 0.6126 | RRMSE_t: 0.5971 | CC: 0.7861 | Val SNR: 4.72 dB\n"}
+,{"stream_name":"stdout","time":3347.850673452,"data":"  Epoch 100/100 (1889.8s) | Train Loss: 0.4635 | Val Loss: 0.4833 | Val RMSE: 0.6126 | RRMSE_t: 0.5970 | CC: 0.7863 | Val SNR: 4.72 dB\n"}
+,{"stream_name":"stdout","time":3347.85071569,"data":"--\u003e Pelatihan [EMG - Fermat Spiral RGBA PNG] selesai dalam 1889.8s | Best Epoch: 55 (Val RMSE=0.6123)\n"}
+,{"stream_name":"stdout","time":3347.850720401,"data":"--\u003e Checkpoint disimpan di: /kaggle/working/mini_dncnn_fermat_spiral_outputs/emg_mini_dncnn_fermat_spiral_100ep.pt\n"}
+,{"stream_name":"stdout","time":3356.244793615,"data":"\n"}
+,{"stream_name":"stdout","time":3356.244833092,"data":"=== TABEL HASIL UJI END-TO-END MINI-DnCNN (100 EPOCH) PADA FERMAT SPIRAL RGBA PNG — KONTAMINASI [EMG] ===\n"}
+,{"stream_name":"stdout","time":3356.244841523,"data":"               Mapping Artifact  SNR_Input_dB  RMSE_Noisy  RMSE_Denoised  RRMSE_t_Denoised  RRMSE_s_Denoised  CC_Noisy  CC_Denoised  SNR_Out_dB  Delta_SNR_dB\n"}
+,{"stream_name":"stdout","time":3356.244847726,"data":"Fermat Spiral RGBA PNG      EMG            -7    2.238721       0.770877          0.762139          0.530925  0.404078     0.636379    2.468710      9.468710\n"}
+,{"stream_name":"stdout","time":3356.244853404,"data":"Fermat Spiral RGBA PNG      EMG            -6    1.995262       0.737139          0.728061          0.505918  0.444474     0.674920    2.875905      8.875905\n"}
+,{"stream_name":"stdout","time":3356.244858494,"data":"Fermat Spiral RGBA PNG      EMG            -5    1.778279       0.702198          0.692979          0.478272  0.486799     0.711661    3.312732      8.312732\n"}
+,{"stream_name":"stdout","time":3356.244862638,"data":"Fermat Spiral RGBA PNG      EMG            -4    1.584893       0.666003          0.656876          0.449907  0.530544     0.746136    3.782774      7.782774\n"}
+,{"stream_name":"stdout","time":3356.244867222,"data":"Fermat Spiral RGBA PNG      EMG            -3    1.412538       0.628963          0.620171          0.422161  0.575065     0.777952    4.284380      7.284380\n"}
+,{"stream_name":"stdout","time":3356.244871802,"data":"Fermat Spiral RGBA PNG      EMG            -2    1.258925       0.591584          0.583344          0.395771  0.619609     0.806899    4.815001      6.815001\n"}
+,{"stream_name":"stdout","time":3356.244876459,"data":"Fermat Spiral RGBA PNG      EMG            -1    1.122018       0.554402          0.546879          0.370861  0.663359     0.832898    5.371547      6.371547\n"}
+,{"stream_name":"stdout","time":3356.244881243,"data":"Fermat Spiral RGBA PNG      EMG             0    1.000000       0.517947          0.511238          0.347388  0.705501     0.855978    5.950356      5.950356\n"}
+,{"stream_name":"stdout","time":3356.244885841,"data":"Fermat Spiral RGBA PNG      EMG             1    0.891251       0.482684          0.476822          0.325375  0.745290     0.876258    6.547391      5.547391\n"}
+,{"stream_name":"stdout","time":3356.244890619,"data":"Fermat Spiral RGBA PNG      EMG             2    0.794328       0.448985          0.443952          0.304767  0.782112     0.893917    7.158394      5.158394\n"}
+,{"stream_name":"stdout","time":3356.244908297,"data":"Rata-rata Peningkatan SNR EMG (Delta SNR) : +7.16 dB\n"}
+,{"stream_name":"stdout","time":3356.244912233,"data":"Rata-rata Korelasi EMG (CC Denoised)      : 0.7813\n"}
+,{"stream_name":"stdout","time":3356.244915806,"data":"Rata-rata RRMSE_t / RRMSE_s EMG           : 0.6022 / 0.4131\n"}
+,{"stream_name":"stdout","time":3356.44722454,"data":"=== RINGKASAN RATA-RATA LINTAS 10 LEVEL SNR (-7 dB s.d. +2 dB) — MINI-DnCNN [Fermat Spiral RGBA PNG] ===\n"}
+,{"stream_name":"stdout","time":3356.447282021,"data":"               Mapping     Kontaminasi  Mean_RMSE_Noisy  Mean_RMSE_Denoised  Mean_RRMSE_t  Mean_RRMSE_s  Mean_CC_Noisy  Mean_CC_Denoised  Mean_SNR_Out_dB  Mean_Delta_SNR_dB\n"}
+,{"stream_name":"stdout","time":3356.447290192,"data":"Fermat Spiral RGBA PNG EOG (100 Epoch)         1.407622            0.580164      0.571816      0.411541       0.591568          0.813685         5.002627           7.502627\n"}
+,{"stream_name":"stdout","time":3356.447294891,"data":"Fermat Spiral RGBA PNG EMG (100 Epoch)         1.407622            0.610078      0.602246      0.413134       0.595683          0.781300         4.656719           7.156719\n"}
+,{"stream_name":"stderr","time":3364.674207695,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3364.674253895,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3364.812137166,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3364.812163919,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3365.541664574,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3365.635503921,"data":"[NbConvertApp] Writing 1051872 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3368.091233943,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3368.757310986,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":3368.757347533,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":3368.757765705,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":3368.758084039,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":3368.758440881,"data":"[NbConvertApp] Writing 472472 bytes to __results__.html\n"}
+]
