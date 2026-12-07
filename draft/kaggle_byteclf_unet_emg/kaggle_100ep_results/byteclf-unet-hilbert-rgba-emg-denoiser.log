@@ -1,0 +1,108 @@
+[{"stream_name":"stderr","time":9.594244097,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.594310249,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.594318091,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.594322768,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.255232804,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.255276446,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.255280953,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.255283752,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":21.012024351,"data":"PyTorch      : 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":21.012065529,"data":"Device Aktif : cuda (Tesla T4)\n"}
+,{"stream_name":"stdout","time":21.012081306,"data":"Artefak      : EMG | SMOKE_TEST=False | EPOCHS=100 | BATCH_SIZE=256 | LR=0.002\n"}
+,{"stream_name":"stdout","time":21.012086106,"data":"Model Config : ARCH=unet (small) | byte_embedding=False | decode_mode=median\n"}
+,{"stream_name":"stdout","time":21.01209001,"data":"Dataset Dir  : /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/emg\n"}
+,{"stream_name":"stdout","time":21.01209371,"data":"Output Dir   : /kaggle/working/byteclf_outputs\n"}
+,{"stream_name":"stdout","time":22.449716404,"data":"[Split Disjoint Check] Total epoch bersih=4514 | Train=[0:3611] (3611) | Val=[3611:4062] (451) | Test=[4062:4514] (452) | Overlap=0\n"}
+,{"stream_name":"stdout","time":24.598853374,"data":"\n"}
+,{"stream_name":"stdout","time":24.598893444,"data":"=== GERBANG AWAL: BATAS ATAS bfloat16 PADA SPLIT VALIDASI [EMG] (N=4510) ===\n"}
+,{"stream_name":"stdout","time":24.598898813,"data":"(a) Clean -\u003e Top-2-Byte (bfloat16) -\u003e PNG -\u003e Decode vs Clean Asli:\n"}
+,{"stream_name":"stdout","time":24.598902031,"data":"    RRMSE_t: median=0.003296 | mean=0.003295\n"}
+,{"stream_name":"stdout","time":24.598904614,"data":"    CC     : median=0.999998 | mean=0.999998\n"}
+,{"stream_name":"stdout","time":24.598907112,"data":"    RMSE=0.003298 | RRMSE_s=0.003059 | SNR_out=49.65 dB\n"}
+,{"stream_name":"stdout","time":24.59890961,"data":"(b) Sinyal Kotor Tanpa Model vs Clean Asli (Acuan Delta_SNR):\n"}
+,{"stream_name":"stdout","time":24.598912107,"data":"    RRMSE_t: median=1.335731 | mean=1.407622\n"}
+,{"stream_name":"stdout","time":24.598914693,"data":"    CC     : median=0.604125 | mean=0.599623\n"}
+,{"stream_name":"stdout","time":24.59891717,"data":"    RMSE=1.480928 | RRMSE_s=1.204030 | SNR_in=-2.50 dB\n"}
+,{"stream_name":"stdout","time":24.598919575,"data":"    Delta_SNR Batas Atas (a vs b): +52.15 dB\n"}
+,{"stream_name":"stdout","time":24.598922098,"data":"[GERBANG LOLOS] Batas atas bfloat16 sangat akurat (RRMSE_t \u003c\u003c 0.01, CC ~ 1.0). Jalur dua byte atas layak diuji.\n"}
+,{"stream_name":"stdout","time":24.92840936,"data":"[Unit Test Byte Ops] 100/100 sampel nyata lolos roundtrip encode -\u003e PNG -\u003e rgba_to_bytes -\u003e PNG -\u003e decode bit-exact.\n"}
+,{"stream_name":"stdout","time":25.942535691,"data":"[Uji (a) Oracle OK] np.array_equal(oracle, truncate_to_top2_bytes(clean)) == True | Batas atas subset: median RRMSE_t=0.003325, median CC=0.999999\n"}
+,{"stream_name":"stdout","time":31.526409613,"data":"[Uji (b) PNG==Pack OK] 16/16 sampel decode PNG identik (np.array_equal float32) dengan pack byte prediksi (NaN/Inf smoke=0).\n"}
+,{"stream_name":"stdout","time":31.526471778,"data":"[Uji (c) Forward Pure Byte OK] Total Params=536,160 (~2094.4 KB) | Input=uint8/255.0 -\u003e 46 submodul Conv2d/GroupNorm/GELU/Upsample -\u003e 2x Conv1x1(256). Tidak ada view('\u003cf4') atau konversi amplitudo float di forward().\n"}
+,{"stream_name":"stdout","time":31.566871303,"data":"[Uji (d) Smoke Forward OK] logits_b3=(8, 256, 32, 32), logits_b2=(8, 256, 32, 32), loss=15.4124 (ce_b3=3.1852, ord_b3=3.1952, ce_b2=5.6812, ord_b2=0.3309) | allowed_b3_sub=20/256\n"}
+,{"stream_name":"stdout","time":32.057185911,"data":"[Split Disjoint Check] Total epoch bersih=4514 | Train=[0:3611] (3611) | Val=[3611:4062] (451) | Test=[4062:4514] (452) | Overlap=0\n"}
+,{"stream_name":"stdout","time":58.123044604,"data":"[Cache Built] Pre-encode RGBA uint8 (emg_full) via encode_hilbert_png selesai dalam 26.07s\n"}
+,{"stream_name":"stdout","time":58.946877333,"data":"[Allowed Byte-3 Train] Jumlah kelas diizinkan: 27/256 -\u003e [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192]\n"}
+,{"stream_name":"stdout","time":58.946918636,"data":"[Model] ByteClassifierUNet (unet, byte_embedding=False) | Params: 536,160 (~2094.4 KB)\n"}
+,{"stream_name":"stdout","time":64.79487495,"data":"\n"}
+,{"stream_name":"stdout","time":64.794918417,"data":"=== Melatih ByteClassifierUNet (unet) pada [EMG] (100 Epoch, AMP=False) ===\n"}
+,{"stream_name":"stdout","time":104.661850128,"data":"  Epoch   1/100 ( 39.9s) | TrLoss=10.8598 | VaLoss=10.3360 | AccB3=0.416 | AccB2=0.006 | VaMedRRMSE_t=0.7995 | VaMedCC=0.6358 | NaN/Inf=0.00% *BEST*\n"}
+,{"stream_name":"stdout","time":145.593343451,"data":"  Epoch   2/100 ( 80.8s) | TrLoss=10.2317 | VaLoss=10.2487 | AccB3=0.425 | AccB2=0.005 | VaMedRRMSE_t=0.7838 | VaMedCC=0.6537 | NaN/Inf=0.00% *BEST*\n"}
+,{"stream_name":"stdout","time":272.55342993,"data":"  Epoch   5/100 (207.8s) | TrLoss=9.2959 | VaLoss=10.7448 | AccB3=0.402 | AccB2=0.005 | VaMedRRMSE_t=0.8508 | VaMedCC=0.6070 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":483.238636878,"data":"  Epoch  10/100 (418.4s) | TrLoss=8.6014 | VaLoss=11.4748 | AccB3=0.388 | AccB2=0.005 | VaMedRRMSE_t=0.8627 | VaMedCC=0.5874 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":693.849672361,"data":"  Epoch  15/100 (629.1s) | TrLoss=8.3459 | VaLoss=11.6146 | AccB3=0.380 | AccB2=0.004 | VaMedRRMSE_t=0.8882 | VaMedCC=0.5814 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":904.254890352,"data":"  Epoch  20/100 (839.5s) | TrLoss=8.2113 | VaLoss=11.9321 | AccB3=0.373 | AccB2=0.004 | VaMedRRMSE_t=0.8945 | VaMedCC=0.5701 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":1114.736775018,"data":"  Epoch  25/100 (1049.9s) | TrLoss=8.1413 | VaLoss=12.1383 | AccB3=0.372 | AccB2=0.005 | VaMedRRMSE_t=0.8997 | VaMedCC=0.5744 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":1325.435203626,"data":"  Epoch  30/100 (1260.6s) | TrLoss=8.0592 | VaLoss=12.3959 | AccB3=0.370 | AccB2=0.005 | VaMedRRMSE_t=0.8877 | VaMedCC=0.5737 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":1535.782371098,"data":"  Epoch  35/100 (1471.0s) | TrLoss=7.9710 | VaLoss=12.4656 | AccB3=0.373 | AccB2=0.004 | VaMedRRMSE_t=0.8880 | VaMedCC=0.5786 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":1746.368149707,"data":"  Epoch  40/100 (1681.6s) | TrLoss=7.9331 | VaLoss=12.7179 | AccB3=0.370 | AccB2=0.004 | VaMedRRMSE_t=0.8908 | VaMedCC=0.5801 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":1956.83341761,"data":"  Epoch  45/100 (1892.0s) | TrLoss=7.8728 | VaLoss=12.7082 | AccB3=0.371 | AccB2=0.005 | VaMedRRMSE_t=0.8896 | VaMedCC=0.5767 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":2167.54165839,"data":"  Epoch  50/100 (2102.7s) | TrLoss=7.8335 | VaLoss=12.7377 | AccB3=0.370 | AccB2=0.004 | VaMedRRMSE_t=0.8925 | VaMedCC=0.5793 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":2378.304074834,"data":"  Epoch  55/100 (2313.5s) | TrLoss=7.8248 | VaLoss=12.8992 | AccB3=0.373 | AccB2=0.004 | VaMedRRMSE_t=0.8855 | VaMedCC=0.5841 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":2588.779387287,"data":"  Epoch  60/100 (2524.0s) | TrLoss=7.8019 | VaLoss=12.7865 | AccB3=0.370 | AccB2=0.005 | VaMedRRMSE_t=0.9056 | VaMedCC=0.5759 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":2799.488826694,"data":"  Epoch  65/100 (2734.7s) | TrLoss=7.7093 | VaLoss=13.0690 | AccB3=0.373 | AccB2=0.004 | VaMedRRMSE_t=0.8891 | VaMedCC=0.5859 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":3010.001246793,"data":"  Epoch  70/100 (2945.2s) | TrLoss=7.6786 | VaLoss=13.2308 | AccB3=0.372 | AccB2=0.004 | VaMedRRMSE_t=0.8857 | VaMedCC=0.5817 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":3220.438909347,"data":"  Epoch  75/100 (3155.6s) | TrLoss=7.6460 | VaLoss=13.3232 | AccB3=0.372 | AccB2=0.005 | VaMedRRMSE_t=0.8910 | VaMedCC=0.5842 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":3430.997406,"data":"  Epoch  80/100 (3366.2s) | TrLoss=7.6230 | VaLoss=13.4468 | AccB3=0.375 | AccB2=0.004 | VaMedRRMSE_t=0.8866 | VaMedCC=0.5861 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":3641.461280901,"data":"  Epoch  85/100 (3576.7s) | TrLoss=7.5845 | VaLoss=13.6469 | AccB3=0.373 | AccB2=0.004 | VaMedRRMSE_t=0.8851 | VaMedCC=0.5861 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":3852.146835608,"data":"  Epoch  90/100 (3787.4s) | TrLoss=7.5759 | VaLoss=13.7273 | AccB3=0.373 | AccB2=0.004 | VaMedRRMSE_t=0.8847 | VaMedCC=0.5860 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":4062.471026932,"data":"  Epoch  95/100 (3997.7s) | TrLoss=7.5565 | VaLoss=13.7911 | AccB3=0.373 | AccB2=0.004 | VaMedRRMSE_t=0.8861 | VaMedCC=0.5860 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":4272.852088192,"data":"  Epoch 100/100 (4208.1s) | TrLoss=7.5494 | VaLoss=13.8642 | AccB3=0.373 | AccB2=0.004 | VaMedRRMSE_t=0.8869 | VaMedCC=0.5866 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":4272.852152719,"data":"\n"}
+,{"stream_name":"stdout","time":4272.852158814,"data":"[Tuning decode_mode pada Split VALIDASI (Test tidak disentuh)]\n"}
+,{"stream_name":"stdout","time":4275.221015561,"data":"  decode_mode=argmax -\u003e Val Med RRMSE_t=0.9445 | Med CC=0.5733 | AccB3=0.4687 | AccB2=0.0055 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":4278.096168676,"data":"  decode_mode=median -\u003e Val Med RRMSE_t=0.7838 | Med CC=0.6537 | AccB3=0.4252 | AccB2=0.0054 | NaN/Inf=0.00%\n"}
+,{"stream_name":"stdout","time":4278.096211219,"data":"--\u003e Checkpoint \u0026 decode_mode terkunci: best_epoch=2, decode_mode='median'\n"}
+,{"stream_name":"stdout","time":4284.934753956,"data":"[Evaluasi Test Selesai] Total sampel test terevaluasi via PNG: 4520 (setiap SNR=452)\n"}
+,{"stream_name":"stdout","time":4284.934789124,"data":"\n"}
+,{"stream_name":"stdout","time":4284.934795319,"data":"=== HASIL TEST UTAMA (SELURUH TEST SET VIA PNG + FALLBACK NaN/Inf) — [EMG] ===\n"}
+,{"stream_name":"stdout","time":4284.934801553,"data":"Artifact  SNR_Input_dB  N_Test  NaN_Inf_Sample_Pct  NaN_Inf_Val_Pct   Acc_B3   Acc_B2  Pct_RRMSE_t_lt_1  RMSE_Noisy_Mean  RMSE_Denoised_Mean  RMSE_Denoised_Median  RRMSE_t_Mean  RRMSE_t_Median  RRMSE_s_Mean  RRMSE_s_Median  CC_Noisy_Mean  CC_Denoised_Mean  CC_Denoised_Median  SNR_Out_Mean_dB  SNR_Out_Median_dB  Delta_SNR_Mean_dB  Delta_SNR_Median_dB\n"}
+,{"stream_name":"stdout","time":4284.934807998,"data":"     EMG            -7     452                 0.0              0.0 0.353792 0.005185         84.070796         2.238721            0.920440              0.914134      0.916716        0.914134      0.577499        0.572743       0.404078          0.505379            0.505918         0.790860           0.779801           7.790860             7.779801\n"}
+,{"stream_name":"stdout","time":4284.934821128,"data":"     EMG            -6     452                 0.0              0.0 0.368013 0.005228         92.035398         1.995262            0.892611              0.884662      0.889146        0.884662      0.564162        0.560335       0.444474          0.537957            0.542119         1.054527           1.064455           7.054527             7.064455\n"}
+,{"stream_name":"stdout","time":4284.934825841,"data":"     EMG            -5     452                 0.0              0.0 0.382281 0.005470         96.902655         1.778279            0.865583              0.855922      0.862416        0.855922      0.550458        0.547872       0.486799          0.568457            0.572308         1.317497           1.351319           6.317497             6.351319\n"}
+,{"stream_name":"stdout","time":4284.934830249,"data":"     EMG            -4     452                 0.0              0.0 0.396510 0.005483         99.336283         1.584893            0.839378              0.830540      0.836533        0.830540      0.536333        0.534763       0.530544          0.596842            0.603320         1.579758           1.612787           5.579758             5.612787\n"}
+,{"stream_name":"stdout","time":4284.934835462,"data":"     EMG            -3     452                 0.0              0.0 0.412248 0.005626         99.557522         1.412538            0.812327              0.802812      0.809751        0.802812      0.521792        0.520065       0.575065          0.625182            0.630992         1.860339           1.907727           4.860339             4.907727\n"}
+,{"stream_name":"stdout","time":4284.934839452,"data":"     EMG            -2     452                 0.0              0.0 0.425950 0.005557         99.557522         1.258925            0.788957              0.782010      0.786609        0.782010      0.510258        0.508970       0.619609          0.649017            0.656004         2.110415           2.135749           4.110415             4.135749\n"}
+,{"stream_name":"stdout","time":4284.934843236,"data":"     EMG            -1     452                 0.0              0.0 0.439673 0.005518        100.000000         1.122018            0.767255              0.761803      0.765130        0.761803      0.498613        0.495427       0.663359          0.670286            0.676851         2.349221           2.363148           3.349221             3.363148\n"}
+,{"stream_name":"stdout","time":4284.934846974,"data":"     EMG             0     452                 0.0              0.0 0.454417 0.005449        100.000000         1.000000            0.744725              0.738699      0.742772        0.738699      0.485029        0.480435       0.705501          0.691335            0.696236         2.605523           2.630648           2.605523             2.630648\n"}
+,{"stream_name":"stdout","time":4284.934850939,"data":"     EMG             1     452                 0.0              0.0 0.468348 0.005604        100.000000         0.891251            0.724649              0.720829      0.722977        0.720829      0.474455        0.468362       0.745290          0.709688            0.712599         2.837398           2.843356           1.837398             1.843356\n"}
+,{"stream_name":"stdout","time":4284.934854614,"data":"     EMG             2     452                 0.0              0.0 0.480127 0.005483        100.000000         0.794328            0.706693              0.702236      0.705187        0.702236      0.464567        0.463075       0.782112          0.725372            0.728210         3.052343           3.070344           1.052343             1.070344\n"}
+,{"stream_name":"stdout","time":4284.934860313,"data":"\n"}
+,{"stream_name":"stdout","time":4284.934864492,"data":"=== RINGKASAN RATA-RATA LINTAS 10 LEVEL SNR — [EMG] ===\n"}
+,{"stream_name":"stdout","time":4284.934871743,"data":"Artifact  Total_Test_Signals  Mean_NaN_Inf_Sample_Pct  Mean_NaN_Inf_Val_Pct  Mean_Acc_B3  Mean_Acc_B2  Mean_Pct_RRMSE_t_lt_1  Mean_RMSE_Denoised  Median_RMSE_Denoised  Mean_RRMSE_t  Median_RRMSE_t  Mean_RRMSE_s  Median_RRMSE_s  Mean_CC_Noisy  Mean_CC_Denoised  Median_CC_Denoised  Mean_SNR_Out_dB  Median_SNR_Out_dB  Mean_Delta_SNR_dB  Median_Delta_SNR_dB\n"}
+,{"stream_name":"stdout","time":4284.934876783,"data":"     EMG                4520                      0.0                   0.0     0.418136     0.005461              97.146018            0.806262              0.799365      0.803724        0.799365      0.518317        0.515205       0.595683          0.627951            0.632456         1.955788           1.975933           4.455788             4.475933\n"}
+,{"stream_name":"stdout","time":4284.934881708,"data":"\n"}
+,{"stream_name":"stdout","time":4284.934885106,"data":"=== TABEL TAMBAHAN: SUBSET TANPA PENGGANTIAN NaN/Inf — [EMG] ===\n"}
+,{"stream_name":"stdout","time":4284.934888534,"data":"Artifact  SNR_Input_dB  N_Valid_No_NaN  N_Total  Pct_RRMSE_t_lt_1  RMSE_Denoised_Mean  RMSE_Denoised_Median  RRMSE_t_Mean  RRMSE_t_Median  RRMSE_s_Mean  RRMSE_s_Median  CC_Denoised_Mean  CC_Denoised_Median  SNR_Out_Mean_dB  SNR_Out_Median_dB  Delta_SNR_Mean_dB  Delta_SNR_Median_dB\n"}
+,{"stream_name":"stdout","time":4284.934892821,"data":"     EMG            -7             452      452         84.070796            0.920440              0.914134      0.916716        0.914134      0.577499        0.572743          0.505379            0.505918         0.790860           0.779801           7.790860             7.779801\n"}
+,{"stream_name":"stdout","time":4284.934896954,"data":"     EMG            -6             452      452         92.035398            0.892611              0.884662      0.889146        0.884662      0.564162        0.560335          0.537957            0.542119         1.054527           1.064455           7.054527             7.064455\n"}
+,{"stream_name":"stdout","time":4284.934900869,"data":"     EMG            -5             452      452         96.902655            0.865583              0.855922      0.862416        0.855922      0.550458        0.547872          0.568457            0.572308         1.317497           1.351319           6.317497             6.351319\n"}
+,{"stream_name":"stdout","time":4284.934905678,"data":"     EMG            -4             452      452         99.336283            0.839378              0.830540      0.836533        0.830540      0.536333        0.534763          0.596842            0.603320         1.579758           1.612787           5.579758             5.612787\n"}
+,{"stream_name":"stdout","time":4284.934909847,"data":"     EMG            -3             452      452         99.557522            0.812327              0.802812      0.809751        0.802812      0.521792        0.520065          0.625182            0.630992         1.860339           1.907727           4.860339             4.907727\n"}
+,{"stream_name":"stdout","time":4284.934914241,"data":"     EMG            -2             452      452         99.557522            0.788957              0.782010      0.786609        0.782010      0.510258        0.508970          0.649017            0.656004         2.110415           2.135749           4.110415             4.135749\n"}
+,{"stream_name":"stdout","time":4284.934918777,"data":"     EMG            -1             452      452        100.000000            0.767255              0.761803      0.765130        0.761803      0.498613        0.495427          0.670286            0.676851         2.349221           2.363148           3.349221             3.363148\n"}
+,{"stream_name":"stdout","time":4284.934923145,"data":"     EMG             0             452      452        100.000000            0.744725              0.738699      0.742772        0.738699      0.485029        0.480435          0.691335            0.696236         2.605523           2.630648           2.605523             2.630648\n"}
+,{"stream_name":"stdout","time":4284.934930418,"data":"     EMG             1             452      452        100.000000            0.724649              0.720829      0.722977        0.720829      0.474455        0.468362          0.709688            0.712599         2.837398           2.843356           1.837398             1.843356\n"}
+,{"stream_name":"stdout","time":4284.934934905,"data":"     EMG             2             452      452        100.000000            0.706693              0.702236      0.705187        0.702236      0.464567        0.463075          0.725372            0.728210         3.052343           3.070344           1.052343             1.070344\n"}
+,{"stream_name":"stderr","time":4292.826956889,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4292.827018893,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4293.034987252,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4293.035022136,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4293.889280016,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":4293.986714727,"data":"[NbConvertApp] Writing 713627 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":4296.541854883,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4297.411236531,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":4297.411307527,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":4297.411724114,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":4297.412210318,"data":"[NbConvertApp] Writing 671216 bytes to __results__.html\n"}
+]

@@ -1,0 +1,163 @@
+[{"stream_name":"stderr","time":7.993853404,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.993935829,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.993942161,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.993946433,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.62842799,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.628464418,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.628469981,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.628474159,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":17.217509804,"data":"PyTorch      : 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":17.217541615,"data":"Device Aktif : cuda (Tesla T4)\n"}
+,{"stream_name":"stdout","time":17.217548438,"data":"Mappings     : ['hilbert', 'square_spiral', 'morton', 'raster', 'fermat', 'vogel']\n"}
+,{"stream_name":"stdout","time":17.217552876,"data":"Artifacts    : ['eog', 'emg'] | EPOCHS=100 | BASE_CH=32 | SMOKE_TEST=False\n"}
+,{"stream_name":"stdout","time":17.217556712,"data":"Output Dir   : /kaggle/working/iso_unet_6_mappings_outputs\n"}
+,{"stream_name":"stdout","time":18.331429502,"data":"[01. Hilbert (32x32)        ] PNG=(32, 32, 4) (2,129 B) | Bit-Exact=True | MaxDiff=0.0e+00\n"}
+,{"stream_name":"stdout","time":18.33145503,"data":"[02. Square Spiral (32x32)  ] PNG=(32, 32, 4) (2,165 B) | Bit-Exact=True | MaxDiff=0.0e+00\n"}
+,{"stream_name":"stdout","time":18.331461899,"data":"[03. Morton Z-Order (32x32) ] PNG=(32, 32, 4) (2,024 B) | Bit-Exact=True | MaxDiff=0.0e+00\n"}
+,{"stream_name":"stdout","time":18.331467777,"data":"[04. Raster Scan (32x32)    ] PNG=(32, 32, 4) (2,007 B) | Bit-Exact=True | MaxDiff=0.0e+00\n"}
+,{"stream_name":"stdout","time":18.331471958,"data":"[05. Fermat Spiral (64x64)  ] PNG=(64, 64, 4) (3,174 B) | Bit-Exact=True | MaxDiff=0.0e+00\n"}
+,{"stream_name":"stdout","time":18.33147591,"data":"[06. Vogel Spiral (64x64)   ] PNG=(64, 64, 4) (3,328 B) | Bit-Exact=True | MaxDiff=0.0e+00\n"}
+,{"stream_name":"stdout","time":22.86794073,"data":"IsoUNet (32x32) -\u003e Output=(2, 1, 32, 32) | Params=280,737 | 90-deg Equiv MaxDiff=2.38e-05\n"}
+,{"stream_name":"stdout","time":22.867991769,"data":"IsoUNet (64x64) -\u003e Output=(2, 1, 64, 64) | Params=280,737 | 90-deg Equiv MaxDiff=5.44e-05\n"}
+,{"stream_name":"stdout","time":28.989601249,"data":"\n"}
+,{"stream_name":"stdout","time":28.989639675,"data":"=== [01. Hilbert (32x32) | EOG] Training IsoUNet (100 Epoch, Params=280,737) ===\n"}
+,{"stream_name":"stdout","time":46.462473851,"data":"  Epoch   1/100 ( 17.5s) | val_rmse=0.7263 | rrmse_t=0.7097 | rrmse_s=0.4972 | cc=0.7424 | snr=3.18 dB\n"}
+,{"stream_name":"stdout","time":154.510019139,"data":"  Epoch  20/100 (125.5s) | val_rmse=0.6610 | rrmse_t=0.6471 | rrmse_s=0.4297 | cc=0.7662 | snr=3.97 dB\n"}
+,{"stream_name":"stdout","time":268.949034395,"data":"  Epoch  40/100 (240.0s) | val_rmse=0.6647 | rrmse_t=0.6567 | rrmse_s=0.5695 | cc=0.7919 | snr=3.76 dB\n"}
+,{"stream_name":"stdout","time":383.172532369,"data":"  Epoch  60/100 (354.2s) | val_rmse=2.2285 | rrmse_t=2.1670 | rrmse_s=2.6907 | cc=0.5234 | snr=-6.47 dB\n"}
+,{"stream_name":"stdout","time":493.6495361,"data":"  Epoch  80/100 (464.7s) | val_rmse=nan | rrmse_t=nan | rrmse_s=nan | cc=nan | snr=nan dB\n"}
+,{"stream_name":"stdout","time":603.957508877,"data":"  Epoch 100/100 (575.0s) | val_rmse=nan | rrmse_t=nan | rrmse_s=nan | cc=nan | snr=nan dB\n"}
+,{"stream_name":"stdout","time":603.95754587,"data":"--\u003e Selesai [hilbert_eog] dalam 575.0s | Best Epoch: 49 (Val RMSE=0.5885)\n"}
+,{"stream_name":"stdout","time":609.97935811,"data":"\n"}
+,{"stream_name":"stdout","time":609.979401301,"data":"=== [01. Hilbert (32x32) | EMG] Training IsoUNet (100 Epoch, Params=280,737) ===\n"}
+,{"stream_name":"stdout","time":620.694553377,"data":"  Epoch   1/100 ( 10.7s) | val_rmse=1.0524 | rrmse_t=1.0280 | rrmse_s=0.9228 | cc=0.5391 | snr=-0.04 dB\n"}
+,{"stream_name":"stdout","time":766.37737567,"data":"  Epoch  20/100 (156.4s) | val_rmse=0.6742 | rrmse_t=0.6626 | rrmse_s=0.4565 | cc=0.7437 | snr=3.73 dB\n"}
+,{"stream_name":"stdout","time":919.573392315,"data":"  Epoch  40/100 (309.5s) | val_rmse=0.6664 | rrmse_t=0.6554 | rrmse_s=0.4575 | cc=0.7485 | snr=3.82 dB\n"}
+,{"stream_name":"stdout","time":1072.952192833,"data":"  Epoch  60/100 (463.0s) | val_rmse=0.6605 | rrmse_t=0.6498 | rrmse_s=0.4540 | cc=0.7513 | snr=3.89 dB\n"}
+,{"stream_name":"stdout","time":1226.599056126,"data":"  Epoch  80/100 (616.6s) | val_rmse=0.6596 | rrmse_t=0.6486 | rrmse_s=0.4485 | cc=0.7525 | snr=3.91 dB\n"}
+,{"stream_name":"stdout","time":1380.337796526,"data":"  Epoch 100/100 (770.4s) | val_rmse=0.6583 | rrmse_t=0.6475 | rrmse_s=0.4511 | cc=0.7531 | snr=3.92 dB\n"}
+,{"stream_name":"stdout","time":1380.337843181,"data":"--\u003e Selesai [hilbert_emg] dalam 770.4s | Best Epoch: 100 (Val RMSE=0.6583)\n"}
+,{"stream_name":"stdout","time":1386.352415512,"data":"\n"}
+,{"stream_name":"stdout","time":1386.352460369,"data":"=== [02. Square Spiral (32x32) | EOG] Training IsoUNet (100 Epoch, Params=280,737) ===\n"}
+,{"stream_name":"stdout","time":1392.15883948,"data":"  Epoch   1/100 (  5.8s) | val_rmse=1.9861 | rrmse_t=1.9009 | rrmse_s=2.0565 | cc=0.5727 | snr=-5.20 dB\n"}
+,{"stream_name":"stdout","time":1497.867026833,"data":"  Epoch  20/100 (111.5s) | val_rmse=nan | rrmse_t=nan | rrmse_s=nan | cc=nan | snr=nan dB\n"}
+,{"stream_name":"stdout","time":1608.175739448,"data":"  Epoch  40/100 (221.8s) | val_rmse=nan | rrmse_t=nan | rrmse_s=nan | cc=nan | snr=nan dB\n"}
+,{"stream_name":"stdout","time":1718.411685532,"data":"  Epoch  60/100 (332.1s) | val_rmse=nan | rrmse_t=nan | rrmse_s=nan | cc=nan | snr=nan dB\n"}
+,{"stream_name":"stdout","time":1828.71404174,"data":"  Epoch  80/100 (442.4s) | val_rmse=nan | rrmse_t=nan | rrmse_s=nan | cc=nan | snr=nan dB\n"}
+,{"stream_name":"stdout","time":1938.995710656,"data":"  Epoch 100/100 (552.6s) | val_rmse=nan | rrmse_t=nan | rrmse_s=nan | cc=nan | snr=nan dB\n"}
+,{"stream_name":"stdout","time":1938.995749038,"data":"--\u003e Selesai [square_spiral_eog] dalam 552.6s | Best Epoch: 3 (Val RMSE=1.2149)\n"}
+,{"stream_name":"stdout","time":1943.092525743,"data":"\n"}
+,{"stream_name":"stdout","time":1943.092566872,"data":"=== [02. Square Spiral (32x32) | EMG] Training IsoUNet (100 Epoch, Params=280,737) ===\n"}
+,{"stream_name":"stdout","time":1950.799971756,"data":"  Epoch   1/100 (  7.7s) | val_rmse=1.5743 | rrmse_t=1.5382 | rrmse_s=1.6710 | cc=0.5008 | snr=-3.54 dB\n"}
+,{"stream_name":"stdout","time":2095.499746557,"data":"  Epoch  20/100 (152.4s) | val_rmse=0.7241 | rrmse_t=0.7152 | rrmse_s=0.5515 | cc=0.7035 | snr=3.02 dB\n"}
+,{"stream_name":"stdout","time":2245.284104941,"data":"  Epoch  40/100 (302.2s) | val_rmse=0.7241 | rrmse_t=0.7152 | rrmse_s=0.5515 | cc=0.7035 | snr=3.02 dB\n"}
+,{"stream_name":"stdout","time":2395.227383497,"data":"  Epoch  60/100 (452.1s) | val_rmse=0.7241 | rrmse_t=0.7152 | rrmse_s=0.5515 | cc=0.7035 | snr=3.02 dB\n"}
+,{"stream_name":"stdout","time":2545.021375438,"data":"  Epoch  80/100 (601.9s) | val_rmse=0.7241 | rrmse_t=0.7152 | rrmse_s=0.5515 | cc=0.7035 | snr=3.02 dB\n"}
+,{"stream_name":"stdout","time":2694.904525458,"data":"  Epoch 100/100 (751.8s) | val_rmse=0.7241 | rrmse_t=0.7152 | rrmse_s=0.5515 | cc=0.7035 | snr=3.02 dB\n"}
+,{"stream_name":"stdout","time":2694.904570743,"data":"--\u003e Selesai [square_spiral_emg] dalam 751.8s | Best Epoch: 16 (Val RMSE=0.7025)\n"}
+,{"stream_name":"stdout","time":2700.167915075,"data":"\n"}
+,{"stream_name":"stdout","time":2700.167983552,"data":"=== [03. Morton Z-Order (32x32) | EOG] Training IsoUNet (100 Epoch, Params=280,737) ===\n"}
+,{"stream_name":"stdout","time":2705.963264767,"data":"  Epoch   1/100 (  5.8s) | val_rmse=0.8632 | rrmse_t=0.8301 | rrmse_s=0.5730 | cc=0.6970 | snr=1.96 dB\n"}
+,{"stream_name":"stdout","time":2814.868581808,"data":"  Epoch  20/100 (114.7s) | val_rmse=0.7472 | rrmse_t=0.7294 | rrmse_s=0.5072 | cc=0.7231 | snr=2.95 dB\n"}
+,{"stream_name":"stdout","time":2929.343302585,"data":"  Epoch  40/100 (229.2s) | val_rmse=0.6557 | rrmse_t=0.6457 | rrmse_s=0.4610 | cc=0.7661 | snr=3.93 dB\n"}
+,{"stream_name":"stdout","time":3043.817236246,"data":"  Epoch  60/100 (343.6s) | val_rmse=0.6345 | rrmse_t=0.6256 | rrmse_s=0.4693 | cc=0.7862 | snr=4.20 dB\n"}
+,{"stream_name":"stdout","time":3158.644987068,"data":"  Epoch  80/100 (458.5s) | val_rmse=0.6062 | rrmse_t=0.5968 | rrmse_s=0.4095 | cc=0.8015 | snr=4.62 dB\n"}
+,{"stream_name":"stdout","time":3273.434677093,"data":"  Epoch 100/100 (573.3s) | val_rmse=0.5907 | rrmse_t=0.5826 | rrmse_s=0.4045 | cc=0.8086 | snr=4.82 dB\n"}
+,{"stream_name":"stdout","time":3273.434718916,"data":"--\u003e Selesai [morton_eog] dalam 573.3s | Best Epoch: 94 (Val RMSE=0.5903)\n"}
+,{"stream_name":"stdout","time":3277.188238499,"data":"\n"}
+,{"stream_name":"stdout","time":3277.188325236,"data":"=== [03. Morton Z-Order (32x32) | EMG] Training IsoUNet (100 Epoch, Params=280,737) ===\n"}
+,{"stream_name":"stdout","time":3284.968004034,"data":"  Epoch   1/100 (  7.8s) | val_rmse=0.9505 | rrmse_t=0.9215 | rrmse_s=0.7235 | cc=0.6175 | snr=0.98 dB\n"}
+,{"stream_name":"stdout","time":3429.635791952,"data":"  Epoch  20/100 (152.4s) | val_rmse=0.6957 | rrmse_t=0.6854 | rrmse_s=0.5127 | cc=0.7207 | snr=3.42 dB\n"}
+,{"stream_name":"stdout","time":3579.316232863,"data":"  Epoch  40/100 (302.1s) | val_rmse=0.6957 | rrmse_t=0.6854 | rrmse_s=0.5127 | cc=0.7207 | snr=3.42 dB\n"}
+,{"stream_name":"stdout","time":3729.08491354,"data":"  Epoch  60/100 (451.9s) | val_rmse=0.6957 | rrmse_t=0.6854 | rrmse_s=0.5127 | cc=0.7207 | snr=3.42 dB\n"}
+,{"stream_name":"stdout","time":3876.025158315,"data":"  Epoch  80/100 (598.8s) | val_rmse=nan | rrmse_t=nan | rrmse_s=nan | cc=nan | snr=nan dB\n"}
+,{"stream_name":"stdout","time":4022.647421841,"data":"  Epoch 100/100 (745.5s) | val_rmse=nan | rrmse_t=nan | rrmse_s=nan | cc=nan | snr=nan dB\n"}
+,{"stream_name":"stdout","time":4022.647459839,"data":"--\u003e Selesai [morton_emg] dalam 745.5s | Best Epoch: 14 (Val RMSE=0.6943)\n"}
+,{"stream_name":"stdout","time":4027.479613689,"data":"\n"}
+,{"stream_name":"stdout","time":4027.47965501,"data":"=== [04. Raster Scan (32x32) | EOG] Training IsoUNet (100 Epoch, Params=280,737) ===\n"}
+,{"stream_name":"stdout","time":4033.327123547,"data":"  Epoch   1/100 (  5.8s) | val_rmse=0.9507 | rrmse_t=0.9234 | rrmse_s=0.8172 | cc=0.6775 | snr=0.94 dB\n"}
+,{"stream_name":"stdout","time":4143.082174937,"data":"  Epoch  20/100 (115.6s) | val_rmse=0.5773 | rrmse_t=0.5654 | rrmse_s=0.4215 | cc=0.8233 | snr=5.14 dB\n"}
+,{"stream_name":"stdout","time":4258.760731342,"data":"  Epoch  40/100 (231.3s) | val_rmse=0.5236 | rrmse_t=0.5070 | rrmse_s=0.3673 | cc=0.8602 | snr=6.18 dB\n"}
+,{"stream_name":"stdout","time":4374.610555541,"data":"  Epoch  60/100 (347.1s) | val_rmse=0.5298 | rrmse_t=0.5078 | rrmse_s=0.3403 | cc=0.8561 | snr=6.28 dB\n"}
+,{"stream_name":"stdout","time":4490.72597984,"data":"  Epoch  80/100 (463.2s) | val_rmse=0.5448 | rrmse_t=0.5214 | rrmse_s=0.3406 | cc=0.8518 | snr=6.06 dB\n"}
+,{"stream_name":"stdout","time":4606.882274755,"data":"  Epoch 100/100 (579.4s) | val_rmse=0.5586 | rrmse_t=0.5336 | rrmse_s=0.3470 | cc=0.8465 | snr=5.87 dB\n"}
+,{"stream_name":"stdout","time":4606.882332082,"data":"--\u003e Selesai [raster_eog] dalam 579.4s | Best Epoch: 41 (Val RMSE=0.5071)\n"}
+,{"stream_name":"stdout","time":4610.541767294,"data":"\n"}
+,{"stream_name":"stdout","time":4610.541811756,"data":"=== [04. Raster Scan (32x32) | EMG] Training IsoUNet (100 Epoch, Params=280,737) ===\n"}
+,{"stream_name":"stdout","time":4618.276462737,"data":"  Epoch   1/100 (  7.7s) | val_rmse=1.0285 | rrmse_t=1.0053 | rrmse_s=0.8822 | cc=0.5410 | snr=0.15 dB\n"}
+,{"stream_name":"stdout","time":4764.131509671,"data":"  Epoch  20/100 (153.6s) | val_rmse=0.6394 | rrmse_t=0.6268 | rrmse_s=0.4400 | cc=0.7675 | snr=4.24 dB\n"}
+,{"stream_name":"stdout","time":4917.859196791,"data":"  Epoch  40/100 (307.3s) | val_rmse=0.6293 | rrmse_t=0.6162 | rrmse_s=0.4322 | cc=0.7771 | snr=4.40 dB\n"}
+,{"stream_name":"stdout","time":5071.72272243,"data":"  Epoch  60/100 (461.2s) | val_rmse=0.6246 | rrmse_t=0.6115 | rrmse_s=0.4272 | cc=0.7790 | snr=4.47 dB\n"}
+,{"stream_name":"stdout","time":5225.994671906,"data":"  Epoch  80/100 (615.4s) | val_rmse=0.6229 | rrmse_t=0.6092 | rrmse_s=0.4190 | cc=0.7810 | snr=4.51 dB\n"}
+,{"stream_name":"stdout","time":5380.343729763,"data":"  Epoch 100/100 (769.8s) | val_rmse=0.6230 | rrmse_t=0.6092 | rrmse_s=0.4153 | cc=0.7815 | snr=4.51 dB\n"}
+,{"stream_name":"stdout","time":5380.343768407,"data":"--\u003e Selesai [raster_emg] dalam 769.8s | Best Epoch: 89 (Val RMSE=0.6224)\n"}
+,{"stream_name":"stdout","time":5385.279256675,"data":"\n"}
+,{"stream_name":"stdout","time":5385.279325727,"data":"=== [05. Fermat Spiral (64x64) | EOG] Training IsoUNet (100 Epoch, Params=280,737) ===\n"}
+,{"stream_name":"stdout","time":5414.815392899,"data":"  Epoch   1/100 ( 29.5s) | val_rmse=0.7442 | rrmse_t=0.7325 | rrmse_s=0.5552 | cc=0.6799 | snr=2.85 dB\n"}
+,{"stream_name":"stdout","time":5710.645201964,"data":"  Epoch  20/100 (325.4s) | val_rmse=0.8293 | rrmse_t=0.8188 | rrmse_s=0.7438 | cc=0.6627 | snr=1.84 dB\n"}
+,{"stream_name":"stdout","time":6020.159026731,"data":"  Epoch  40/100 (634.9s) | val_rmse=0.8808 | rrmse_t=0.8686 | rrmse_s=0.8363 | cc=0.6461 | snr=1.34 dB\n"}
+,{"stream_name":"stdout","time":6329.081690012,"data":"  Epoch  60/100 (943.8s) | val_rmse=5.0142 | rrmse_t=4.9209 | rrmse_s=6.7340 | cc=0.2987 | snr=-13.69 dB\n"}
+,{"stream_name":"stdout","time":6637.935936389,"data":"  Epoch  80/100 (1252.7s) | val_rmse=4.9906 | rrmse_t=4.8978 | rrmse_s=6.7018 | cc=0.3004 | snr=-13.65 dB\n"}
+,{"stream_name":"stdout","time":6946.858869811,"data":"  Epoch 100/100 (1561.6s) | val_rmse=4.9860 | rrmse_t=4.8933 | rrmse_s=6.6954 | cc=0.3007 | snr=-13.64 dB\n"}
+,{"stream_name":"stdout","time":6946.858910473,"data":"--\u003e Selesai [fermat_eog] dalam 1561.6s | Best Epoch: 3 (Val RMSE=0.7163)\n"}
+,{"stream_name":"stdout","time":6957.116619887,"data":"\n"}
+,{"stream_name":"stdout","time":6957.116661922,"data":"=== [05. Fermat Spiral (64x64) | EMG] Training IsoUNet (100 Epoch, Params=280,737) ===\n"}
+,{"stream_name":"stdout","time":6983.24799731,"data":"  Epoch   1/100 ( 26.1s) | val_rmse=0.7737 | rrmse_t=0.7568 | rrmse_s=0.5301 | cc=0.6892 | snr=2.61 dB\n"}
+,{"stream_name":"stdout","time":7382.153548205,"data":"  Epoch  20/100 (425.0s) | val_rmse=0.6472 | rrmse_t=0.6332 | rrmse_s=0.4593 | cc=0.7741 | snr=4.16 dB\n"}
+,{"stream_name":"stdout","time":7802.324626231,"data":"  Epoch  40/100 (845.2s) | val_rmse=0.6410 | rrmse_t=0.6268 | rrmse_s=0.4462 | cc=0.7758 | snr=4.25 dB\n"}
+,{"stream_name":"stdout","time":8223.565526799,"data":"  Epoch  60/100 (1266.4s) | val_rmse=0.6410 | rrmse_t=0.6250 | rrmse_s=0.4351 | cc=0.7778 | snr=4.30 dB\n"}
+,{"stream_name":"stdout","time":8645.798201593,"data":"  Epoch  80/100 (1688.7s) | val_rmse=0.6399 | rrmse_t=0.6243 | rrmse_s=0.4367 | cc=0.7779 | snr=4.31 dB\n"}
+,{"stream_name":"stdout","time":9068.868658709,"data":"  Epoch 100/100 (2111.7s) | val_rmse=0.6394 | rrmse_t=0.6237 | rrmse_s=0.4359 | cc=0.7782 | snr=4.32 dB\n"}
+,{"stream_name":"stdout","time":9068.868696899,"data":"--\u003e Selesai [fermat_emg] dalam 2111.7s | Best Epoch: 79 (Val RMSE=0.6384)\n"}
+,{"stream_name":"stdout","time":9080.029111514,"data":"\n"}
+,{"stream_name":"stdout","time":9080.029161083,"data":"=== [06. Vogel Spiral (64x64) | EOG] Training IsoUNet (100 Epoch, Params=280,737) ===\n"}
+,{"stream_name":"stdout","time":9095.797783769,"data":"  Epoch   1/100 ( 15.8s) | val_rmse=5.5277 | rrmse_t=5.2635 | rrmse_s=7.1790 | cc=0.3442 | snr=-14.02 dB\n"}
+,{"stream_name":"stdout","time":9392.332076624,"data":"  Epoch  20/100 (312.3s) | val_rmse=115.2711 | rrmse_t=111.3896 | rrmse_s=154.8149 | cc=0.0638 | snr=-40.65 dB\n"}
+,{"stream_name":"stdout","time":9706.740414752,"data":"  Epoch  40/100 (626.7s) | val_rmse=115.2711 | rrmse_t=111.3896 | rrmse_s=154.8149 | cc=0.0638 | snr=-40.65 dB\n"}
+,{"stream_name":"stdout","time":10021.140537261,"data":"  Epoch  60/100 (941.1s) | val_rmse=115.2711 | rrmse_t=111.3896 | rrmse_s=154.8149 | cc=0.0638 | snr=-40.65 dB\n"}
+,{"stream_name":"stdout","time":10335.476508586,"data":"  Epoch  80/100 (1255.4s) | val_rmse=115.2711 | rrmse_t=111.3896 | rrmse_s=154.8149 | cc=0.0638 | snr=-40.65 dB\n"}
+,{"stream_name":"stdout","time":10649.84655882,"data":"  Epoch 100/100 (1569.8s) | val_rmse=115.2711 | rrmse_t=111.3896 | rrmse_s=154.8149 | cc=0.0638 | snr=-40.65 dB\n"}
+,{"stream_name":"stdout","time":10649.846599408,"data":"--\u003e Selesai [vogel_eog] dalam 1569.8s | Best Epoch: 8 (Val RMSE=0.7971)\n"}
+,{"stream_name":"stdout","time":10657.311644527,"data":"\n"}
+,{"stream_name":"stdout","time":10657.311688211,"data":"=== [06. Vogel Spiral (64x64) | EMG] Training IsoUNet (100 Epoch, Params=280,737) ===\n"}
+,{"stream_name":"stdout","time":10678.368817083,"data":"  Epoch   1/100 ( 21.1s) | val_rmse=0.9501 | rrmse_t=0.9327 | rrmse_s=0.8168 | cc=0.5894 | snr=0.76 dB\n"}
+,{"stream_name":"stdout","time":11074.729741642,"data":"  Epoch  20/100 (417.4s) | val_rmse=0.7819 | rrmse_t=0.7755 | rrmse_s=0.6495 | cc=0.6244 | snr=2.28 dB\n"}
+,{"stream_name":"stdout","time":11491.798699874,"data":"  Epoch  40/100 (834.5s) | val_rmse=0.7840 | rrmse_t=0.7787 | rrmse_s=0.6646 | cc=0.6220 | snr=2.23 dB\n"}
+,{"stream_name":"stdout","time":11909.810714796,"data":"  Epoch  60/100 (1252.5s) | val_rmse=0.7816 | rrmse_t=0.7760 | rrmse_s=0.6580 | cc=0.6243 | snr=2.27 dB\n"}
+,{"stream_name":"stdout","time":12328.465624033,"data":"  Epoch  80/100 (1671.1s) | val_rmse=0.7809 | rrmse_t=0.7752 | rrmse_s=0.6548 | cc=0.6240 | snr=2.28 dB\n"}
+,{"stream_name":"stdout","time":12747.982504572,"data":"  Epoch 100/100 (2090.7s) | val_rmse=0.7806 | rrmse_t=0.7748 | rrmse_s=0.6548 | cc=0.6245 | snr=2.28 dB\n"}
+,{"stream_name":"stdout","time":12747.982548719,"data":"--\u003e Selesai [vogel_emg] dalam 2090.7s | Best Epoch: 73 (Val RMSE=0.7795)\n"}
+,{"stream_name":"stdout","time":12757.564231539,"data":"\n"}
+,{"stream_name":"stdout","time":12757.564264551,"data":"=== PERBANDINGAN 6 PEMETAAN (IsoUNet Simetris) — [EOG] ===\n"}
+,{"stream_name":"stdout","time":12757.5642722,"data":"             Mapping_Label  Mean_RMSE_Denoised  Mean_RRMSE_t  Mean_RRMSE_s  Mean_CC_Denoised  Mean_SNR_Out_dB  Mean_Delta_SNR_dB\n"}
+,{"stream_name":"stdout","time":12757.564288543,"data":"   04. Raster Scan (32x32)            0.494468      0.477920      0.329969          0.870318         6.767548           9.267548\n"}
+,{"stream_name":"stdout","time":12757.564305785,"data":"03. Morton Z-Order (32x32)            0.578143      0.572453      0.395380          0.815237         4.974395           7.474395\n"}
+,{"stream_name":"stdout","time":12757.564310515,"data":"       01. Hilbert (32x32)            0.585140      0.579923      0.406193          0.811604         4.863899           7.363899\n"}
+,{"stream_name":"stdout","time":12757.564314461,"data":" 05. Fermat Spiral (64x64)            0.708558      0.703683      0.561608          0.714913         3.158439           5.658439\n"}
+,{"stream_name":"stdout","time":12757.564318366,"data":"  06. Vogel Spiral (64x64)            0.789076      0.783773      0.569643          0.655785         2.270745           4.770745\n"}
+,{"stream_name":"stdout","time":12757.564322437,"data":" 02. Square Spiral (32x32)            1.175326      1.169545      0.884257          0.580308        -0.944731           1.555269\n"}
+,{"stream_name":"stdout","time":12757.564326398,"data":"\n"}
+,{"stream_name":"stdout","time":12757.564329891,"data":"=== PERBANDINGAN 6 PEMETAAN (IsoUNet Simetris) — [EMG] ===\n"}
+,{"stream_name":"stdout","time":12757.564334143,"data":"             Mapping_Label  Mean_RMSE_Denoised  Mean_RRMSE_t  Mean_RRMSE_s  Mean_CC_Denoised  Mean_SNR_Out_dB  Mean_Delta_SNR_dB\n"}
+,{"stream_name":"stdout","time":12757.564339862,"data":"   04. Raster Scan (32x32)            0.621432      0.615529      0.421567          0.774954         4.431087           6.931087\n"}
+,{"stream_name":"stdout","time":12757.564343768,"data":" 05. Fermat Spiral (64x64)            0.634076      0.627945      0.442432          0.773180         4.255598           6.755598\n"}
+,{"stream_name":"stdout","time":12757.564351945,"data":"       01. Hilbert (32x32)            0.657333      0.652945      0.452814          0.747727         3.860871           6.360871\n"}
+,{"stream_name":"stdout","time":12757.564355559,"data":"03. Morton Z-Order (32x32)            0.694192      0.690621      0.518505          0.713939         3.346600           5.846600\n"}
+,{"stream_name":"stdout","time":12757.564358289,"data":" 02. Square Spiral (32x32)            0.700347      0.697694      0.518145          0.710422         3.250282           5.750282\n"}
+,{"stream_name":"stdout","time":12757.564361046,"data":"  06. Vogel Spiral (64x64)            0.779086      0.777153      0.646820          0.619966         2.264913           4.764913\n"}
+,{"stream_name":"stderr","time":12773.76856213,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":12773.76859541,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":12773.922684532,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":12773.92271174,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":12774.749759818,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":12774.872076172,"data":"[NbConvertApp] Writing 1715581 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":12777.668451293,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":12778.440127564,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":12778.440160992,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12778.440548673,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12778.440788493,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12778.441131694,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12778.441384408,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12778.441607195,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12778.442040174,"data":"[NbConvertApp] Writing 488560 bytes to __results__.html\n"}
+]

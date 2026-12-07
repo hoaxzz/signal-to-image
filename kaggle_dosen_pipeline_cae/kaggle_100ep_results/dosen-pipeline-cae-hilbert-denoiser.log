@@ -1,0 +1,130 @@
+[{"stream_name":"stderr","time":8.104575264,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.104622127,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.104627903,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.104631633,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.698634721,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.698665795,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.698670922,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.698674479,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":17.841675793,"data":"PyTorch      : 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":17.841706413,"data":"Device Aktif : cuda (Tesla T4)\n"}
+,{"stream_name":"stdout","time":17.841710863,"data":"Konfigurasi  : Artifacts=['eog', 'emg'] | EPOCHS=100 | BASE_CH=32 | SMOKE_TEST=False\n"}
+,{"stream_name":"stdout","time":17.841714484,"data":"Output Dir   : /kaggle/working/dosen_pipeline_cae_outputs\n"}
+,{"stream_name":"stdout","time":18.999679939,"data":"[EOG | full512] Shape=(32, 32, 4) | Bit-Exact=True | MaxDiff=0.0e+00\n"}
+,{"stream_name":"stdout","time":18.999713325,"data":"[EOG | dyn300] Shape=(32, 32, 4) | Bit-Exact=True | MaxDiff=0.0e+00\n"}
+,{"stream_name":"stdout","time":19.719269713,"data":"[EMG | full512] Shape=(32, 32, 4) | Bit-Exact=True | MaxDiff=0.0e+00\n"}
+,{"stream_name":"stdout","time":19.719330349,"data":"[EMG | dyn300] Shape=(32, 32, 4) | Bit-Exact=True | MaxDiff=0.0e+00\n"}
+,{"stream_name":"stdout","time":24.513248275,"data":"Arsitektur HilbertCAE berhasil dibuat!\n"}
+,{"stream_name":"stdout","time":24.513290557,"data":"Input shape : (2, 2, 32, 32) -\u003e Output shape : (2, 1, 32, 32)\n"}
+,{"stream_name":"stdout","time":24.513298895,"data":"Total Params: 153,793 (~600.8 KB)\n"}
+,{"stream_name":"stdout","time":24.513301468999998,"data":"HilbertCAE(\n"}
+,{"stream_name":"stdout","time":24.513303792,"data":"  (encoder): Sequential(\n"}
+,{"stream_name":"stdout","time":24.513306014,"data":"    (0): ConvBlock2D(\n"}
+,{"stream_name":"stdout","time":24.513308185,"data":"      (block): Sequential(\n"}
+,{"stream_name":"stdout","time":24.513310524,"data":"        (0): Conv2d(2, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":24.513312917,"data":"        (1): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":24.513315124000002,"data":"        (2): Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":24.513317475,"data":"        (3): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":24.513319684,"data":"      )\n"}
+,{"stream_name":"stdout","time":24.513321879,"data":"    )\n"}
+,{"stream_name":"stdout","time":24.513324023,"data":"    (1): Conv2d(32, 64, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":24.51332632,"data":"    (2): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":24.5133285,"data":"    (3): ConvBlock2D(\n"}
+,{"stream_name":"stdout","time":24.513330709999998,"data":"      (block): Sequential(\n"}
+,{"stream_name":"stdout","time":24.513332899,"data":"        (0): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":24.51334757,"data":"        (1): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":24.513350041,"data":"        (2): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":24.513352299,"data":"        (3): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":24.513354482,"data":"      )\n"}
+,{"stream_name":"stdout","time":24.513356649,"data":"    )\n"}
+,{"stream_name":"stdout","time":24.513358777,"data":"  )\n"}
+,{"stream_name":"stdout","time":24.513360887,"data":"  (decoder): Sequential(\n"}
+,{"stream_name":"stdout","time":24.513363071,"data":"    (0): ConvTranspose2d(64, 32, kernel_size=(4, 4), stride=(2, 2), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":24.513365471,"data":"    (1): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":24.513367875,"data":"    (2): ConvBlock2D(\n"}
+,{"stream_name":"stdout","time":24.51337008,"data":"      (block): Sequential(\n"}
+,{"stream_name":"stdout","time":24.513372249,"data":"        (0): Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":24.513374568,"data":"        (1): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":24.513376749,"data":"        (2): Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":24.513378987,"data":"        (3): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":24.513381591,"data":"      )\n"}
+,{"stream_name":"stdout","time":24.513383919,"data":"    )\n"}
+,{"stream_name":"stdout","time":24.513386028,"data":"  )\n"}
+,{"stream_name":"stdout","time":24.513388219,"data":"  (head): Conv2d(32, 1, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":24.513390472,"data":")\n"}
+,{"stream_name":"stdout","time":30.426302687,"data":"\n"}
+,{"stream_name":"stdout","time":30.426336855,"data":"=== Melatih HilbertCAE (Pipeline Dosen) pada [EOG] (100 Epoch, Params=153,793) ===\n"}
+,{"stream_name":"stdout","time":30.426341266,"data":"    Dataset: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/eog | Train=(27200, 512), Val=(3400, 512)\n"}
+,{"stream_name":"stdout","time":39.900299027,"data":"  Epoch   1/100 (  9.5s) | loss=1.1483 | val_rmse=0.6020 | rrmse_t=0.5897 | rrmse_s=0.3886 | cc=0.8128 | snr=4.78 dB\n"}
+,{"stream_name":"stdout","time":89.629613854,"data":"  Epoch  10/100 ( 59.2s) | loss=0.2585 | val_rmse=0.4714 | rrmse_t=0.4613 | rrmse_s=0.3370 | cc=0.8832 | snr=6.91 dB\n"}
+,{"stream_name":"stdout","time":151.445182781,"data":"  Epoch  20/100 (121.0s) | loss=0.1525 | val_rmse=0.4859 | rrmse_t=0.4756 | rrmse_s=0.3387 | cc=0.8814 | snr=6.64 dB\n"}
+,{"stream_name":"stdout","time":211.3914062,"data":"  Epoch  30/100 (181.0s) | loss=0.1166 | val_rmse=0.5006 | rrmse_t=0.4900 | rrmse_s=0.3369 | cc=0.8733 | snr=6.39 dB\n"}
+,{"stream_name":"stdout","time":271.368679967,"data":"  Epoch  40/100 (240.9s) | loss=0.0975 | val_rmse=0.5103 | rrmse_t=0.5004 | rrmse_s=0.3414 | cc=0.8669 | snr=6.18 dB\n"}
+,{"stream_name":"stdout","time":331.580053954,"data":"  Epoch  50/100 (301.2s) | loss=0.0909 | val_rmse=0.5153 | rrmse_t=0.5054 | rrmse_s=0.3439 | cc=0.8646 | snr=6.10 dB\n"}
+,{"stream_name":"stdout","time":391.310730691,"data":"  Epoch  60/100 (360.9s) | loss=0.0804 | val_rmse=0.5228 | rrmse_t=0.5131 | rrmse_s=0.3523 | cc=0.8613 | snr=5.96 dB\n"}
+,{"stream_name":"stdout","time":451.812967772,"data":"  Epoch  70/100 (421.4s) | loss=0.0760 | val_rmse=0.5289 | rrmse_t=0.5195 | rrmse_s=0.3534 | cc=0.8570 | snr=5.85 dB\n"}
+,{"stream_name":"stdout","time":511.895153958,"data":"  Epoch  80/100 (481.5s) | loss=0.0735 | val_rmse=0.5274 | rrmse_t=0.5179 | rrmse_s=0.3513 | cc=0.8582 | snr=5.88 dB\n"}
+,{"stream_name":"stdout","time":571.821067064,"data":"  Epoch  90/100 (541.4s) | loss=0.0720 | val_rmse=0.5283 | rrmse_t=0.5188 | rrmse_s=0.3517 | cc=0.8576 | snr=5.86 dB\n"}
+,{"stream_name":"stdout","time":631.701814844,"data":"  Epoch 100/100 (601.3s) | loss=0.0715 | val_rmse=0.5282 | rrmse_t=0.5187 | rrmse_s=0.3515 | cc=0.8576 | snr=5.86 dB\n"}
+,{"stream_name":"stdout","time":631.701843456,"data":"--\u003e Pelatihan [EOG] selesai dalam 601.3s | Best Epoch: 11 (Val RMSE=0.4581)\n"}
+,{"stream_name":"stdout","time":635.291737499,"data":"\n"}
+,{"stream_name":"stdout","time":635.291768015,"data":"=== HASIL TEST END-TO-END PIPELINE DOSEN + CAE [EOG] ===\n"}
+,{"stream_name":"stdout","time":635.291772973,"data":"Artifact  SNR_Input_dB  RMSE_Noisy  RMSE_Denoised  RRMSE_t_Denoised  RRMSE_s_Denoised  CC_Noisy  CC_Denoised  SNR_Out_dB  Delta_SNR_dB  PNG_Pipeline_Sec\n"}
+,{"stream_name":"stdout","time":635.291777827,"data":"     EOG            -7    2.238721       0.511094          0.500293          0.335520  0.397711     0.865287    6.204007     13.204007          0.485040\n"}
+,{"stream_name":"stdout","time":635.291782382,"data":"     EOG            -6    1.995262       0.487726          0.476976          0.323206  0.438320     0.876996    6.625571     12.625571          0.327544\n"}
+,{"stream_name":"stdout","time":635.291800162,"data":"     EOG            -5    1.778279       0.468367          0.457611          0.312864  0.480988     0.886501    6.992556     11.992556          0.322800\n"}
+,{"stream_name":"stdout","time":635.291805412,"data":"     EOG            -4    1.584893       0.452099          0.441377          0.303953  0.525209     0.894305    7.312395     11.312395          0.327391\n"}
+,{"stream_name":"stdout","time":635.291809765,"data":"     EOG            -3    1.412538       0.438208          0.427594          0.296156  0.570331     0.900837    7.592438     10.592438          0.326602\n"}
+,{"stream_name":"stdout","time":635.291814553,"data":"     EOG            -2    1.258925       0.426062          0.415656          0.289310  0.615574     0.906470    7.840313      9.840313          0.321439\n"}
+,{"stream_name":"stdout","time":635.291843968,"data":"     EOG            -1    1.122018       0.415339          0.405224          0.283155  0.660083     0.911382    8.060654      9.060654          0.331447\n"}
+,{"stream_name":"stdout","time":635.29184902,"data":"     EOG             0    1.000000       0.406064          0.396234          0.277401  0.702993     0.915582    8.254699      8.254699          0.331071\n"}
+,{"stream_name":"stdout","time":635.291853554,"data":"     EOG             1    0.891251       0.398216          0.388561          0.271957  0.743506     0.919099    8.426155      7.426155          0.330733\n"}
+,{"stream_name":"stdout","time":635.291857985,"data":"     EOG             2    0.794328       0.391341          0.381697          0.266790  0.780967     0.922144    8.586009      6.586009          0.335679\n"}
+,{"stream_name":"stdout","time":635.29186242,"data":"Rata-rata [EOG] -\u003e RMSE: 0.4395 | RRMSE_t: 0.4291 | RRMSE_s: 0.2960 | CC: 0.8999 | SNR_Out: 7.59 dB | Delta SNR: +10.09 dB\n"}
+,{"stream_name":"stdout","time":635.691140383,"data":"\n"}
+,{"stream_name":"stdout","time":635.691174357,"data":"=== Melatih HilbertCAE (Pipeline Dosen) pada [EMG] (100 Epoch, Params=153,793) ===\n"}
+,{"stream_name":"stdout","time":635.691178423,"data":"    Dataset: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/emg | Train=(36110, 512), Val=(4510, 512)\n"}
+,{"stream_name":"stdout","time":644.351647637,"data":"  Epoch   1/100 (  8.7s) | loss=2.2663 | val_rmse=0.9128 | rrmse_t=0.8835 | rrmse_s=0.6720 | cc=0.6533 | snr=1.37 dB\n"}
+,{"stream_name":"stdout","time":716.429525103,"data":"  Epoch  10/100 ( 80.7s) | loss=0.6034 | val_rmse=0.6359 | rrmse_t=0.6235 | rrmse_s=0.4211 | cc=0.7767 | snr=4.28 dB\n"}
+,{"stream_name":"stdout","time":796.573125776,"data":"  Epoch  20/100 (160.9s) | loss=0.5617 | val_rmse=0.6252 | rrmse_t=0.6124 | rrmse_s=0.4062 | cc=0.7845 | snr=4.44 dB\n"}
+,{"stream_name":"stdout","time":876.358168974,"data":"  Epoch  30/100 (240.7s) | loss=0.5322 | val_rmse=0.6338 | rrmse_t=0.6183 | rrmse_s=0.4006 | cc=0.7869 | snr=4.40 dB\n"}
+,{"stream_name":"stdout","time":956.134532055,"data":"  Epoch  40/100 (320.4s) | loss=0.4945 | val_rmse=0.6259 | rrmse_t=0.6127 | rrmse_s=0.4154 | cc=0.7846 | snr=4.45 dB\n"}
+,{"stream_name":"stdout","time":1035.859741828,"data":"  Epoch  50/100 (400.2s) | loss=0.4701 | val_rmse=0.6337 | rrmse_t=0.6203 | rrmse_s=0.4218 | cc=0.7798 | snr=4.34 dB\n"}
+,{"stream_name":"stdout","time":1115.695106912,"data":"  Epoch  60/100 (480.0s) | loss=0.4485 | val_rmse=0.6430 | rrmse_t=0.6296 | rrmse_s=0.4249 | cc=0.7695 | snr=4.20 dB\n"}
+,{"stream_name":"stdout","time":1195.651155069,"data":"  Epoch  70/100 (560.0s) | loss=0.4344 | val_rmse=0.6454 | rrmse_t=0.6315 | rrmse_s=0.4177 | cc=0.7710 | snr=4.19 dB\n"}
+,{"stream_name":"stdout","time":1275.588305428,"data":"  Epoch  80/100 (639.9s) | loss=0.4225 | val_rmse=0.6496 | rrmse_t=0.6354 | rrmse_s=0.4166 | cc=0.7693 | snr=4.14 dB\n"}
+,{"stream_name":"stdout","time":1355.589202262,"data":"  Epoch  90/100 (719.9s) | loss=0.4167 | val_rmse=0.6526 | rrmse_t=0.6383 | rrmse_s=0.4187 | cc=0.7668 | snr=4.10 dB\n"}
+,{"stream_name":"stdout","time":1435.545686677,"data":"  Epoch 100/100 (799.8s) | loss=0.4150 | val_rmse=0.6532 | rrmse_t=0.6389 | rrmse_s=0.4191 | cc=0.7665 | snr=4.09 dB\n"}
+,{"stream_name":"stdout","time":1435.545726315,"data":"--\u003e Pelatihan [EMG] selesai dalam 799.8s | Best Epoch: 31 (Val RMSE=0.6207)\n"}
+,{"stream_name":"stdout","time":1440.203762267,"data":"\n"}
+,{"stream_name":"stdout","time":1440.203792629,"data":"=== HASIL TEST END-TO-END PIPELINE DOSEN + CAE [EMG] ===\n"}
+,{"stream_name":"stdout","time":1440.203798167,"data":"Artifact  SNR_Input_dB  RMSE_Noisy  RMSE_Denoised  RRMSE_t_Denoised  RRMSE_s_Denoised  CC_Noisy  CC_Denoised  SNR_Out_dB  Delta_SNR_dB  PNG_Pipeline_Sec\n"}
+,{"stream_name":"stdout","time":1440.20380298,"data":"     EMG            -7    2.238721       0.789161          0.782740          0.499543  0.404078     0.642285    2.201943      9.201943          0.729692\n"}
+,{"stream_name":"stdout","time":1440.203807621,"data":"     EMG            -6    1.995262       0.747805          0.741377          0.478213  0.444474     0.681918    2.677858      8.677858          0.428683\n"}
+,{"stream_name":"stdout","time":1440.20381217,"data":"     EMG            -5    1.778279       0.708438          0.702121          0.457346  0.486799     0.717775    3.153465      8.153465          0.435344\n"}
+,{"stream_name":"stdout","time":1440.203816594,"data":"     EMG            -4    1.584893       0.670536          0.664455          0.436836  0.530544     0.750143    3.633845      7.633845          0.435498\n"}
+,{"stream_name":"stdout","time":1440.203821055,"data":"     EMG            -3    1.412538       0.633813          0.628086          0.416808  0.575065     0.779325    4.122496      7.122496          0.432461\n"}
+,{"stream_name":"stdout","time":1440.203825575,"data":"     EMG            -2    1.258925       0.598207          0.592928          0.397390  0.619609     0.805569    4.620928      6.620928          0.438399\n"}
+,{"stream_name":"stdout","time":1440.203829999,"data":"     EMG            -1    1.122018       0.563833          0.559061          0.378714  0.663359     0.829059    5.128544      6.128544          0.445592\n"}
+,{"stream_name":"stdout","time":1440.203834673,"data":"     EMG             0    1.000000       0.530904          0.526657          0.360975  0.705501     0.849947    5.642957      5.642957          0.440679\n"}
+,{"stream_name":"stdout","time":1440.203854767,"data":"     EMG             1    0.891251       0.499676          0.495937          0.344159  0.745290     0.868372    6.160305      5.160305          0.440397\n"}
+,{"stream_name":"stdout","time":1440.203857806,"data":"     EMG             2    0.794328       0.470382          0.467105          0.328394  0.782112     0.884486    6.675907      4.675907          0.441211\n"}
+,{"stream_name":"stdout","time":1440.203860292,"data":"Rata-rata [EMG] -\u003e RMSE: 0.6213 | RRMSE_t: 0.6160 | RRMSE_s: 0.4098 | CC: 0.7809 | SNR_Out: 4.40 dB | Delta SNR: +6.90 dB\n"}
+,{"stream_name":"stdout","time":1440.203863017,"data":"\n"}
+,{"stream_name":"stdout","time":1440.203865232,"data":"=== RINGKASAN RATA-RATA LINTAS 10 LEVEL SNR (PIPELINE DOSEN + HILBERT CAE) ===\n"}
+,{"stream_name":"stdout","time":1440.203868397,"data":"Artifact  Mean_RMSE_Noisy  Mean_RMSE_Denoised  Mean_RRMSE_t  Mean_RRMSE_s  Mean_CC_Noisy  Mean_CC_Denoised  Mean_SNR_Out_dB  Mean_Delta_SNR_dB\n"}
+,{"stream_name":"stdout","time":1440.203870899,"data":"     EOG         1.407622            0.439452      0.429122      0.296031       0.591568          0.899860         7.589480          10.089480\n"}
+,{"stream_name":"stdout","time":1440.203873278,"data":"     EMG         1.407622            0.621275      0.616047      0.409838       0.595683          0.780888         4.401825           6.901825\n"}
+,{"stream_name":"stderr","time":1448.058649272,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1448.058701394,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1448.222046746,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1448.222082375,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1449.027971028,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1449.117834756,"data":"[NbConvertApp] Writing 781458 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1451.653800257,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1452.299345469,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":1452.299380417,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1452.299719489,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1452.300013844,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1452.300361393,"data":"[NbConvertApp] Writing 453372 bytes to __results__.html\n"}
+]
