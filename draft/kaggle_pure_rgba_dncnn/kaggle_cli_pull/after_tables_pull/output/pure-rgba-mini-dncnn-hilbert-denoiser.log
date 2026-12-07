@@ -1,0 +1,119 @@
+[{"stream_name":"stderr","time":6.595041414,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.595088475,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.595092806,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.595095323,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.137256118,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.137285061,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.137288375,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.137290843,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.648476814,"data":"Device Aktif : cuda (Tesla T4)\n"}
+,{"stream_name":"stdout","time":14.648507292,"data":"Total Epoch  : 100 Epoch per jenis kontaminasi (EOG \u0026 EMG)\n"}
+,{"stream_name":"stdout","time":14.648514044,"data":"EOG Data Dir : /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/eog\n"}
+,{"stream_name":"stdout","time":14.648522358,"data":"EMG Data Dir : /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/emg\n"}
+,{"stream_name":"stdout","time":14.648543002,"data":"Output Dir   : /kaggle/working/pure_rgba_dncnn_outputs\n"}
+,{"stream_name":"stdout","time":15.826683129,"data":"[EOG] Bit-Exact PNG: True | Batch==Single PNG: True | Shape RGBA NCHW: (4, 32, 32)\n"}
+,{"stream_name":"stdout","time":16.545116212,"data":"[EMG] Bit-Exact PNG: True | Batch==Single PNG: True | Shape RGBA NCHW: (4, 32, 32)\n"}
+,{"stream_name":"stdout","time":16.82430393,"data":"Arsitektur PureRGBAMiniDnCNN (4-\u003e4) berhasil dibuat!\n"}
+,{"stream_name":"stdout","time":16.824336322,"data":"Total Parameter : 39,492 parameter (~154.3 KB)\n"}
+,{"stream_name":"stdout","time":16.82434205,"data":"PureRGBAMiniDnCNN(\n"}
+,{"stream_name":"stdout","time":16.824345669,"data":"  (net): Sequential(\n"}
+,{"stream_name":"stdout","time":16.824349242,"data":"    (0): Conv2d(4, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":16.824353403,"data":"    (1): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":16.824357037,"data":"    (2): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":16.824360824,"data":"    (3): GroupNorm(8, 64, eps=1e-05, affine=True)\n"}
+,{"stream_name":"stdout","time":16.824364767,"data":"    (4): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":16.824368019,"data":"    (5): Conv2d(64, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":16.824371672,"data":"    (6): GroupNorm(8, 32, eps=1e-05, affine=True)\n"}
+,{"stream_name":"stdout","time":16.824375169,"data":"    (7): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":16.824378647,"data":"    (8): Conv2d(32, 4, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":16.824382366000002,"data":"  )\n"}
+,{"stream_name":"stdout","time":16.824385735,"data":")\n"}
+,{"stream_name":"stdout","time":17.389154439,"data":"Dataset [EOG] | Train: (27200, 512) | Val: (3400, 512) | Test: (3400, 512)\n"}
+,{"stream_name":"stdout","time":17.623946247,"data":"Dataset [EMG] | Train: (36110, 512) | Val: (4510, 512) | Test: (4520, 512)\n"}
+,{"stream_name":"stdout","time":26.34909521,"data":"=== Melatih PureRGBAMiniDnCNN (4-\u003e4) pada [EOG] (100 Epoch, Params=39,492) ===\n"}
+,{"stream_name":"stdout","time":36.569545683,"data":"  Epoch   1/100 ( 10.2s) | Train RGBA MSE: 0.052636 | Val RGBA MSE: 0.038142 | Val Img RMSE(0-255): 49.80 | Val PSNR: 14.19 dB\n"}
+,{"stream_name":"stdout","time":98.340556836,"data":"  Epoch  10/100 ( 72.0s) | Train RGBA MSE: 0.036659 | Val RGBA MSE: 0.036637 | Val Img RMSE(0-255): 48.81 | Val PSNR: 14.36 dB\n"}
+,{"stream_name":"stdout","time":166.127161209,"data":"  Epoch  20/100 (139.8s) | Train RGBA MSE: 0.036517 | Val RGBA MSE: 0.036722 | Val Img RMSE(0-255): 48.87 | Val PSNR: 14.35 dB\n"}
+,{"stream_name":"stdout","time":234.084842482,"data":"  Epoch  30/100 (207.7s) | Train RGBA MSE: 0.036434 | Val RGBA MSE: 0.036539 | Val Img RMSE(0-255): 48.74 | Val PSNR: 14.37 dB\n"}
+,{"stream_name":"stdout","time":301.809123724,"data":"  Epoch  40/100 (275.5s) | Train RGBA MSE: 0.036340 | Val RGBA MSE: 0.036434 | Val Img RMSE(0-255): 48.67 | Val PSNR: 14.38 dB\n"}
+,{"stream_name":"stdout","time":369.901668518,"data":"  Epoch  50/100 (343.6s) | Train RGBA MSE: 0.036258 | Val RGBA MSE: 0.036321 | Val Img RMSE(0-255): 48.60 | Val PSNR: 14.40 dB\n"}
+,{"stream_name":"stdout","time":438.090539706,"data":"  Epoch  60/100 (411.7s) | Train RGBA MSE: 0.036200 | Val RGBA MSE: 0.036278 | Val Img RMSE(0-255): 48.57 | Val PSNR: 14.40 dB\n"}
+,{"stream_name":"stdout","time":506.240033339,"data":"  Epoch  70/100 (479.9s) | Train RGBA MSE: 0.036139 | Val RGBA MSE: 0.036244 | Val Img RMSE(0-255): 48.55 | Val PSNR: 14.41 dB\n"}
+,{"stream_name":"stdout","time":574.256149285,"data":"  Epoch  80/100 (547.9s) | Train RGBA MSE: 0.036103 | Val RGBA MSE: 0.036198 | Val Img RMSE(0-255): 48.52 | Val PSNR: 14.41 dB\n"}
+,{"stream_name":"stdout","time":642.110953945,"data":"  Epoch  90/100 (615.8s) | Train RGBA MSE: 0.036078 | Val RGBA MSE: 0.036177 | Val Img RMSE(0-255): 48.50 | Val PSNR: 14.42 dB\n"}
+,{"stream_name":"stdout","time":709.876442868,"data":"  Epoch 100/100 (683.5s) | Train RGBA MSE: 0.036068 | Val RGBA MSE: 0.036169 | Val Img RMSE(0-255): 48.50 | Val PSNR: 14.42 dB\n"}
+,{"stream_name":"stdout","time":709.876472176,"data":"--\u003e Pelatihan [EOG] selesai dalam 683.5s | Best Epoch: 99 (Val RGBA MSE=0.036168)\n"}
+,{"stream_name":"stderr","time":710.282378008,"data":"/tmp/ipykernel_23/1946308388.py:35: RuntimeWarning: invalid value encountered in cast\n"}
+,{"stream_name":"stderr","time":710.282411781,"data":"  est_raw = np.asarray(est, dtype=np.float64)\n"}
+,{"stream_name":"stderr","time":710.28241641,"data":"\n"}
+,{"stream_name":"stderr","time":710.282420187,"data":"/tmp/ipykernel_23/1946308388.py:35: RuntimeWarning: invalid value encountered in cast\n"}
+,{"stream_name":"stderr","time":710.282424172,"data":"  est_raw = np.asarray(est, dtype=np.float64)\n"}
+,{"stream_name":"stdout","time":713.630463213,"data":"\n"}
+,{"stream_name":"stdout","time":713.630493214,"data":"=== HASIL UJI PURE RGBA 4-KANAL (100 EPOCH) — KONTAMINASI [EOG] ===\n"}
+,{"stream_name":"stdout","time":713.630502463,"data":"Artifact  SNR_Input_dB  Img_RMSE255_Noisy  Img_RMSE255_Denoised  Img_PSNR_Noisy_dB  Img_PSNR_Denoised_dB  NonFinite_Pct  Spike_gt100_Pct  Max_Abs_Decoded  Sig_RMSE_Raw  Sig_CC_Raw  Sig_SNR_Raw_dB  Sig_RMSE_Sanitized  Sig_CC_Sanitized  Sig_SNR_Sanitized_dB  Sig_SNR_Noisy_dB\n"}
+,{"stream_name":"stdout","time":713.630510275,"data":"     EOG            -7          67.988721             49.105602          11.482066             14.308183       0.060892        49.423828     3.396515e+38           NaN         NaN             NaN           70.100172          0.430526            -36.854524     -7.000000e+00\n"}
+,{"stream_name":"stdout","time":713.630516609,"data":"     EOG            -6          67.828246             48.970121          11.502592             14.332180       0.061466        49.358915     3.396359e+38           NaN         NaN             NaN           70.054798          0.449537            -36.851713     -6.000000e+00\n"}
+,{"stream_name":"stdout","time":713.630533805,"data":"     EOG            -5          67.625640             48.844613          11.528576             14.354470       0.057445        49.346278     3.396516e+38           NaN         NaN             NaN           70.042723          0.465296            -36.854792     -5.000000e+00\n"}
+,{"stream_name":"stdout","time":713.630538319,"data":"     EOG            -4          67.317734             48.701507          11.568214             14.379956       0.050551        49.345129     3.396463e+38           NaN         NaN             NaN           70.037085          0.483096            -36.856296     -4.000000e+00\n"}
+,{"stream_name":"stdout","time":713.630542622,"data":"     EOG            -3          67.131891             48.564578          11.592226             14.404411       0.044807        49.024012     3.396358e+38           NaN         NaN             NaN           69.809703          0.499061            -36.832356     -3.000000e+00\n"}
+,{"stream_name":"stdout","time":713.630546711,"data":"     EOG            -2          66.757497             48.418828          11.640803             14.430518       0.032169        48.966567     3.396515e+38           NaN         NaN             NaN           69.781137          0.516708            -36.832298     -2.000000e+00\n"}
+,{"stream_name":"stdout","time":713.63055278,"data":"     EOG            -1          66.482467             48.273360          11.676661             14.456653       0.031595        48.823529     3.396411e+38           NaN         NaN             NaN           69.661554          0.535208            -36.823171     -1.000000e+00\n"}
+,{"stream_name":"stdout","time":713.630557412,"data":"     EOG             0          66.168490             48.130810          11.717779             14.482340       0.031020        48.479435     3.396567e+38           NaN         NaN             NaN           69.418168          0.548747            -36.796304     -1.108234e-09\n"}
+,{"stream_name":"stdout","time":713.630562169,"data":"     EOG             1          65.780315             47.978647          11.768885             14.509844       0.023552        48.193359     3.396462e+38           NaN         NaN             NaN           69.226580          0.566290            -36.777374      1.000000e+00\n"}
+,{"stream_name":"stdout","time":713.63056668,"data":"     EOG             2          65.382816             47.829063          11.821531             14.536966       0.025850        47.869370     3.396464e+38           NaN         NaN             NaN           68.995162          0.579674            -36.750900      2.000000e+00\n"}
+,{"stream_name":"stdout","time":719.07065085,"data":"=== Melatih PureRGBAMiniDnCNN (4-\u003e4) pada [EMG] (100 Epoch, Params=39,492) ===\n"}
+,{"stream_name":"stdout","time":728.031447884,"data":"  Epoch   1/100 (  9.0s) | Train RGBA MSE: 0.049361 | Val RGBA MSE: 0.037937 | Val Img RMSE(0-255): 49.67 | Val PSNR: 14.21 dB\n"}
+,{"stream_name":"stdout","time":810.559048532,"data":"  Epoch  10/100 ( 91.5s) | Train RGBA MSE: 0.036872 | Val RGBA MSE: 0.036819 | Val Img RMSE(0-255): 48.93 | Val PSNR: 14.34 dB\n"}
+,{"stream_name":"stdout","time":901.128885449,"data":"  Epoch  20/100 (182.1s) | Train RGBA MSE: 0.036757 | Val RGBA MSE: 0.036769 | Val Img RMSE(0-255): 48.90 | Val PSNR: 14.35 dB\n"}
+,{"stream_name":"stdout","time":990.533703448,"data":"  Epoch  30/100 (271.5s) | Train RGBA MSE: 0.036680 | Val RGBA MSE: 0.036732 | Val Img RMSE(0-255): 48.87 | Val PSNR: 14.35 dB\n"}
+,{"stream_name":"stdout","time":1080.705206585,"data":"  Epoch  40/100 (361.6s) | Train RGBA MSE: 0.036642 | Val RGBA MSE: 0.036802 | Val Img RMSE(0-255): 48.92 | Val PSNR: 14.34 dB\n"}
+,{"stream_name":"stdout","time":1171.165398765,"data":"  Epoch  50/100 (452.1s) | Train RGBA MSE: 0.036598 | Val RGBA MSE: 0.036592 | Val Img RMSE(0-255): 48.78 | Val PSNR: 14.37 dB\n"}
+,{"stream_name":"stdout","time":1261.785207631,"data":"  Epoch  60/100 (542.7s) | Train RGBA MSE: 0.036567 | Val RGBA MSE: 0.036566 | Val Img RMSE(0-255): 48.76 | Val PSNR: 14.37 dB\n"}
+,{"stream_name":"stdout","time":1352.480968212,"data":"  Epoch  70/100 (633.4s) | Train RGBA MSE: 0.036534 | Val RGBA MSE: 0.036567 | Val Img RMSE(0-255): 48.76 | Val PSNR: 14.37 dB\n"}
+,{"stream_name":"stdout","time":1443.178640453,"data":"  Epoch  80/100 (724.1s) | Train RGBA MSE: 0.036501 | Val RGBA MSE: 0.036493 | Val Img RMSE(0-255): 48.71 | Val PSNR: 14.38 dB\n"}
+,{"stream_name":"stdout","time":1533.936197589,"data":"  Epoch  90/100 (814.9s) | Train RGBA MSE: 0.036475 | Val RGBA MSE: 0.036471 | Val Img RMSE(0-255): 48.70 | Val PSNR: 14.38 dB\n"}
+,{"stream_name":"stdout","time":1624.593906589,"data":"  Epoch 100/100 (905.5s) | Train RGBA MSE: 0.036466 | Val RGBA MSE: 0.036463 | Val Img RMSE(0-255): 48.69 | Val PSNR: 14.38 dB\n"}
+,{"stream_name":"stdout","time":1624.593971737,"data":"--\u003e Pelatihan [EMG] selesai dalam 905.5s | Best Epoch: 99 (Val RGBA MSE=0.036462)\n"}
+,{"stream_name":"stderr","time":1625.071373539,"data":"/tmp/ipykernel_23/1946308388.py:35: RuntimeWarning: invalid value encountered in cast\n"}
+,{"stream_name":"stderr","time":1625.071410444,"data":"  est_raw = np.asarray(est, dtype=np.float64)\n"}
+,{"stream_name":"stderr","time":1625.071416551,"data":"\n"}
+,{"stream_name":"stderr","time":1625.071421184,"data":"/tmp/ipykernel_23/1946308388.py:35: RuntimeWarning: invalid value encountered in cast\n"}
+,{"stream_name":"stderr","time":1625.071425746,"data":"  est_raw = np.asarray(est, dtype=np.float64)\n"}
+,{"stream_name":"stdout","time":1629.278703509,"data":"\n"}
+,{"stream_name":"stdout","time":1629.278736954,"data":"=== HASIL UJI PURE RGBA 4-KANAL (100 EPOCH) — KONTAMINASI [EMG] ===\n"}
+,{"stream_name":"stdout","time":1629.278744312,"data":"Artifact  SNR_Input_dB  Img_RMSE255_Noisy  Img_RMSE255_Denoised  Img_PSNR_Noisy_dB  Img_PSNR_Denoised_dB  NonFinite_Pct  Spike_gt100_Pct  Max_Abs_Decoded  Sig_RMSE_Raw  Sig_CC_Raw  Sig_SNR_Raw_dB  Sig_RMSE_Sanitized  Sig_CC_Sanitized  Sig_SNR_Sanitized_dB  Sig_SNR_Noisy_dB\n"}
+,{"stream_name":"stdout","time":1629.278751599,"data":"     EMG            -7          69.148381             49.596167          11.335163             14.221841       0.019445        47.797549     3.396463e+38           NaN         NaN             NaN           68.917223          0.404795            -36.752268     -7.000000e+00\n"}
+,{"stream_name":"stdout","time":1629.27875788,"data":"     EMG            -6          68.962135             49.422752          11.358590             14.252265       0.013395        47.658411     3.396515e+38           NaN         NaN             NaN           68.813438          0.432073            -36.740870     -6.000000e+00\n"}
+,{"stream_name":"stdout","time":1629.2787632,"data":"     EMG            -5          68.741251             49.244684          11.386455             14.283617       0.009938        47.585384     3.396516e+38           NaN         NaN             NaN           68.740018          0.459540            -36.732593     -5.000000e+00\n"}
+,{"stream_name":"stdout","time":1629.278768137,"data":"     EMG            -4          68.491816             49.066990          11.418030             14.315015       0.013395        47.542174     3.396516e+38           NaN         NaN             NaN           68.697411          0.483572            -36.728426     -4.000000e+00\n"}
+,{"stream_name":"stdout","time":1629.278773093,"data":"     EMG            -3          68.240906             48.879425          11.449908             14.348282       0.013395        47.325688     3.396463e+38           NaN         NaN             NaN           68.537331          0.507435            -36.708609     -3.000000e+00\n"}
+,{"stream_name":"stdout","time":1629.278787217,"data":"     EMG            -2          67.946196             48.697648          11.487501             14.380644       0.009506        47.085868     3.396359e+38           NaN         NaN             NaN           68.360345          0.526225            -36.687040     -2.000000e+00\n"}
+,{"stream_name":"stdout","time":1629.278792718,"data":"     EMG            -1          67.658467             48.519090          11.524361             14.412551       0.004753        46.906112     3.396412e+38           NaN         NaN             NaN           68.226297          0.546419            -36.669976     -1.000000e+00\n"}
+,{"stream_name":"stdout","time":1629.27879675,"data":"     EMG             0          67.272299             48.329535          11.574078             14.446551       0.009506        46.556105     3.396516e+38           NaN         NaN             NaN           67.971496          0.558948            -36.637107      6.850351e-10\n"}
+,{"stream_name":"stdout","time":1629.278800722,"data":"     EMG             1          66.888185             48.153934          11.623815             14.478168       0.009074        46.409620     3.396463e+38           NaN         NaN             NaN           67.868362          0.575196            -36.622687      1.000000e+00\n"}
+,{"stream_name":"stdout","time":1629.278804692,"data":"     EMG             2          66.619259             47.984529          11.658808             14.508779       0.006914        46.133936     3.396515e+38           NaN         NaN             NaN           67.673783          0.586350            -36.597446      2.000000e+00\n"}
+,{"stream_name":"stdout","time":1629.480676328,"data":"=== RINGKASAN ABLASI PURE RGBA 4-KANAL (100 EPOCH) ===\n"}
+,{"stream_name":"stdout","time":1629.48070425,"data":"Artifact  Mean_Img_PSNR_Noisy_dB  Mean_Img_PSNR_Denoised_dB  Mean_NonFinite_Pct  Mean_Spike_gt100_Pct  Mean_Sig_CC_Raw  Mean_Sig_CC_Sanitized  Mean_Sig_SNR_Sanitized_dB  Mean_Sig_Delta_SNR_Sanitized_dB\n"}
+,{"stream_name":"stdout","time":1629.480719331,"data":"     EOG               11.629933                  14.419552            0.041935             48.883042              NaN               0.507414                 -36.822973                       -34.322973\n"}
+,{"stream_name":"stdout","time":1629.480724477,"data":"     EMG               11.481671                  14.364771            0.010932             47.100085              NaN               0.508055                 -36.687702                       -34.187702\n"}
+,{"stream_name":"stdout","time":1629.480729339,"data":"\n"}
+,{"stream_name":"stdout","time":1629.480733069,"data":"=== INSPEKSI 8 SAMPEL PERTAMA (EOG idx 0, SNR -5 dB): RGBA BYTES vs FLOAT32 DECODE ===\n"}
+,{"stream_name":"stdout","time":1629.480737118,"data":"t=0: Clean= -0.2625 RGBA=[105, 104, 134, 190] | Noisy= -0.1028 RGBA=[41, 141, 210, 189] | Pred=  -9.055e-16 RGBA=[126, 126, 130, 166]\n"}
+,{"stream_name":"stdout","time":1629.480741711,"data":"t=1: Clean= -0.1490 RGBA=[98, 156, 24, 190] | Noisy= +0.1008 RGBA=[148, 92, 206, 61] | Pred=  +1.903e+13 RGBA=[121, 124, 138, 85]\n"}
+,{"stream_name":"stdout","time":1629.480745949,"data":"t=2: Clean= +0.4607 RGBA=[54, 227, 235, 62] | Noisy= +0.8258 RGBA=[5, 106, 83, 63] | Pred=  +4.018e+09 RGBA=[125, 124, 111, 79]\n"}
+,{"stream_name":"stdout","time":1629.480750013,"data":"t=3: Clean= +1.2389 RGBA=[55, 148, 158, 63] | Noisy= +1.6709 RGBA=[26, 224, 213, 63] | Pred=  +1.262e+15 RGBA=[128, 128, 143, 88]\n"}
+,{"stream_name":"stdout","time":1629.480753733,"data":"t=4: Clean= +1.8559 RGBA=[193, 142, 237, 63] | Noisy= +2.0530 RGBA=[75, 100, 3, 64] | Pred=  +6.805e+10 RGBA=[131, 129, 125, 81]\n"}
+,{"stream_name":"stdout","time":1629.480769744,"data":"t=5: Clean= +2.1191 RGBA=[185, 159, 7, 64] | Noisy= +2.3103 RGBA=[60, 220, 19, 64] | Pred=  +4.301e+15 RGBA=[132, 128, 116, 89]\n"}
+,{"stream_name":"stdout","time":1629.480778826,"data":"t=6: Clean= +2.2231 RGBA=[181, 70, 14, 64] | Noisy= +2.6250 RGBA=[61, 255, 39, 64] | Pred=  +1.708e+13 RGBA=[129, 125, 120, 85]\n"}
+,{"stream_name":"stdout","time":1629.480783261,"data":"t=7: Clean= +2.0626 RGBA=[242, 1, 4, 64] | Noisy= +2.5268 RGBA=[5, 183, 33, 64] | Pred=      +1e+09 RGBA=[129, 125, 110, 78]\n"}
+,{"stream_name":"stderr","time":1636.443563825,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1636.44359429,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1636.588257253,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1636.588287618,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1637.305662944,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1637.390027939,"data":"[NbConvertApp] Writing 399106 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1639.822433376,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1640.440913107,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":1640.440939174,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1640.441288743,"data":"[NbConvertApp] Writing 446899 bytes to __results__.html\n"}
+]
