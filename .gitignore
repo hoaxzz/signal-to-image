@@ -1,7 +1,7 @@
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
+*.class
 
 # Virtual environments
 .venv/
@@ -31,3 +31,57 @@ Dataset/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# ML/Deep Learning specific (tambahan)
+*.pt
+*.pth
+*.bin
+*.onnx
+*.h5
+*.hdf5
+*.model
+*.weights
+*.ckpt
+*.safetensors
+wandb/
+mlruns/
+lightning_logs/
+tensorboard_logs/
+*.log
+*.tfevents.*
+
+# Kaggle / competition
+kaggle.json
+*.kaggle/
+.kaggle/
+
+# Data files (large)
+*.npy
+*.npz
+*.parquet
+*.feather
+*.arrow
+*.h5ad
+*.loom
+
+# Archive / compressed
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Cache directories
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage/
+htmlcov/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
