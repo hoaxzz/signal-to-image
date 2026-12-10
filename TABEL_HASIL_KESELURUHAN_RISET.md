@@ -2,6 +2,8 @@
 
 Dokumen ini mengumpulkan tabel hasil kuantitatif yang dilaporkan dalam dokumen riset workspace. Nilai dipertahankan sesuai sumber masing-masing; protokol eksperimen berbeda, sehingga tabel antar-arsitektur tidak boleh dianggap sebagai satu benchmark langsung kecuali dinyatakan demikian.
 
+**Cakupan audit ini:** selain enam-pemetaan Mini-DnCNN, HilbertCAE, PatchAttention, dan IsoUNet, tabel tambahan di bawah merangkum run eksperimen lain yang memiliki CSV hasil di workspace. Run dengan format target, decode, jumlah epoch, atau metode metrik berbeda dipisah sebagai ablation, bukan dicampur sebagai ranking langsung. Angka ringkasan yang dihitung dari CSV dirata-ratakan lintas 10 level SNR yang tersedia.
+
 ## 1. Benchmark transformasi sinyal 1D ke citra 2D
 
 Hasil pada satu sinyal contoh `N=512`, SNR `-5 dB`. Sumber: [Rekap Komprehensif Pembahasan Riset](docs/REKAP_KOMPREHENSIF_PEMBAHASAN_RISET.md).
@@ -26,6 +28,8 @@ Hasil pada satu sinyal contoh `N=512`, SNR `-5 dB`. Sumber: [Rekap Komprehensif 
 ## 2. Mini-DnCNN — enam pemetaan
 
 Rata-rata test set pada 10 level SNR (`-7` hingga `+2 dB`). Sumber: [Kesimpulan RGBA PNG dan Benchmark Mapping](docs/KESIMPULAN_FILOSOFI_RGBA_PNG_DAN_BENCHMARK_MAPPING.md).
+
+Angka bagian ini berasal dari seri benchmark enam pemetaan `draft/kaggle_mini_dncnn/`. Run Mini-DnCNN Hilbert terpisah dengan loss citra 2D dan output yang tersimpan di `draft/kaggle_mini_dncnn_2d_image/01_hilbert_rgba_png/` diringkas tersendiri pada Bagian 8; jangan anggap kedua run sebagai satu baris hasil.
 
 ### EOG
 
@@ -162,6 +166,98 @@ Angka di bawah adalah hasil yang dilaporkan pada dokumen tiap eksperimen; konfig
 | PatchAttentionDenoiser | Raster (`0.9093` / `+10.76 dB`) | Morton (`0.8017` / `+7.37 dB`) |
 | IsoUNet | Raster (`0.8703` / `+9.27 dB`) | Raster (`0.7750` / `+6.93 dB`) |
 
+## 8. Run tambahan Mini-DnCNN Hilbert — loss citra 2D
+
+Run ini menggunakan notebook `draft/kaggle_mini_dncnn_2d_image/01_hilbert_rgba_png/mini_dncnn_hilbert_denoiser.ipynb`, 38.049 parameter, 100 epoch, mapping Hilbert, dan evaluasi sinyal setelah pipeline PNG. Nilai berikut dihitung dari CSV output run tersebut; protokol/run ini berbeda dari benchmark enam pemetaan pada Bagian 2.
+
+| Artefak | Mapping | Grid/input | Epoch terbaik | Mean RMSE | Mean RRMSE_t | Mean RRMSE_s | Mean CC | Mean SNR out | Mean ΔSNR |
+| :--- | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| EOG | Hilbert | `32×32`, amplitudo + mask | 13 | 0.4854 | 0.4783 | 0.3385 | 0.8746 | 6.56 dB | +9.06 dB |
+| EMG | Hilbert | `32×32`, amplitudo + mask | 20 | 0.6418 | 0.6373 | 0.4328 | 0.7575 | 4.09 dB | +6.59 dB |
+
+Sumber: [`ringkasan_rata_rata_eog_emg_100ep.csv`](draft/kaggle_mini_dncnn_2d_image/01_hilbert_rgba_png/kaggle_100ep_results/mini_dncnn_outputs/ringkasan_rata_rata_eog_emg_100ep.csv). Run ini tidak sama dengan angka Hilbert Mini-DnCNN pada Bagian 2 (`CC=0.8766` EOG dan `0.7597` EMG); angka Bagian 2 dipertahankan sebagai hasil run mapping benchmarknya sendiri.
+
+## 9. Ablation citra Base-256 — CAE, DnCNN, U-Net
+
+Model menerima citra Hilbert fixed-point Base-256 RGBA 4-kanal (`4→4`), rentang konfigurasi `[-40,+40] µV`, dan mengoptimalkan loss citra 2D. Notebook yang tersedia menetapkan **5 epoch**, bukan 100. RMSE/CC/SNR adalah metrik sinyal setelah decode; composite PSNR adalah metrik citra khusus representasi Base-256 dan tidak boleh dibandingkan langsung dengan PSNR RGBA IEEE-754 mentah.
+
+| Artefak | Model | Parameter | Epoch | Mean RMSE | Mean RRMSE_t | Mean RRMSE_s | Mean CC | Mean SNR out | Mean ΔSNR | Composite PSNR denoised |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| EOG | PureImageCAE | 163,460 | 5 | 0.5052 | 0.4984 | 0.3531 | 0.8635 | 6.19 dB | +8.69 dB | 44.02 dB |
+| EOG | PureImageDnCNN | 47,716 | 5 | 0.5643 | 0.5595 | 0.3919 | 0.8255 | 5.16 dB | +7.66 dB | 43.07 dB |
+| EOG | PureImageUNet | 664,676 | 5 | 0.4658 | 0.4560 | 0.3169 | 0.8849 | 7.05 dB | +9.55 dB | 44.74 dB |
+| EMG | PureImageCAE | 163,460 | 5 | 0.6203 | 0.6160 | 0.4267 | 0.7805 | 4.36 dB | +6.86 dB | 42.30 dB |
+| EMG | PureImageDnCNN | 47,716 | 5 | 0.6820 | 0.6789 | 0.4788 | 0.7295 | 3.49 dB | +5.99 dB | 41.48 dB |
+| EMG | PureImageUNet | 664,676 | 5 | 0.6266 | 0.6215 | 0.4234 | 0.7737 | 4.30 dB | +6.80 dB | 42.22 dB |
+
+Nilai metrik sinyal dihitung dengan merata-ratakan baris SNR dalam [`rekap_semua_model_eog_emg_base256.csv`](draft/kaggle_pure_image_base256/pure_image_base256_outputs/rekap_semua_model_eog_emg_base256.csv); hitungan parameter dan konfigurasi berada di [`pure_image_base256_rgba_denoiser.ipynb`](draft/kaggle_pure_image_base256/pure_image_base256_rgba_denoiser.ipynb).
+
+## 10. Ablation Base-256 RGBA — FixedPoint Mini-DnCNN
+
+Model fixed-point Base-256 RGBA `4→4`, 47.716 parameter, 100 epoch. Nilai sinyal berasal dari ringkasan sepuluh level SNR; composite PSNR citra menurun setelah denoising pada kedua artefak, walaupun metrik sinyal membaik. Karena itu, interpretasikan hasil ini menurut domain metriknya, bukan sebagai kemenangan kualitas citra.
+
+| Artefak | Mapping | Grid | Parameter | Epoch | Mean RMSE | Mean RRMSE_t | Mean RRMSE_s | Mean CC | Mean SNR out | Mean ΔSNR | Composite PSNR noisy → denoised |
+| :--- | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| EOG | Hilbert Base-256 | `32×32×4` | 47,716 | 100 | 0.5029 | 0.4961 | 0.3512 | 0.8643 | 6.23 dB | +8.73 dB | 13.78 → 11.23 dB |
+| EMG | Hilbert Base-256 | `32×32×4` | 47,716 | 100 | 0.6449 | 0.6408 | 0.4413 | 0.7559 | 4.03 dB | +6.53 dB | 13.76 → 11.45 dB |
+
+Sumber: [`ringkasan_rata_rata_base256_rgba_100ep.csv`](draft/kaggle_base256_rgba_dncnn/kaggle_100ep_results/base256_rgba_dncnn_outputs/ringkasan_rata_rata_base256_rgba_100ep.csv) dan [`base256_rgba_mini_dncnn_hilbert_denoiser.ipynb`](draft/kaggle_base256_rgba_dncnn/base256_rgba_mini_dncnn_hilbert_denoiser.ipynb).
+
+## 11. PureImageUNet — perbandingan domain citra model 4-kanal
+
+Run Hilbert fixed-point Base-256 `4→4`, 664.676 parameter. Ringkasan adalah rata-rata lintas sepuluh SNR dan sama dengan baris PureImageUNet pada Bagian 9, tetapi ditampilkan lagi sebagai ringkasan model karena tabel eksperimen ini juga membandingkan CAE dan DnCNN. Jangan menghitung bagian ini sebagai run independen tambahan.
+
+| Artefak | PSNR composite noisy → denoised | RMSE noisy → denoised | RRMSE_t | RRMSE_s | CC noisy → denoised | SNR out | ΔSNR |
+| :--- | :---: | :---: | ---: | ---: | :---: | ---: | ---: |
+| EOG | 35.56 → 44.74 dB | 1.4076 → 0.4658 | 0.4560 | 0.3169 | 0.5916 → 0.8849 | 7.05 dB | +9.55 dB |
+| EMG | 35.56 → 42.22 dB | 1.4076 → 0.6266 | 0.6215 | 0.4234 | 0.5957 → 0.7737 | 4.30 dB | +6.80 dB |
+
+## 12. Pure-image Byte-Classifier CAE/UNet — ringkasan test
+
+Eksperimen byte-classifier ini mengklasifikasikan byte IEEE-754 teratas dan mengemas kembali output setara bfloat16; ia bukan prediksi amplitudo float kontinu seperti Mini-DnCNN. Nilai dirata-ratakan atas sepuluh level SNR, dengan mean atas baris SNR dan fallback noisy untuk posisi non-finite seperti yang diterapkan pipeline. Karena itu, interpretasikan sebagai ablation presisi/representasi, bukan ranking langsung melawan model continuous-float. ByteClassifierCAE hanya memiliki hasil EOG; hasil EMG tidak ditemukan pada artefak yang diaudit.
+
+| Artefak | Model/konfigurasi | Parameter | Epoch | Sampel test | Mean RMSE | Mean RRMSE_t | Mean RRMSE_s | Mean CC | Mean SNR out | Mean ΔSNR | Akurasi byte-3 / byte-2 | Non-finite sampel |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: | ---: |
+| EOG | ByteClassifierCAE small; median decode | 490,080 | 5 | 3,400 | 0.8367 | 0.8340 | 0.5232 | 0.5910 | 1.61 dB | +4.11 dB | 0.3950 / 0.0054 | 0.00% |
+| EOG | ByteClassifierUNet small; argmax decode (dipilih pada validasi) | 536,160 | 100 | 3,400 | 0.6683 | 0.6623 | 0.4523 | 0.7575 | 3.68 dB | +6.18 dB | 0.5102 / 0.0068 | 0.00% |
+| EMG | ByteClassifierUNet small; median decode (dipilih pada validasi) | 536,160 | 100 | 4,520 | 0.8063 | 0.8037 | 0.5183 | 0.6280 | 1.96 dB | +4.46 dB | 0.4181 / 0.0055 | 0.00% |
+
+Sumber: CSV ringkasan dan CSV test per artefak di `draft/kaggle_byteclf_cae/byteclf_cae_outputs/` dan `draft/kaggle_byteclf_unet*/kaggle_100ep_results/byteclf_outputs/`; konfigurasi parameter di notebook dan log ByteClassifierUNet. Metric `Acc_B3/B2` mengukur klasifikasi byte, bukan akurasi denoising sinyal.
+
+## 13. Base-256 per-image metrics — semua model × artefak
+
+Tabel tambahan ini memperlihatkan metrik PSNR citra (composite dan raw RGBA) bersama metrik sinyal per artefak dan arsitektur. Run memakai Hilbert fixed-point Base-256 `32×32×4`, rentang ±40 µV, dan **5 epoch**; seluruh angka dirata-ratakan lintas SNR `-7…+2 dB`. Composite PSNR menilai proyeksi intensitas Base-256; raw RGBA PSNR menilai kanal byte mentah. Keduanya bukan pengganti metrik sinyal dan tidak dapat dibandingkan langsung dengan PSNR eksperimen IEEE-754.
+
+| Artefak | Model | RMSE sinyal | RRMSE_t | RRMSE_s | CC | ΔSNR | Composite PSNR citra | Raw RGBA PSNR citra |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| EOG | PureImageCAE | 0.5052 | 0.4984 | 0.3531 | 0.8635 | +8.69 dB | 44.02 dB | 8.11 dB |
+| EOG | PureImageDnCNN | 0.5643 | 0.5595 | 0.3919 | 0.8255 | +7.66 dB | 43.07 dB | 9.19 dB |
+| EOG | PureImageUNet | 0.4658 | 0.4560 | 0.3169 | 0.8849 | +9.55 dB | 44.74 dB | 8.91 dB |
+| EMG | PureImageCAE | 0.6203 | 0.6160 | 0.4267 | 0.7805 | +6.86 dB | 42.30 dB | 8.30 dB |
+| EMG | PureImageDnCNN | 0.6820 | 0.6789 | 0.4788 | 0.7295 | +5.99 dB | 41.48 dB | 12.09 dB |
+| EMG | PureImageUNet | 0.6266 | 0.6215 | 0.4234 | 0.7737 | +6.80 dB | 42.22 dB | 8.99 dB |
+
+Sumber per-SNR: [`rekap_semua_model_eog_emg_base256.csv`](draft/kaggle_pure_image_base256/pure_image_base256_outputs/rekap_semua_model_eog_emg_base256.csv). Parameter: CAE 163,460; DnCNN 47,716; U-Net 664,676. Ringkasan parameter/epoch tersedia pada [notebook PureImage Base-256](draft/kaggle_pure_image_base256/pure_image_base256_rgba_denoiser.ipynb).
+
+## 14. Baseline Plain 2D CNN — EOG saja
+
+Run ini adalah eksperimen EOG awal 5 epoch pada Hilbert RGBA IEEE-754, input amplitudo+mask, 38,049 parameter. CSV hanya berisi EOG; tidak ada hasil EMG di direktori keluaran. Nilai ringkasan dihitung dari sepuluh baris SNR.
+
+| Artefak | Model | Epoch | RMSE | RRMSE_t | RRMSE_s | CC | SNR out | ΔSNR |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| EOG | Plain 2D CNN, Hilbert | 5 | 0.4973 | 0.4900 | 0.3424 | 0.8673 | 6.35 dB | +8.85 dB |
+
+Sumber: [`hasil_test_eog_plain_2d_cnn.csv`](draft/kaggle_plain_2d_cnn/plain_cnn_outputs/hasil_test_eog_plain_2d_cnn.csv) dan [notebook Plain 2D CNN](draft/kaggle_plain_2d_cnn/plain_2d_cnn_hilbert_denoiser.ipynb).
+
+## 15. Metrik tambahan per SNR yang tersedia
+
+Bagian utama di atas melaporkan rata-rata per-SNR untuk ringkasan yang telah dipublikasikan. Beberapa CSV berisi tabel setiap level SNR secara lengkap. File tersebut dipertahankan sebagai sumber granular agar tabel root tidak dipenuhi salinan 10 baris per run:
+
+- Plain 2D CNN EOG: `draft/kaggle_plain_2d_cnn/plain_cnn_outputs/hasil_test_eog_plain_2d_cnn.csv`
+- PureImage Base-256: `draft/kaggle_pure_image_base256/pure_image_base256_outputs/rekap_semua_model_eog_emg_base256.csv` (EOG/EMG × CAE/DnCNN/U-Net, 10 SNR per kombinasi)
+- ByteClassifier: `draft/kaggle_byteclf_cae/byteclf_cae_outputs/hasil_test_eog_byteclf_cae.csv`, `draft/kaggle_byteclf_unet/kaggle_100ep_results/byteclf_outputs/hasil_test_eog_byteclf_unet.csv`, dan `draft/kaggle_byteclf_unet_emg/kaggle_100ep_results/byteclf_outputs/hasil_test_emg_byteclf_unet.csv`
+- Run enam-pemetaan: CSV `hasil_test_*` per pemetaan/model berada di `draft/kaggle_mini_dncnn/`, `kaggle_dosen_pipeline_cae/`, `kaggle_patch_attention/`, dan `kaggle_iso_unet/`.
+
 ## Sumber tabel
 
 - [Rekap Komprehensif Pembahasan Riset](docs/REKAP_KOMPREHENSIF_PEMBAHASAN_RISET.md)
@@ -170,3 +266,9 @@ Angka di bawah adalah hasil yang dilaporkan pada dokumen tiap eksperimen; konfig
 - [PatchAttentionDenoiser](docs/ANALISIS_6_MAPPING_PATCH_ATTENTION.md)
 - [IsoUNet](docs/ANALISIS_6_MAPPING_ISO_UNET.md)
 - [PureRGBA Mini-DnCNN notebook](draft/kaggle_pure_rgba_dncnn/pure_rgba_mini_dncnn_hilbert_denoiser.ipynb) dan [CSV ringkasan hasil](draft/kaggle_pure_rgba_dncnn/kaggle_100ep_results/pure_rgba_dncnn_outputs/ringkasan_rata_rata_pure_rgba_100ep.csv)
+- [PureImage Base-256 experiment](draft/kaggle_pure_image_base256/pure_image_base256_rgba_denoiser.ipynb)
+- [Base-256 RGBA Mini-DnCNN experiment](draft/kaggle_base256_rgba_dncnn/base256_rgba_mini_dncnn_hilbert_denoiser.ipynb)
+- [ByteClassifierCAE experiment](draft/kaggle_byteclf_cae/byteclf_cae_hilbert_rgba_denoiser.ipynb)
+- [ByteClassifierUNet EOG](draft/kaggle_byteclf_unet/byteclf_unet_hilbert_rgba_denoiser.ipynb) and [ByteClassifierUNet EMG](draft/kaggle_byteclf_unet_emg/byteclf_unet_hilbert_rgba_emg_denoiser.ipynb)
+- [Bitflip RGBA Mini-DnCNN experiment](draft/kaggle_bitflip_rgba_dncnn/bitflip_rgba_mini_dncnn_hilbert_denoiser.ipynb)
+- [Plain 2D CNN EOG baseline](draft/kaggle_plain_2d_cnn/plain_2d_cnn_hilbert_denoiser.ipynb)

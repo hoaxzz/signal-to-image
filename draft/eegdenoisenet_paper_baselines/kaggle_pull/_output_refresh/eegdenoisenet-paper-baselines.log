@@ -1,0 +1,137 @@
+[{"stream_name":"stderr","time":11.981195005,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.981237274,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.981247599,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.98125057,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.745545762999999,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.745584328,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.745590463,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.745594731,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":27.381910628,"data":"Device: cuda Tesla T4\n"}
+,{"stream_name":"stdout","time":27.381945045,"data":"Artifacts: ['EOG', 'EMG'] | models: ['FCNN', 'SimpleCNN', 'ComplexCNN', 'LSTM'] | runs: 1\n"}
+,{"stream_name":"stdout","time":27.381948774,"data":"Output directory: /kaggle/working/eegdenoisenet_paper_baselines\n"}
+,{"stream_name":"stdout","time":28.646181546,"data":"EOG: T=512; source pairs train/val/test=2720/340/340; files=EEG_all_epochs.npy, EOG_all_epochs.npy\n"}
+,{"stream_name":"stdout","time":29.702536482,"data":"EMG: T=1024; source pairs train/val/test=4478/560/560; files=EEG_all_epochs_512hz.npy, EMG_all_epochs_512hz.npy\n"}
+,{"stream_name":"stdout","time":30.184974164,"data":"FCNN: 1,050,624 parameters; input/output length 512\n"}
+,{"stream_name":"stdout","time":30.561313153,"data":"SimpleCNN: 16,815,552 parameters; input/output length 512\n"}
+,{"stream_name":"stdout","time":30.561348226,"data":"ComplexCNN: 8,455,424 parameters; input/output length 512\n"}
+,{"stream_name":"stdout","time":30.628662478,"data":"LSTM: 787,984 parameters; input/output length 512\n"}
+,{"stream_name":"stdout","time":38.016460658,"data":"\n"}
+,{"stream_name":"stdout","time":38.016492546,"data":"[EOG/FCNN/run1] T=512; fs=256; train=27200; val=3400; test source=340; epochs=60\n"}
+,{"stream_name":"stdout","time":40.655267981,"data":"  Epoch   1/60 | train MSE=0.280762 | val MSE=0.246136 | best=inf@None\n"}
+,{"stream_name":"stdout","time":47.781428774,"data":"  Epoch   5/60 | train MSE=0.170500 | val MSE=0.151992 | best=inf@None\n"}
+,{"stream_name":"stdout","time":56.652426807,"data":"  Epoch  10/60 | train MSE=0.137256 | val MSE=0.122026 | best=inf@None\n"}
+,{"stream_name":"stdout","time":65.501920654,"data":"  Epoch  15/60 | train MSE=0.121660 | val MSE=0.108166 | best=inf@None\n"}
+,{"stream_name":"stdout","time":74.241048391,"data":"  Epoch  20/60 | train MSE=0.112225 | val MSE=0.099894 | best=inf@None\n"}
+,{"stream_name":"stdout","time":82.970972489,"data":"  Epoch  25/60 | train MSE=0.105564 | val MSE=0.094694 | best=inf@None\n"}
+,{"stream_name":"stdout","time":91.805243436,"data":"  Epoch  30/60 | train MSE=0.101080 | val MSE=0.090663 | best=inf@None\n"}
+,{"stream_name":"stdout","time":100.481814996,"data":"  Epoch  35/60 | train MSE=0.097027 | val MSE=0.087193 | best=inf@None\n"}
+,{"stream_name":"stdout","time":109.089179148,"data":"  Epoch  40/60 | train MSE=0.093932 | val MSE=0.084932 | best=inf@None\n"}
+,{"stream_name":"stdout","time":117.822556028,"data":"  Epoch  45/60 | train MSE=0.091585 | val MSE=0.083384 | best=inf@None\n"}
+,{"stream_name":"stdout","time":126.634663623,"data":"  Epoch  50/60 | train MSE=0.089633 | val MSE=0.081577 | best=0.081577@50\n"}
+,{"stream_name":"stdout","time":135.399641162,"data":"  Epoch  55/60 | train MSE=0.087752 | val MSE=0.080044 | best=0.080044@55\n"}
+,{"stream_name":"stdout","time":143.994349819,"data":"  Epoch  60/60 | train MSE=0.086127 | val MSE=0.079286 | best=0.078990@57\n"}
+,{"stream_name":"stdout","time":144.205284242,"data":"Selected checkpoint epoch=57; elapsed=106.2s\n"}
+,{"stream_name":"stdout","time":144.757895535,"data":"\n"}
+,{"stream_name":"stdout","time":144.757928647,"data":"[EOG/SimpleCNN/run1] T=512; fs=256; train=27200; val=3400; test source=340; epochs=40\n"}
+,{"stream_name":"stdout","time":161.976154864,"data":"  Epoch   1/40 | train MSE=0.189129 | val MSE=0.081178 | best=inf@None\n"}
+,{"stream_name":"stdout","time":196.374751336,"data":"  Epoch   5/40 | train MSE=0.051573 | val MSE=0.050114 | best=inf@None\n"}
+,{"stream_name":"stdout","time":240.328325672,"data":"  Epoch  10/40 | train MSE=0.036936 | val MSE=0.045216 | best=inf@None\n"}
+,{"stream_name":"stdout","time":283.827991187,"data":"  Epoch  15/40 | train MSE=0.030752 | val MSE=0.042492 | best=inf@None\n"}
+,{"stream_name":"stdout","time":327.553420643,"data":"  Epoch  20/40 | train MSE=0.027282 | val MSE=0.041880 | best=inf@None\n"}
+,{"stream_name":"stdout","time":371.222436664,"data":"  Epoch  25/40 | train MSE=0.025015 | val MSE=0.040908 | best=inf@None\n"}
+,{"stream_name":"stdout","time":414.933288495,"data":"  Epoch  30/40 | train MSE=0.023397 | val MSE=0.040812 | best=inf@None\n"}
+,{"stream_name":"stdout","time":458.886163003,"data":"  Epoch  35/40 | train MSE=0.022198 | val MSE=0.040298 | best=0.040298@35\n"}
+,{"stream_name":"stdout","time":502.571107588,"data":"  Epoch  40/40 | train MSE=0.021242 | val MSE=0.040427 | best=0.040158@38\n"}
+,{"stream_name":"stdout","time":502.995055942,"data":"Selected checkpoint epoch=38; elapsed=358.2s\n"}
+,{"stream_name":"stdout","time":503.515852543,"data":"\n"}
+,{"stream_name":"stdout","time":503.515889619,"data":"[EOG/ComplexCNN/run1] T=512; fs=256; train=27200; val=3400; test source=340; epochs=40\n"}
+,{"stream_name":"stdout","time":513.970232442,"data":"  Epoch   1/40 | train MSE=0.104079 | val MSE=0.063079 | best=inf@None\n"}
+,{"stream_name":"stdout","time":555.160034625,"data":"  Epoch   5/40 | train MSE=0.022350 | val MSE=0.044292 | best=inf@None\n"}
+,{"stream_name":"stdout","time":606.67803107,"data":"  Epoch  10/40 | train MSE=0.012905 | val MSE=0.040849 | best=inf@None\n"}
+,{"stream_name":"stdout","time":658.02481233,"data":"  Epoch  15/40 | train MSE=0.009335 | val MSE=0.040476 | best=inf@None\n"}
+,{"stream_name":"stdout","time":709.482059595,"data":"  Epoch  20/40 | train MSE=0.007468 | val MSE=0.040187 | best=inf@None\n"}
+,{"stream_name":"stdout","time":760.654498635,"data":"  Epoch  25/40 | train MSE=0.006317 | val MSE=0.040093 | best=inf@None\n"}
+,{"stream_name":"stdout","time":811.749683412,"data":"  Epoch  30/40 | train MSE=0.005578 | val MSE=0.040213 | best=inf@None\n"}
+,{"stream_name":"stdout","time":862.849315375,"data":"  Epoch  35/40 | train MSE=0.005032 | val MSE=0.040645 | best=0.040424@34\n"}
+,{"stream_name":"stdout","time":913.998653866,"data":"  Epoch  40/40 | train MSE=0.004651 | val MSE=0.040836 | best=0.040409@37\n"}
+,{"stream_name":"stdout","time":914.49388348,"data":"Selected checkpoint epoch=37; elapsed=411.0s\n"}
+,{"stream_name":"stdout","time":914.983924044,"data":"\n"}
+,{"stream_name":"stdout","time":914.983959449,"data":"[EOG/LSTM/run1] T=512; fs=256; train=27200; val=3400; test source=340; epochs=100\n"}
+,{"stream_name":"stdout","time":917.714130633,"data":"  Epoch   1/100 | train MSE=0.286515 | val MSE=0.265639 | best=inf@None\n"}
+,{"stream_name":"stdout","time":926.930438381,"data":"  Epoch   5/100 | train MSE=0.187510 | val MSE=0.178135 | best=inf@None\n"}
+,{"stream_name":"stdout","time":938.288714402,"data":"  Epoch  10/100 | train MSE=0.152967 | val MSE=0.144429 | best=inf@None\n"}
+,{"stream_name":"stdout","time":949.516646701,"data":"  Epoch  15/100 | train MSE=0.135895 | val MSE=0.127403 | best=inf@None\n"}
+,{"stream_name":"stdout","time":960.848633041,"data":"  Epoch  20/100 | train MSE=0.124948 | val MSE=0.116087 | best=inf@None\n"}
+,{"stream_name":"stdout","time":972.321762913,"data":"  Epoch  25/100 | train MSE=0.117621 | val MSE=0.109170 | best=inf@None\n"}
+,{"stream_name":"stdout","time":983.738506992,"data":"  Epoch  30/100 | train MSE=0.111667 | val MSE=0.102451 | best=inf@None\n"}
+,{"stream_name":"stdout","time":994.997400661,"data":"  Epoch  35/100 | train MSE=0.107514 | val MSE=0.097969 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1006.371584083,"data":"  Epoch  40/100 | train MSE=0.103843 | val MSE=0.094823 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1017.75356609,"data":"  Epoch  45/100 | train MSE=0.100999 | val MSE=0.092500 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1028.937174122,"data":"  Epoch  50/100 | train MSE=0.098495 | val MSE=0.089372 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1040.121124283,"data":"  Epoch  55/100 | train MSE=0.096261 | val MSE=0.088370 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1051.457528232,"data":"  Epoch  60/100 | train MSE=0.094094 | val MSE=0.086278 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1062.784149949,"data":"  Epoch  65/100 | train MSE=0.092522 | val MSE=0.084478 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1074.095395266,"data":"  Epoch  70/100 | train MSE=0.091165 | val MSE=0.081962 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1085.371593492,"data":"  Epoch  75/100 | train MSE=0.089650 | val MSE=0.081570 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1096.680456194,"data":"  Epoch  80/100 | train MSE=0.088531 | val MSE=0.080618 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1107.924480349,"data":"  Epoch  85/100 | train MSE=0.087301 | val MSE=0.079412 | best=0.079412@85\n"}
+,{"stream_name":"stdout","time":1119.282883663,"data":"  Epoch  90/100 | train MSE=0.086360 | val MSE=0.079455 | best=0.078703@89\n"}
+,{"stream_name":"stdout","time":1130.578880787,"data":"  Epoch  95/100 | train MSE=0.085202 | val MSE=0.079013 | best=0.077707@94\n"}
+,{"stream_name":"stdout","time":1141.959783077,"data":"  Epoch 100/100 | train MSE=0.084499 | val MSE=0.077472 | best=0.077472@100\n"}
+,{"stream_name":"stdout","time":1141.959826747,"data":"Selected checkpoint epoch=100; elapsed=227.0s\n"}
+,{"stream_name":"stdout","time":1143.189500649,"data":"\n"}
+,{"stream_name":"stdout","time":1143.189535131,"data":"[EMG/FCNN/run1] T=1024; fs=512; train=44780; val=5600; test source=560; epochs=60\n"}
+,{"stream_name":"stdout","time":1147.197002617,"data":"  Epoch   1/60 | train MSE=0.225001 | val MSE=0.161645 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1163.372452411,"data":"  Epoch   5/60 | train MSE=0.098728 | val MSE=0.092211 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1183.429681407,"data":"  Epoch  10/60 | train MSE=0.074433 | val MSE=0.075953 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1203.424543534,"data":"  Epoch  15/60 | train MSE=0.064441 | val MSE=0.070580 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1223.583791094,"data":"  Epoch  20/60 | train MSE=0.058986 | val MSE=0.067637 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1243.852680082,"data":"  Epoch  25/60 | train MSE=0.055451 | val MSE=0.066015 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1264.124131642,"data":"  Epoch  30/60 | train MSE=0.052896 | val MSE=0.064296 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1284.523079555,"data":"  Epoch  35/60 | train MSE=0.051028 | val MSE=0.063944 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1304.875925111,"data":"  Epoch  40/60 | train MSE=0.049457 | val MSE=0.063354 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1325.214305326,"data":"  Epoch  45/60 | train MSE=0.048392 | val MSE=0.063633 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1345.497638074,"data":"  Epoch  50/60 | train MSE=0.047340 | val MSE=0.062775 | best=0.062771@49\n"}
+,{"stream_name":"stdout","time":1366.023274566,"data":"  Epoch  55/60 | train MSE=0.046540 | val MSE=0.062417 | best=0.062065@52\n"}
+,{"stream_name":"stdout","time":1386.332881439,"data":"  Epoch  60/60 | train MSE=0.045851 | val MSE=0.063004 | best=0.062065@52\n"}
+,{"stream_name":"stdout","time":1386.838406266,"data":"Selected checkpoint epoch=52; elapsed=243.6s\n"}
+,{"stream_name":"stdout","time":1388.638508179,"data":"\n"}
+,{"stream_name":"stdout","time":1388.638546733,"data":"[EMG/SimpleCNN/run1] T=1024; fs=512; train=44780; val=5600; test source=560; epochs=10\n"}
+,{"stream_name":"stdout","time":1430.879403662,"data":"  Epoch   1/10 | train MSE=0.159127 | val MSE=0.107680 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1599.987769648,"data":"  Epoch   5/10 | train MSE=0.066468 | val MSE=0.080090 | best=inf@None\n"}
+,{"stream_name":"stdout","time":1811.891036228,"data":"  Epoch  10/10 | train MSE=0.051322 | val MSE=0.085325 | best=0.085325@10\n"}
+,{"stream_name":"stdout","time":1813.433954475,"data":"Selected checkpoint epoch=10; elapsed=424.8s\n"}
+,{"stream_name":"stdout","time":1814.927820105,"data":"\n"}
+,{"stream_name":"stdout","time":1814.927866517,"data":"[EMG/ComplexCNN/run1] T=1024; fs=512; train=44780; val=5600; test source=560; epochs=10\n"}
+,{"stream_name":"stdout","time":1854.771066976,"data":"  Epoch   1/10 | train MSE=0.100565 | val MSE=0.086167 | best=inf@None\n"}
+,{"stream_name":"stdout","time":2013.720620925,"data":"  Epoch   5/10 | train MSE=0.032688 | val MSE=0.094268 | best=inf@None\n"}
+,{"stream_name":"stdout","time":2212.616666541,"data":"  Epoch  10/10 | train MSE=0.016247 | val MSE=0.125340 | best=0.120353@9\n"}
+,{"stream_name":"stdout","time":2214.287434719,"data":"Selected checkpoint epoch=9; elapsed=399.4s\n"}
+,{"stream_name":"stdout","time":2215.497763406,"data":"\n"}
+,{"stream_name":"stdout","time":2215.497800328,"data":"[EMG/LSTM/run1] T=1024; fs=512; train=44780; val=5600; test source=560; epochs=60\n"}
+,{"stream_name":"stdout","time":2220.384871222,"data":"  Epoch   1/60 | train MSE=0.234045 | val MSE=0.180044 | best=inf@None\n"}
+,{"stream_name":"stdout","time":2239.992114657,"data":"  Epoch   5/60 | train MSE=0.112087 | val MSE=0.103192 | best=inf@None\n"}
+,{"stream_name":"stdout","time":2264.616775183,"data":"  Epoch  10/60 | train MSE=0.085564 | val MSE=0.081596 | best=inf@None\n"}
+,{"stream_name":"stdout","time":2289.171184151,"data":"  Epoch  15/60 | train MSE=0.074670 | val MSE=0.074142 | best=inf@None\n"}
+,{"stream_name":"stdout","time":2313.709725486,"data":"  Epoch  20/60 | train MSE=0.068323 | val MSE=0.070712 | best=inf@None\n"}
+,{"stream_name":"stdout","time":2338.401872884,"data":"  Epoch  25/60 | train MSE=0.064231 | val MSE=0.067820 | best=inf@None\n"}
+,{"stream_name":"stdout","time":2362.875078705,"data":"  Epoch  30/60 | train MSE=0.061059 | val MSE=0.066251 | best=inf@None\n"}
+,{"stream_name":"stdout","time":2387.420779319,"data":"  Epoch  35/60 | train MSE=0.058798 | val MSE=0.064819 | best=inf@None\n"}
+,{"stream_name":"stdout","time":2412.106737277,"data":"  Epoch  40/60 | train MSE=0.056971 | val MSE=0.063744 | best=inf@None\n"}
+,{"stream_name":"stdout","time":2436.644929539,"data":"  Epoch  45/60 | train MSE=0.055467 | val MSE=0.063111 | best=inf@None\n"}
+,{"stream_name":"stdout","time":2461.129206171,"data":"  Epoch  50/60 | train MSE=0.054170 | val MSE=0.063338 | best=0.063338@50\n"}
+,{"stream_name":"stdout","time":2485.682891647,"data":"  Epoch  55/60 | train MSE=0.053131 | val MSE=0.063002 | best=0.061648@53\n"}
+,{"stream_name":"stdout","time":2510.271706468,"data":"  Epoch  60/60 | train MSE=0.052266 | val MSE=0.063187 | best=0.061648@53\n"}
+,{"stream_name":"stdout","time":2510.94404512,"data":"Selected checkpoint epoch=53; elapsed=295.3s\n"}
+,{"stream_name":"stdout","time":2510.944076557,"data":"\n"}
+,{"stream_name":"stdout","time":2510.944083593,"data":"Per-SNR CSV: /kaggle/working/eegdenoisenet_paper_baselines/eegdenoisenet_paper_baselines_per_snr.csv\n"}
+,{"stream_name":"stdout","time":2510.94409008,"data":"Summary CSV: /kaggle/working/eegdenoisenet_paper_baselines/eegdenoisenet_paper_baselines_summary.csv\n"}
+,{"stream_name":"stderr","time":2516.902475585,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2516.902551712,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2517.163440603,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2517.163493519,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2518.138657182,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2518.240393447,"data":"[NbConvertApp] Writing 47235 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2520.981355608,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2521.704630912,"data":"[NbConvertApp] Writing 398081 bytes to __results__.html\n"}
+]

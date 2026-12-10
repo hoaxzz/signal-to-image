@@ -1,0 +1,114 @@
+[{"stream_name":"stderr","time":7.209695211,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.209738204,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.209756083,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.209760595,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.782089708,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.782164335,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.782173991,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.782178579,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.869190844,"data":"Mapping Aktif: Square Spiral RGBA PNG (32x32x4)\n"}
+,{"stream_name":"stdout","time":14.869228261,"data":"Device Aktif : cuda (Tesla T4)\n"}
+,{"stream_name":"stdout","time":14.869232657,"data":"Total Epoch  : 100 Epoch per jenis kontaminasi (EOG \u0026 EMG)\n"}
+,{"stream_name":"stdout","time":14.869235734,"data":"EOG Data Dir : /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/eog\n"}
+,{"stream_name":"stdout","time":14.869257499,"data":"EMG Data Dir : /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/emg\n"}
+,{"stream_name":"stdout","time":14.869262143,"data":"Output Dir   : /kaggle/working/mini_dncnn_square_spiral_outputs\n"}
+,{"stream_name":"stdout","time":16.184496117,"data":"[EOG - Square Spiral RGBA PNG] Shape Sinyal: (512,) | PNG: (32, 32, 4) (2,124 B) | Grid CNN: (2, 32, 32) | Construction RMSE: 0.000000 | Bit-Exact: True\n"}
+,{"stream_name":"stdout","time":16.681744758,"data":"[EMG - Square Spiral RGBA PNG] Shape Sinyal: (512,) | PNG: (32, 32, 4) (2,183 B) | Grid CNN: (2, 32, 32) | Construction RMSE: 0.000000 | Bit-Exact: True\n"}
+,{"stream_name":"stdout","time":16.954666974,"data":"Arsitektur MiniDnCNN berhasil dibuat!\n"}
+,{"stream_name":"stdout","time":16.954705047,"data":"Total Parameter : 38,049 parameter (~148.6 KB)\n"}
+,{"stream_name":"stdout","time":16.954710776,"data":"MiniDnCNN(\n"}
+,{"stream_name":"stdout","time":16.954714137,"data":"  (net): Sequential(\n"}
+,{"stream_name":"stdout","time":16.954717561,"data":"    (0): Conv2d(2, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":16.954721066,"data":"    (1): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":16.954724241,"data":"    (2): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":16.954727595,"data":"    (3): GroupNorm(8, 64, eps=1e-05, affine=True)\n"}
+,{"stream_name":"stdout","time":16.954730866,"data":"    (4): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":16.954734340999998,"data":"    (5): Conv2d(64, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":16.954737614,"data":"    (6): GroupNorm(8, 32, eps=1e-05, affine=True)\n"}
+,{"stream_name":"stdout","time":16.954741034,"data":"    (7): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":16.954745292,"data":"    (8): Conv2d(32, 1, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":16.954749386,"data":"  )\n"}
+,{"stream_name":"stdout","time":16.954753095,"data":")\n"}
+,{"stream_name":"stdout","time":17.56039578,"data":"Dataset [EOG] dimuat dari: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/eog\n"}
+,{"stream_name":"stdout","time":17.560472481,"data":"  Train : (27200, 512) | Val : (3400, 512) | Test : (3400, 512)\n"}
+,{"stream_name":"stdout","time":17.713759178,"data":"Dataset [EMG] dimuat dari: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/emg\n"}
+,{"stream_name":"stdout","time":17.71379807,"data":"  Train : (36110, 512) | Val : (4510, 512) | Test : (4520, 512)\n"}
+,{"stream_name":"stdout","time":23.217719963,"data":"=== Melatih MiniDnCNN [Square Spiral RGBA PNG] pada Kontaminasi [EOG] (100 Epoch, Params=38,049) ===\n"}
+,{"stream_name":"stdout","time":23.217752857,"data":"    Sumber Data: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/eog\n"}
+,{"stream_name":"stdout","time":33.546908803,"data":"  Epoch   1/100 ( 10.3s) | Train Loss: 0.6111 | Val Loss: 0.5029 | Val RMSE: 0.6470 | RRMSE_t: 0.6376 | CC: 0.7664 | Val SNR: 4.04 dB\n"}
+,{"stream_name":"stdout","time":84.183421817,"data":"  Epoch  10/100 ( 61.0s) | Train Loss: 0.3771 | Val Loss: 0.3892 | Val RMSE: 0.5564 | RRMSE_t: 0.5461 | CC: 0.8323 | Val SNR: 5.41 dB\n"}
+,{"stream_name":"stdout","time":143.937013695,"data":"  Epoch  20/100 (120.7s) | Train Loss: 0.3455 | Val Loss: 0.3671 | Val RMSE: 0.5391 | RRMSE_t: 0.5281 | CC: 0.8434 | Val SNR: 5.72 dB\n"}
+,{"stream_name":"stdout","time":203.067928239,"data":"  Epoch  30/100 (179.8s) | Train Loss: 0.3299 | Val Loss: 0.3511 | Val RMSE: 0.5243 | RRMSE_t: 0.5138 | CC: 0.8524 | Val SNR: 5.96 dB\n"}
+,{"stream_name":"stdout","time":262.495551281,"data":"  Epoch  40/100 (239.3s) | Train Loss: 0.3160 | Val Loss: 0.3480 | Val RMSE: 0.5229 | RRMSE_t: 0.5114 | CC: 0.8539 | Val SNR: 6.02 dB\n"}
+,{"stream_name":"stdout","time":321.930213547,"data":"  Epoch  50/100 (298.7s) | Train Loss: 0.3088 | Val Loss: 0.3416 | Val RMSE: 0.5171 | RRMSE_t: 0.5058 | CC: 0.8571 | Val SNR: 6.11 dB\n"}
+,{"stream_name":"stdout","time":381.44749117,"data":"  Epoch  60/100 (358.2s) | Train Loss: 0.3023 | Val Loss: 0.3401 | Val RMSE: 0.5150 | RRMSE_t: 0.5043 | CC: 0.8580 | Val SNR: 6.12 dB\n"}
+,{"stream_name":"stdout","time":440.893362098,"data":"  Epoch  70/100 (417.7s) | Train Loss: 0.2985 | Val Loss: 0.3361 | Val RMSE: 0.5121 | RRMSE_t: 0.5007 | CC: 0.8598 | Val SNR: 6.20 dB\n"}
+,{"stream_name":"stdout","time":500.3437238,"data":"  Epoch  80/100 (477.1s) | Train Loss: 0.2951 | Val Loss: 0.3332 | Val RMSE: 0.5108 | RRMSE_t: 0.4986 | CC: 0.8607 | Val SNR: 6.25 dB\n"}
+,{"stream_name":"stdout","time":559.822573912,"data":"  Epoch  90/100 (536.6s) | Train Loss: 0.2931 | Val Loss: 0.3323 | Val RMSE: 0.5096 | RRMSE_t: 0.4975 | CC: 0.8614 | Val SNR: 6.27 dB\n"}
+,{"stream_name":"stdout","time":619.319526482,"data":"  Epoch 100/100 (596.1s) | Train Loss: 0.2922 | Val Loss: 0.3314 | Val RMSE: 0.5087 | RRMSE_t: 0.4966 | CC: 0.8619 | Val SNR: 6.29 dB\n"}
+,{"stream_name":"stdout","time":619.319593611,"data":"--\u003e Pelatihan [EOG - Square Spiral RGBA PNG] selesai dalam 596.1s | Best Epoch: 94 (Val RMSE=0.5082)\n"}
+,{"stream_name":"stdout","time":619.319602006,"data":"--\u003e Checkpoint disimpan di: /kaggle/working/mini_dncnn_square_spiral_outputs/eog_mini_dncnn_square_spiral_100ep.pt\n"}
+,{"stream_name":"stdout","time":622.609456841,"data":"\n"}
+,{"stream_name":"stdout","time":622.609496603,"data":"=== TABEL HASIL UJI END-TO-END MINI-DnCNN (100 EPOCH) PADA SQUARE SPIRAL RGBA PNG — KONTAMINASI [EOG] ===\n"}
+,{"stream_name":"stdout","time":622.609505032,"data":"               Mapping Artifact  SNR_Input_dB  RMSE_Noisy  RMSE_Denoised  RRMSE_t_Denoised  RRMSE_s_Denoised  CC_Noisy  CC_Denoised  SNR_Out_dB  Delta_SNR_dB\n"}
+,{"stream_name":"stdout","time":622.609510776,"data":"Square Spiral RGBA PNG      EOG            -7    2.238721       0.566186          0.552261          0.378075  0.397711     0.825834    5.373103     12.373103\n"}
+,{"stream_name":"stdout","time":622.609528976,"data":"Square Spiral RGBA PNG      EOG            -6    1.995262       0.545313          0.531559          0.366264  0.438320     0.839179    5.710872     11.710872\n"}
+,{"stream_name":"stdout","time":622.609533586,"data":"Square Spiral RGBA PNG      EOG            -5    1.778279       0.528990          0.515727          0.356053  0.480988     0.849399    5.972588     10.972588\n"}
+,{"stream_name":"stdout","time":622.609537837,"data":"Square Spiral RGBA PNG      EOG            -4    1.584893       0.515199          0.502590          0.346879  0.525209     0.857803    6.192199     10.192199\n"}
+,{"stream_name":"stdout","time":622.609542177,"data":"Square Spiral RGBA PNG      EOG            -3    1.412538       0.503125          0.491247          0.338634  0.570331     0.864948    6.383808      9.383808\n"}
+,{"stream_name":"stdout","time":622.609547,"data":"Square Spiral RGBA PNG      EOG            -2    1.258925       0.492368          0.481252          0.331212  0.615574     0.871138    6.554167      8.554167\n"}
+,{"stream_name":"stdout","time":622.609560251,"data":"Square Spiral RGBA PNG      EOG            -1    1.122018       0.482509          0.472170          0.324493  0.660083     0.876665    6.710042      7.710042\n"}
+,{"stream_name":"stdout","time":622.609564692,"data":"Square Spiral RGBA PNG      EOG             0    1.000000       0.472948          0.463404          0.318179  0.702993     0.881890    6.861758      6.861758\n"}
+,{"stream_name":"stdout","time":622.609569045,"data":"Square Spiral RGBA PNG      EOG             1    0.891251       0.462973          0.454242          0.312036  0.743506     0.887194    7.023072      6.023072\n"}
+,{"stream_name":"stdout","time":622.609573612,"data":"Square Spiral RGBA PNG      EOG             2    0.794328       0.451943          0.444034          0.305706  0.780967     0.892885    7.207817      5.207817\n"}
+,{"stream_name":"stdout","time":622.609577875,"data":"Rata-rata Peningkatan SNR EOG (Delta SNR) : +8.90 dB\n"}
+,{"stream_name":"stdout","time":622.609582095,"data":"Rata-rata Korelasi EOG (CC Denoised)      : 0.8647\n"}
+,{"stream_name":"stdout","time":622.60958672,"data":"Rata-rata RRMSE_t / RRMSE_s EOG           : 0.4908 / 0.3378\n"}
+,{"stream_name":"stdout","time":623.090440485,"data":"=== Melatih MiniDnCNN [Square Spiral RGBA PNG] pada Kontaminasi [EMG] (100 Epoch, Params=38,049) ===\n"}
+,{"stream_name":"stdout","time":623.09047804,"data":"    Sumber Data: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/emg\n"}
+,{"stream_name":"stdout","time":631.05804704,"data":"  Epoch   1/100 (  8.0s) | Train Loss: 0.6562 | Val Loss: 0.5792 | Val RMSE: 0.6682 | RRMSE_t: 0.6556 | CC: 0.7450 | Val SNR: 3.84 dB\n"}
+,{"stream_name":"stdout","time":702.174422446,"data":"  Epoch  10/100 ( 79.1s) | Train Loss: 0.5269 | Val Loss: 0.5341 | Val RMSE: 0.6434 | RRMSE_t: 0.6295 | CC: 0.7631 | Val SNR: 4.22 dB\n"}
+,{"stream_name":"stdout","time":780.790841366,"data":"  Epoch  20/100 (157.7s) | Train Loss: 0.5128 | Val Loss: 0.5295 | Val RMSE: 0.6393 | RRMSE_t: 0.6256 | CC: 0.7650 | Val SNR: 4.27 dB\n"}
+,{"stream_name":"stdout","time":859.731103176,"data":"  Epoch  30/100 (236.6s) | Train Loss: 0.5050 | Val Loss: 0.5235 | Val RMSE: 0.6350 | RRMSE_t: 0.6215 | CC: 0.7677 | Val SNR: 4.33 dB\n"}
+,{"stream_name":"stdout","time":938.674477177,"data":"  Epoch  40/100 (315.6s) | Train Loss: 0.4993 | Val Loss: 0.5204 | Val RMSE: 0.6340 | RRMSE_t: 0.6202 | CC: 0.7694 | Val SNR: 4.35 dB\n"}
+,{"stream_name":"stdout","time":1017.688642234,"data":"  Epoch  50/100 (394.6s) | Train Loss: 0.4944 | Val Loss: 0.5149 | Val RMSE: 0.6305 | RRMSE_t: 0.6164 | CC: 0.7727 | Val SNR: 4.41 dB\n"}
+,{"stream_name":"stdout","time":1096.662757785,"data":"  Epoch  60/100 (473.6s) | Train Loss: 0.4923 | Val Loss: 0.5196 | Val RMSE: 0.6336 | RRMSE_t: 0.6199 | CC: 0.7698 | Val SNR: 4.35 dB\n"}
+,{"stream_name":"stdout","time":1175.475910524,"data":"  Epoch  70/100 (552.4s) | Train Loss: 0.4894 | Val Loss: 0.5126 | Val RMSE: 0.6290 | RRMSE_t: 0.6150 | CC: 0.7733 | Val SNR: 4.43 dB\n"}
+,{"stream_name":"stdout","time":1254.324841911,"data":"  Epoch  80/100 (631.2s) | Train Loss: 0.4872 | Val Loss: 0.5125 | Val RMSE: 0.6291 | RRMSE_t: 0.6149 | CC: 0.7737 | Val SNR: 4.43 dB\n"}
+,{"stream_name":"stdout","time":1333.056090242,"data":"  Epoch  90/100 (710.0s) | Train Loss: 0.4860 | Val Loss: 0.5121 | Val RMSE: 0.6286 | RRMSE_t: 0.6145 | CC: 0.7738 | Val SNR: 4.44 dB\n"}
+,{"stream_name":"stdout","time":1412.02772581,"data":"  Epoch 100/100 (788.9s) | Train Loss: 0.4852 | Val Loss: 0.5116 | Val RMSE: 0.6282 | RRMSE_t: 0.6141 | CC: 0.7740 | Val SNR: 4.44 dB\n"}
+,{"stream_name":"stdout","time":1412.027762318,"data":"--\u003e Pelatihan [EMG - Square Spiral RGBA PNG] selesai dalam 788.9s | Best Epoch: 100 (Val RMSE=0.6282)\n"}
+,{"stream_name":"stdout","time":1412.027767298,"data":"--\u003e Checkpoint disimpan di: /kaggle/working/mini_dncnn_square_spiral_outputs/emg_mini_dncnn_square_spiral_100ep.pt\n"}
+,{"stream_name":"stdout","time":1416.309828922,"data":"\n"}
+,{"stream_name":"stdout","time":1416.309881988,"data":"=== TABEL HASIL UJI END-TO-END MINI-DnCNN (100 EPOCH) PADA SQUARE SPIRAL RGBA PNG — KONTAMINASI [EMG] ===\n"}
+,{"stream_name":"stdout","time":1416.309891445,"data":"               Mapping Artifact  SNR_Input_dB  RMSE_Noisy  RMSE_Denoised  RRMSE_t_Denoised  RRMSE_s_Denoised  CC_Noisy  CC_Denoised  SNR_Out_dB  Delta_SNR_dB\n"}
+,{"stream_name":"stdout","time":1416.309897932,"data":"Square Spiral RGBA PNG      EMG            -7    2.238721       0.800984          0.795061          0.541505  0.404078     0.603891    2.061741      9.061741\n"}
+,{"stream_name":"stdout","time":1416.309902645,"data":"Square Spiral RGBA PNG      EMG            -6    1.995262       0.764417          0.758285          0.516570  0.444474     0.647160    2.479032      8.479032\n"}
+,{"stream_name":"stdout","time":1416.309907496,"data":"Square Spiral RGBA PNG      EMG            -5    1.778279       0.726742          0.720500          0.488796  0.486799     0.688530    2.928194      7.928194\n"}
+,{"stream_name":"stdout","time":1416.309912171,"data":"Square Spiral RGBA PNG      EMG            -4    1.584893       0.687890          0.681656          0.459965  0.530544     0.727166    3.413731      7.413731\n"}
+,{"stream_name":"stdout","time":1416.309916889,"data":"Square Spiral RGBA PNG      EMG            -3    1.412538       0.648380          0.642298          0.431434  0.575065     0.762497    3.932938      6.932938\n"}
+,{"stream_name":"stdout","time":1416.309921567,"data":"Square Spiral RGBA PNG      EMG            -2    1.258925       0.608832          0.603055          0.403989  0.619609     0.794301    4.481188      6.481188\n"}
+,{"stream_name":"stdout","time":1416.309926138,"data":"Square Spiral RGBA PNG      EMG            -1    1.122018       0.569867          0.564527          0.378091  0.663359     0.822564    5.053199      6.053199\n"}
+,{"stream_name":"stdout","time":1416.309945553,"data":"Square Spiral RGBA PNG      EMG             0    1.000000       0.532060          0.527247          0.353869  0.705501     0.847392    5.643289      5.643289\n"}
+,{"stream_name":"stdout","time":1416.309951287,"data":"Square Spiral RGBA PNG      EMG             1    0.891251       0.495901          0.491658          0.331373  0.745290     0.868970    6.245499      5.245499\n"}
+,{"stream_name":"stdout","time":1416.309956958,"data":"Square Spiral RGBA PNG      EMG             2    0.794328       0.461734          0.458064          0.310518  0.782112     0.887557    6.854425      4.854425\n"}
+,{"stream_name":"stdout","time":1416.309975858,"data":"Rata-rata Peningkatan SNR EMG (Delta SNR) : +6.81 dB\n"}
+,{"stream_name":"stdout","time":1416.309980647,"data":"Rata-rata Korelasi EMG (CC Denoised)      : 0.7650\n"}
+,{"stream_name":"stdout","time":1416.309984567,"data":"Rata-rata RRMSE_t / RRMSE_s EMG           : 0.6242 / 0.4216\n"}
+,{"stream_name":"stdout","time":1416.512666482,"data":"=== RINGKASAN RATA-RATA LINTAS 10 LEVEL SNR (-7 dB s.d. +2 dB) — MINI-DnCNN [Square Spiral RGBA PNG] ===\n"}
+,{"stream_name":"stdout","time":1416.51271521,"data":"               Mapping     Kontaminasi  Mean_RMSE_Noisy  Mean_RMSE_Denoised  Mean_RRMSE_t  Mean_RRMSE_s  Mean_CC_Noisy  Mean_CC_Denoised  Mean_SNR_Out_dB  Mean_Delta_SNR_dB\n"}
+,{"stream_name":"stdout","time":1416.512719284,"data":"Square Spiral RGBA PNG EOG (100 Epoch)         1.407622            0.502155      0.490849      0.337753       0.591568          0.864693         6.398943           8.898943\n"}
+,{"stream_name":"stdout","time":1416.512722167,"data":"Square Spiral RGBA PNG EMG (100 Epoch)         1.407622            0.629681      0.624235      0.421611       0.595683          0.765003         4.309324           6.809324\n"}
+,{"stream_name":"stderr","time":1425.177245473,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1425.177282357,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1425.328774833,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1425.328810394,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1426.088867491,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1426.187650977,"data":"[NbConvertApp] Writing 1013917 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1428.777625988,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1429.469679527,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":1429.469715145,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1429.469999393,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1429.470379306,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1429.4707697650001,"data":"[NbConvertApp] Writing 473127 bytes to __results__.html\n"}
+]

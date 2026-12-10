@@ -1,0 +1,114 @@
+[{"stream_name":"stderr","time":7.142668363,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.142733679,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.142738088,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.142740666,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.711418818,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.711448366,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.711453485,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.711457683,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.950368863,"data":"Mapping Aktif: Raster RGBA PNG (32x32x4)\n"}
+,{"stream_name":"stdout","time":14.950401008,"data":"Device Aktif : cuda (Tesla T4)\n"}
+,{"stream_name":"stdout","time":14.950405597,"data":"Total Epoch  : 100 Epoch per jenis kontaminasi (EOG \u0026 EMG)\n"}
+,{"stream_name":"stdout","time":14.950409625,"data":"EOG Data Dir : /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/eog\n"}
+,{"stream_name":"stdout","time":14.950413322,"data":"EMG Data Dir : /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/emg\n"}
+,{"stream_name":"stdout","time":14.95041663,"data":"Output Dir   : /kaggle/working/mini_dncnn_raster_outputs\n"}
+,{"stream_name":"stdout","time":15.989171586,"data":"[EOG - Raster RGBA PNG] Shape Sinyal: (512,) | PNG: (32, 32, 4) (1,991 B) | Grid CNN: (2, 32, 32) | Construction RMSE: 0.000000 | Bit-Exact: True\n"}
+,{"stream_name":"stdout","time":16.468921501,"data":"[EMG - Raster RGBA PNG] Shape Sinyal: (512,) | PNG: (32, 32, 4) (2,043 B) | Grid CNN: (2, 32, 32) | Construction RMSE: 0.000000 | Bit-Exact: True\n"}
+,{"stream_name":"stdout","time":16.736535282,"data":"Arsitektur MiniDnCNN berhasil dibuat!\n"}
+,{"stream_name":"stdout","time":16.736564844,"data":"Total Parameter : 38,049 parameter (~148.6 KB)\n"}
+,{"stream_name":"stdout","time":16.736569086,"data":"MiniDnCNN(\n"}
+,{"stream_name":"stdout","time":16.73657313,"data":"  (net): Sequential(\n"}
+,{"stream_name":"stdout","time":16.736577064,"data":"    (0): Conv2d(2, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":16.736580656,"data":"    (1): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":16.736584285,"data":"    (2): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":16.736588412,"data":"    (3): GroupNorm(8, 64, eps=1e-05, affine=True)\n"}
+,{"stream_name":"stdout","time":16.736592526,"data":"    (4): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":16.736595897,"data":"    (5): Conv2d(64, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":16.736599706,"data":"    (6): GroupNorm(8, 32, eps=1e-05, affine=True)\n"}
+,{"stream_name":"stdout","time":16.736603579,"data":"    (7): GELU(approximate='none')\n"}
+,{"stream_name":"stdout","time":16.736606839,"data":"    (8): Conv2d(32, 1, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n"}
+,{"stream_name":"stdout","time":16.736610932,"data":"  )\n"}
+,{"stream_name":"stdout","time":16.736614652,"data":")\n"}
+,{"stream_name":"stdout","time":17.31335723,"data":"Dataset [EOG] dimuat dari: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/eog\n"}
+,{"stream_name":"stdout","time":17.313428946,"data":"  Train : (27200, 512) | Val : (3400, 512) | Test : (3400, 512)\n"}
+,{"stream_name":"stdout","time":17.492748553,"data":"Dataset [EMG] dimuat dari: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/emg\n"}
+,{"stream_name":"stdout","time":17.492801048,"data":"  Train : (36110, 512) | Val : (4510, 512) | Test : (4520, 512)\n"}
+,{"stream_name":"stdout","time":22.849871067,"data":"=== Melatih MiniDnCNN [Raster RGBA PNG] pada Kontaminasi [EOG] (100 Epoch, Params=38,049) ===\n"}
+,{"stream_name":"stdout","time":22.849909291,"data":"    Sumber Data: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/eog\n"}
+,{"stream_name":"stdout","time":33.034796584,"data":"  Epoch   1/100 ( 10.2s) | Train Loss: 0.4658 | Val Loss: 0.3527 | Val RMSE: 0.5266 | RRMSE_t: 0.5159 | CC: 0.8517 | Val SNR: 5.93 dB\n"}
+,{"stream_name":"stdout","time":84.331456352,"data":"  Epoch  10/100 ( 61.5s) | Train Loss: 0.2790 | Val Loss: 0.2863 | Val RMSE: 0.4726 | RRMSE_t: 0.4574 | CC: 0.8827 | Val SNR: 7.09 dB\n"}
+,{"stream_name":"stdout","time":144.877258853,"data":"  Epoch  20/100 (122.0s) | Train Loss: 0.2619 | Val Loss: 0.2737 | Val RMSE: 0.4588 | RRMSE_t: 0.4445 | CC: 0.8895 | Val SNR: 7.32 dB\n"}
+,{"stream_name":"stdout","time":204.746466663,"data":"  Epoch  30/100 (181.9s) | Train Loss: 0.2540 | Val Loss: 0.2785 | Val RMSE: 0.4616 | RRMSE_t: 0.4494 | CC: 0.8883 | Val SNR: 7.18 dB\n"}
+,{"stream_name":"stdout","time":264.570889941,"data":"  Epoch  40/100 (241.7s) | Train Loss: 0.2464 | Val Loss: 0.2656 | Val RMSE: 0.4526 | RRMSE_t: 0.4376 | CC: 0.8924 | Val SNR: 7.48 dB\n"}
+,{"stream_name":"stdout","time":324.524589726,"data":"  Epoch  50/100 (301.7s) | Train Loss: 0.2418 | Val Loss: 0.2634 | Val RMSE: 0.4513 | RRMSE_t: 0.4359 | CC: 0.8930 | Val SNR: 7.52 dB\n"}
+,{"stream_name":"stdout","time":384.438080126,"data":"  Epoch  60/100 (361.6s) | Train Loss: 0.2368 | Val Loss: 0.2640 | Val RMSE: 0.4489 | RRMSE_t: 0.4354 | CC: 0.8937 | Val SNR: 7.49 dB\n"}
+,{"stream_name":"stdout","time":444.415069067,"data":"  Epoch  70/100 (421.6s) | Train Loss: 0.2334 | Val Loss: 0.2599 | Val RMSE: 0.4462 | RRMSE_t: 0.4315 | CC: 0.8952 | Val SNR: 7.60 dB\n"}
+,{"stream_name":"stdout","time":504.545660848,"data":"  Epoch  80/100 (481.7s) | Train Loss: 0.2311 | Val Loss: 0.2584 | Val RMSE: 0.4455 | RRMSE_t: 0.4303 | CC: 0.8956 | Val SNR: 7.63 dB\n"}
+,{"stream_name":"stdout","time":564.400800574,"data":"  Epoch  90/100 (541.5s) | Train Loss: 0.2296 | Val Loss: 0.2571 | Val RMSE: 0.4437 | RRMSE_t: 0.4289 | CC: 0.8964 | Val SNR: 7.66 dB\n"}
+,{"stream_name":"stdout","time":624.372254146,"data":"  Epoch 100/100 (601.5s) | Train Loss: 0.2289 | Val Loss: 0.2570 | Val RMSE: 0.4436 | RRMSE_t: 0.4287 | CC: 0.8965 | Val SNR: 7.66 dB\n"}
+,{"stream_name":"stdout","time":624.372288281,"data":"--\u003e Pelatihan [EOG - Raster RGBA PNG] selesai dalam 601.5s | Best Epoch: 76 (Val RMSE=0.4430)\n"}
+,{"stream_name":"stdout","time":624.372293782,"data":"--\u003e Checkpoint disimpan di: /kaggle/working/mini_dncnn_raster_outputs/eog_mini_dncnn_raster_100ep.pt\n"}
+,{"stream_name":"stdout","time":627.183876324,"data":"\n"}
+,{"stream_name":"stdout","time":627.183906944,"data":"=== TABEL HASIL UJI END-TO-END MINI-DnCNN (100 EPOCH) PADA RASTER RGBA PNG — KONTAMINASI [EOG] ===\n"}
+,{"stream_name":"stdout","time":627.183914412,"data":"        Mapping Artifact  SNR_Input_dB  RMSE_Noisy  RMSE_Denoised  RRMSE_t_Denoised  RRMSE_s_Denoised  CC_Noisy  CC_Denoised  SNR_Out_dB  Delta_SNR_dB\n"}
+,{"stream_name":"stdout","time":627.183920202,"data":"Raster RGBA PNG      EOG            -7    2.238721       0.485279          0.468718          0.321961  0.397711     0.875189    6.890854     13.890854\n"}
+,{"stream_name":"stdout","time":627.183936059,"data":"Raster RGBA PNG      EOG            -6    1.995262       0.469081          0.452874          0.313068  0.438320     0.883698    7.194680     13.194680\n"}
+,{"stream_name":"stdout","time":627.183940048,"data":"Raster RGBA PNG      EOG            -5    1.778279       0.457582          0.441923          0.305511  0.480988     0.889593    7.405159     12.405159\n"}
+,{"stream_name":"stdout","time":627.183943873,"data":"Raster RGBA PNG      EOG            -4    1.584893       0.447034          0.431881          0.298032  0.525209     0.894870    7.602354     11.602354\n"}
+,{"stream_name":"stdout","time":627.183947649,"data":"Raster RGBA PNG      EOG            -3    1.412538       0.436834          0.422205          0.290983  0.570331     0.899840    7.795511     10.795511\n"}
+,{"stream_name":"stdout","time":627.183951371,"data":"Raster RGBA PNG      EOG            -2    1.258925       0.427192          0.413213          0.285198  0.615574     0.904404    7.975471      9.975471\n"}
+,{"stream_name":"stdout","time":627.18395471,"data":"Raster RGBA PNG      EOG            -1    1.122018       0.418541          0.405421          0.281377  0.660083     0.908388    8.127988      9.127988\n"}
+,{"stream_name":"stdout","time":627.183958169,"data":"Raster RGBA PNG      EOG             0    1.000000       0.411419          0.399412          0.280015  0.702993     0.911607    8.237170      8.237170\n"}
+,{"stream_name":"stdout","time":627.183961901,"data":"Raster RGBA PNG      EOG             1    0.891251       0.406324          0.395609          0.281271  0.743506     0.913905    8.293944      7.293944\n"}
+,{"stream_name":"stdout","time":627.183966211,"data":"Raster RGBA PNG      EOG             2    0.794328       0.403366          0.393930          0.284659  0.780967     0.915290    8.303767      6.303767\n"}
+,{"stream_name":"stdout","time":627.18396979,"data":"Rata-rata Peningkatan SNR EOG (Delta SNR) : +10.28 dB\n"}
+,{"stream_name":"stdout","time":627.183973343,"data":"Rata-rata Korelasi EOG (CC Denoised)      : 0.8997\n"}
+,{"stream_name":"stdout","time":627.183976644,"data":"Rata-rata RRMSE_t / RRMSE_s EOG           : 0.4225 / 0.2942\n"}
+,{"stream_name":"stdout","time":627.666623591,"data":"=== Melatih MiniDnCNN [Raster RGBA PNG] pada Kontaminasi [EMG] (100 Epoch, Params=38,049) ===\n"}
+,{"stream_name":"stdout","time":627.666654466,"data":"    Sumber Data: /kaggle/input/notebooks/akipss/syntetic-data-construction/processed/emg\n"}
+,{"stream_name":"stdout","time":635.659387581,"data":"  Epoch   1/100 (  8.0s) | Train Loss: 0.5791 | Val Loss: 0.4979 | Val RMSE: 0.6212 | RRMSE_t: 0.6066 | CC: 0.7861 | Val SNR: 4.56 dB\n"}
+,{"stream_name":"stdout","time":707.530887858,"data":"  Epoch  10/100 ( 79.9s) | Train Loss: 0.4611 | Val Loss: 0.4707 | Val RMSE: 0.6028 | RRMSE_t: 0.5866 | CC: 0.7983 | Val SNR: 4.88 dB\n"}
+,{"stream_name":"stdout","time":787.378760294,"data":"  Epoch  20/100 (159.7s) | Train Loss: 0.4496 | Val Loss: 0.4647 | Val RMSE: 0.5998 | RRMSE_t: 0.5832 | CC: 0.7983 | Val SNR: 4.95 dB\n"}
+,{"stream_name":"stdout","time":867.155438471,"data":"  Epoch  30/100 (239.5s) | Train Loss: 0.4423 | Val Loss: 0.4644 | Val RMSE: 0.5978 | RRMSE_t: 0.5820 | CC: 0.7975 | Val SNR: 4.95 dB\n"}
+,{"stream_name":"stdout","time":946.749302047,"data":"  Epoch  40/100 (319.1s) | Train Loss: 0.4361 | Val Loss: 0.4624 | Val RMSE: 0.5968 | RRMSE_t: 0.5809 | CC: 0.7994 | Val SNR: 4.97 dB\n"}
+,{"stream_name":"stdout","time":1026.520088561,"data":"  Epoch  50/100 (398.9s) | Train Loss: 0.4320 | Val Loss: 0.4643 | Val RMSE: 0.5998 | RRMSE_t: 0.5830 | CC: 0.7989 | Val SNR: 4.95 dB\n"}
+,{"stream_name":"stdout","time":1106.096012765,"data":"  Epoch  60/100 (478.4s) | Train Loss: 0.4291 | Val Loss: 0.4623 | Val RMSE: 0.5975 | RRMSE_t: 0.5813 | CC: 0.7995 | Val SNR: 4.97 dB\n"}
+,{"stream_name":"stdout","time":1185.694742844,"data":"  Epoch  70/100 (558.0s) | Train Loss: 0.4267 | Val Loss: 0.4598 | Val RMSE: 0.5953 | RRMSE_t: 0.5791 | CC: 0.7997 | Val SNR: 5.00 dB\n"}
+,{"stream_name":"stdout","time":1265.396762015,"data":"  Epoch  80/100 (637.7s) | Train Loss: 0.4247 | Val Loss: 0.4605 | Val RMSE: 0.5966 | RRMSE_t: 0.5802 | CC: 0.8001 | Val SNR: 4.99 dB\n"}
+,{"stream_name":"stdout","time":1345.280191839,"data":"  Epoch  90/100 (717.6s) | Train Loss: 0.4235 | Val Loss: 0.4602 | Val RMSE: 0.5964 | RRMSE_t: 0.5801 | CC: 0.7998 | Val SNR: 4.99 dB\n"}
+,{"stream_name":"stdout","time":1424.801951509,"data":"  Epoch 100/100 (797.1s) | Train Loss: 0.4227 | Val Loss: 0.4595 | Val RMSE: 0.5959 | RRMSE_t: 0.5795 | CC: 0.8003 | Val SNR: 5.00 dB\n"}
+,{"stream_name":"stdout","time":1424.801989003,"data":"--\u003e Pelatihan [EMG - Raster RGBA PNG] selesai dalam 797.1s | Best Epoch: 46 (Val RMSE=0.5943)\n"}
+,{"stream_name":"stdout","time":1424.801996318,"data":"--\u003e Checkpoint disimpan di: /kaggle/working/mini_dncnn_raster_outputs/emg_mini_dncnn_raster_100ep.pt\n"}
+,{"stream_name":"stdout","time":1428.508737172,"data":"\n"}
+,{"stream_name":"stdout","time":1428.508805684,"data":"=== TABEL HASIL UJI END-TO-END MINI-DnCNN (100 EPOCH) PADA RASTER RGBA PNG — KONTAMINASI [EMG] ===\n"}
+,{"stream_name":"stdout","time":1428.508812762,"data":"        Mapping Artifact  SNR_Input_dB  RMSE_Noisy  RMSE_Denoised  RRMSE_t_Denoised  RRMSE_s_Denoised  CC_Noisy  CC_Denoised  SNR_Out_dB  Delta_SNR_dB\n"}
+,{"stream_name":"stdout","time":1428.508818638,"data":"Raster RGBA PNG      EMG            -7    2.238721       0.751359          0.741612          0.490372  0.404078     0.663499    2.724077      9.724077\n"}
+,{"stream_name":"stdout","time":1428.508823776,"data":"Raster RGBA PNG      EMG            -6    1.995262       0.714746          0.704875          0.471693  0.444474     0.699870    3.173879      9.173879\n"}
+,{"stream_name":"stdout","time":1428.508828592,"data":"Raster RGBA PNG      EMG            -5    1.778279       0.679308          0.669434          0.448998  0.486799     0.733961    3.628902      8.628902\n"}
+,{"stream_name":"stdout","time":1428.508834022,"data":"Raster RGBA PNG      EMG            -4    1.584893       0.643990          0.634268          0.424277  0.530544     0.765433    4.102552      8.102552\n"}
+,{"stream_name":"stdout","time":1428.508839613,"data":"Raster RGBA PNG      EMG            -3    1.412538       0.608646          0.599272          0.399542  0.575065     0.794131    4.597697      7.597697\n"}
+,{"stream_name":"stdout","time":1428.508845013,"data":"Raster RGBA PNG      EMG            -2    1.258925       0.573373          0.564550          0.375866  0.619609     0.820099    5.115029      7.115029\n"}
+,{"stream_name":"stdout","time":1428.508849651,"data":"Raster RGBA PNG      EMG            -1    1.122018       0.538453          0.530357          0.353468  0.663359     0.843417    5.653319      6.653319\n"}
+,{"stream_name":"stdout","time":1428.50885462,"data":"Raster RGBA PNG      EMG             0    1.000000       0.504277          0.497034          0.332285  0.705501     0.864173    6.209563      6.209563\n"}
+,{"stream_name":"stdout","time":1428.508859316,"data":"Raster RGBA PNG      EMG             1    0.891251       0.471239          0.464911          0.312484  0.745290     0.882489    6.780144      5.780145\n"}
+,{"stream_name":"stdout","time":1428.508863943,"data":"Raster RGBA PNG      EMG             2    0.794328       0.439665          0.434249          0.294052  0.782112     0.898531    7.361558      5.361558\n"}
+,{"stream_name":"stdout","time":1428.508868501,"data":"Rata-rata Peningkatan SNR EMG (Delta SNR) : +7.43 dB\n"}
+,{"stream_name":"stdout","time":1428.50887285,"data":"Rata-rata Korelasi EMG (CC Denoised)      : 0.7966\n"}
+,{"stream_name":"stdout","time":1428.508894709,"data":"Rata-rata RRMSE_t / RRMSE_s EMG           : 0.5841 / 0.3903\n"}
+,{"stream_name":"stdout","time":1428.70916122,"data":"=== RINGKASAN RATA-RATA LINTAS 10 LEVEL SNR (-7 dB s.d. +2 dB) — MINI-DnCNN [Raster RGBA PNG] ===\n"}
+,{"stream_name":"stdout","time":1428.709187227,"data":"        Mapping     Kontaminasi  Mean_RMSE_Noisy  Mean_RMSE_Denoised  Mean_RRMSE_t  Mean_RRMSE_s  Mean_CC_Noisy  Mean_CC_Denoised  Mean_SNR_Out_dB  Mean_Delta_SNR_dB\n"}
+,{"stream_name":"stdout","time":1428.709192394,"data":"Raster RGBA PNG EOG (100 Epoch)         1.407622            0.436265      0.422519      0.294208       0.591568          0.899679         7.782690          10.282690\n"}
+,{"stream_name":"stdout","time":1428.709196465,"data":"Raster RGBA PNG EMG (100 Epoch)         1.407622            0.592506      0.584056      0.390304       0.595683          0.796560         4.934672           7.434672\n"}
+,{"stream_name":"stderr","time":1436.962049338,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1436.962092402,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1437.096080094,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1437.096106827,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1437.824809283,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1437.919544763,"data":"[NbConvertApp] Writing 990797 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1440.356428391,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1441.035766429,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":1441.035793598,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1441.036025364,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1441.036330276,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1441.036664573,"data":"[NbConvertApp] Writing 469267 bytes to __results__.html\n"}
+]

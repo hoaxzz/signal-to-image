@@ -49,7 +49,7 @@
 ,{"stream_name":"stdout","time":660.564383709,"data":"--\u003e Pelatihan [EOG] selesai dalam 608.1s | Best Epoch: 13 (Val ImgRMSE=0.4920)\n"}
 ,{"stream_name":"stdout","time":660.564390052,"data":"--\u003e Checkpoint disimpan di: /kaggle/working/mini_dncnn_outputs/eog_mini_dncnn_100ep.pt\n"}
 ,{"stream_name":"stdout","time":663.966362316,"data":"\n"}
-,{"stream_name":"stdout","time":663.966393253,"data":"=== TABEL HASIL UJI END-TO-END MINI-DnCNN (100 EPOCH, PURE 2D IMAGE TRAINING) PADA HILBERT RGBA PNG — KONTAMINASI [EOG] ===\n"}
+,{"stream_name":"stdout","time":663.966393253,"data":"=== TABEL HASIL UJI END-TO-END MINI-DnCNN (100 EPOCH, PURE 2D IMAGE TRAINING) PADA HILBERT RGBA PNG â€” KONTAMINASI [EOG] ===\n"}
 ,{"stream_name":"stdout","time":663.966401249,"data":"Artifact  SNR_Input_dB  RMSE_Noisy  RMSE_Denoised  RRMSE_t_Denoised  RRMSE_s_Denoised  CC_Noisy  CC_Denoised  SNR_Out_dB  Delta_SNR_dB\n"}
 ,{"stream_name":"stdout","time":663.966406734,"data":"     EOG            -7    2.238721       0.544662          0.537111          0.374089  0.397711     0.840870    5.520482     12.520482\n"}
 ,{"stream_name":"stdout","time":663.966422966,"data":"     EOG            -6    1.995262       0.527223          0.519599          0.365604  0.438320     0.851449    5.813726     11.813726\n"}
@@ -81,7 +81,7 @@
 ,{"stream_name":"stdout","time":1505.198346119,"data":"--\u003e Pelatihan [EMG] selesai dalam 802.4s | Best Epoch: 20 (Val ImgRMSE=0.6404)\n"}
 ,{"stream_name":"stdout","time":1505.198351997,"data":"--\u003e Checkpoint disimpan di: /kaggle/working/mini_dncnn_outputs/emg_mini_dncnn_100ep.pt\n"}
 ,{"stream_name":"stdout","time":1509.547310582,"data":"\n"}
-,{"stream_name":"stdout","time":1509.54734293,"data":"=== TABEL HASIL UJI END-TO-END MINI-DnCNN (100 EPOCH) PADA HILBERT RGBA PNG — KONTAMINASI [EMG] ===\n"}
+,{"stream_name":"stdout","time":1509.54734293,"data":"=== TABEL HASIL UJI END-TO-END MINI-DnCNN (100 EPOCH) PADA HILBERT RGBA PNG â€” KONTAMINASI [EMG] ===\n"}
 ,{"stream_name":"stdout","time":1509.547351082,"data":"Artifact  SNR_Input_dB  RMSE_Noisy  RMSE_Denoised  RRMSE_t_Denoised  RRMSE_s_Denoised  CC_Noisy  CC_Denoised  SNR_Out_dB  Delta_SNR_dB\n"}
 ,{"stream_name":"stdout","time":1509.547355837,"data":"     EMG            -7    2.238721       0.798365          0.793301          0.539645  0.404078     0.609346    2.071024      9.071024\n"}
 ,{"stream_name":"stdout","time":1509.547360433,"data":"     EMG            -6    1.995262       0.763930          0.758815          0.519031  0.444474     0.648170    2.460470      8.460470\n"}
@@ -96,7 +96,7 @@
 ,{"stream_name":"stdout","time":1509.547415916,"data":"Rata-rata Peningkatan SNR EMG (Delta SNR) : +6.59 dB\n"}
 ,{"stream_name":"stdout","time":1509.547420219,"data":"Rata-rata Korelasi EMG (CC Denoised)      : 0.7575\n"}
 ,{"stream_name":"stdout","time":1509.547425188,"data":"Rata-rata RRMSE_t / RRMSE_s EMG           : 0.6373 / 0.4328\n"}
-,{"stream_name":"stdout","time":1509.759037734,"data":"=== RINGKASAN RATA-RATA LINTAS 10 LEVEL SNR (-7 dB s.d. +2 dB) — MINI-DnCNN 100 EPOCH ===\n"}
+,{"stream_name":"stdout","time":1509.759037734,"data":"=== RINGKASAN RATA-RATA LINTAS 10 LEVEL SNR (-7 dB s.d. +2 dB) â€” MINI-DnCNN 100 EPOCH ===\n"}
 ,{"stream_name":"stdout","time":1509.75910127,"data":"    Kontaminasi  Mean_RMSE_Noisy  Mean_RMSE_Denoised  Mean_RRMSE_t  Mean_RRMSE_s  Mean_CC_Noisy  Mean_CC_Denoised  Mean_SNR_Out_dB  Mean_Delta_SNR_dB\n"}
 ,{"stream_name":"stdout","time":1509.759107658,"data":"EOG (100 Epoch)         1.407622            0.485443      0.478337      0.338458       0.591568          0.874617         6.555966           9.055966\n"}
 ,{"stream_name":"stdout","time":1509.759112008,"data":"EMG (100 Epoch)         1.407622            0.641767      0.637312      0.432761       0.595683          0.757525         4.086197           6.586197\n"}
